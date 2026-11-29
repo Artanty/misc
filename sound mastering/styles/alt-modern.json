@@ -1,0 +1,224 @@
+{
+  "id": "alt-modern",
+  "name": "Alt Modern",
+  "genre": "alternative",
+  "reference_songs": [
+    "Tame Impala - Let It Happen (Currents, 2015)",
+    "Tame Impala - The Less I Know the Better (Currents, 2015)",
+    "Foals - Mountain at My Gates (2015)"
+  ],
+  "description": "Lush modern alternative: deep clean low end, wide pads, plate-drenched vocals, polished glue-compressed master with air.",
+  "mix": {
+    "reverb": {
+      "decay_s": 2.4,
+      "tone_hz": 6000,
+      "predelay_ms": 25,
+      "damping": 0.4
+    },
+    "roles": {
+      "kick": {
+        "highpass_hz": 35,
+        "low_shelf": {
+          "hz": 90,
+          "gain_db": 2.0
+        },
+        "peaks": [
+          {
+            "hz": 350,
+            "gain_db": -2.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -14,
+          "ratio": 4,
+          "attack_ms": 6,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.1
+      },
+      "snare": {
+        "highpass_hz": 110,
+        "peaks": [
+          {
+            "hz": 2000,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 3.5,
+          "attack_ms": 6,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.08,
+        "reverb_send": 0.2
+      },
+      "hats": {
+        "gain_db": -5.0,
+        "highpass_hz": 350,
+        "high_shelf": {
+          "hz": 10000,
+          "gain_db": 1.0
+        }
+      },
+      "cymbals": {
+        "gain_db": -4.0,
+        "highpass_hz": 250,
+        "reverb_send": 0.25
+      },
+      "drums": {
+        "highpass_hz": 45,
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 2.5,
+          "attack_ms": 12,
+          "release_ms": 200,
+          "knee_db": 6.0
+        },
+        "reverb_send": 0.12
+      },
+      "bass": {
+        "highpass_hz": 30,
+        "low_shelf": {
+          "hz": 80,
+          "gain_db": 2.5
+        },
+        "peaks": [
+          {
+            "hz": 600,
+            "gain_db": -1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -16,
+          "ratio": 4,
+          "attack_ms": 10,
+          "release_ms": 180,
+          "knee_db": 6.0
+        },
+        "drive": 0.08
+      },
+      "electric_guitar": {
+        "gain_db": -1.0,
+        "highpass_hz": 80,
+        "low_shelf": {
+          "hz": 170,
+          "gain_db": -1.0
+        },
+        "peaks": [
+          {
+            "hz": 1200,
+            "gain_db": 1.0,
+            "q": 1.0
+          },
+          {
+            "hz": 3000,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": 0.5
+        },
+        "comp": {
+          "threshold_db": -14,
+          "ratio": 3,
+          "attack_ms": 15,
+          "release_ms": 200,
+          "knee_db": 6.0
+        },
+        "drive": 0.25,
+        "reverb_send": 0.18
+      },
+      "synth": {
+        "highpass_hz": 120,
+        "low_shelf": {
+          "hz": 150,
+          "gain_db": -1.0
+        },
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": 1.0
+        },
+        "comp": {
+          "threshold_db": -16,
+          "ratio": 2.5,
+          "attack_ms": 20,
+          "release_ms": 250,
+          "knee_db": 6.0
+        },
+        "reverb_send": 0.25
+      },
+      "keys": {
+        "gain_db": -2.0,
+        "highpass_hz": 100,
+        "reverb_send": 0.28
+      },
+      "lead_vocal": {
+        "highpass_hz": 105,
+        "peaks": [
+          {
+            "hz": 3000,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 9500,
+          "gain_db": 1.0
+        },
+        "comp": {
+          "threshold_db": -11,
+          "ratio": 3.5,
+          "attack_ms": 6,
+          "release_ms": 140,
+          "knee_db": 6.0
+        },
+        "drive": 0.05,
+        "reverb_send": 0.28
+      },
+      "backing_vocal": {
+        "gain_db": -4.0,
+        "highpass_hz": 150,
+        "reverb_send": 0.35
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -8.5,
+    "true_peak_db": -0.8,
+    "highpass_hz": 28,
+    "low_shelf": {
+      "hz": 90,
+      "gain_db": 1.5
+    },
+    "peaks": [
+      {
+        "hz": 2800,
+        "gain_db": 1.0,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 10000,
+      "gain_db": 1.5
+    },
+    "saturation": 0.25,
+    "tape": 0.1,
+    "width": 1.25,
+    "bass_mono_hz": 95,
+    "glue_comp": {
+      "threshold_db": -9,
+      "ratio": 1.8,
+      "attack_ms": 20,
+      "release_ms": 240,
+      "knee_db": 6.0
+    }
+  }
+}

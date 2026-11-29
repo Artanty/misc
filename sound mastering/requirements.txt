@@ -1,0 +1,18 @@
+# --- core (required) ---
+numpy>=1.26
+scipy>=1.10
+soundfile>=0.12
+fastapi>=0.110
+uvicorn[standard]>=0.27
+python-multipart>=0.0.9
+
+# --- optional extras ---
+# MP3 export (320 kbps)
+# lameenc>=1.7
+
+# stem separation for single-file input (pick one; GPU recommended)
+# demucs>=4.0.4
+# audio-separator[gpu]>=0.25
+
+# reference-track mastering (match loudness/EQ/width of any famous song)
+# matchering>=2.0.1

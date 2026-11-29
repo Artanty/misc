@@ -1,0 +1,190 @@
+{
+  "id": "stadium-rock-80s",
+  "name": "Stadium Rock '80s",
+  "genre": "rock",
+  "reference_songs": [
+    "AC/DC - Back In Black (1980)",
+    "AC/DC - Thunderstruck (The Razors Edge, 1990)",
+    "Guns N' Roses - Welcome to the Jungle (1987)"
+  ],
+  "description": "Famously dry drums, brick-wall tight low end, midrange guitar crunch, wailing lead vocal. Powerful but not over-compressed master.",
+  "mix": {
+    "reverb": {
+      "decay_s": 1.0,
+      "tone_hz": 4200,
+      "predelay_ms": 10,
+      "damping": 0.7
+    },
+    "roles": {
+      "kick": {
+        "highpass_hz": 45,
+        "low_shelf": {
+          "hz": 110,
+          "gain_db": 1.5
+        },
+        "peaks": [
+          {
+            "hz": 400,
+            "gain_db": -2.5,
+            "q": 1.0
+          },
+          {
+            "hz": 3200,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 3.5,
+          "attack_ms": 5,
+          "release_ms": 130,
+          "knee_db": 6.0
+        },
+        "drive": 0.15
+      },
+      "snare": {
+        "highpass_hz": 130,
+        "peaks": [
+          {
+            "hz": 500,
+            "gain_db": -2.0,
+            "q": 1.0
+          },
+          {
+            "hz": 2400,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 4,
+          "attack_ms": 4,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.2,
+        "reverb_send": 0.08
+      },
+      "hats": {
+        "gain_db": -6.0,
+        "highpass_hz": 400,
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": -1.0
+        }
+      },
+      "drums": {
+        "highpass_hz": 55,
+        "comp": {
+          "threshold_db": -10,
+          "ratio": 3,
+          "attack_ms": 8,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.15
+      },
+      "bass": {
+        "highpass_hz": 35,
+        "low_shelf": {
+          "hz": 95,
+          "gain_db": 2.0
+        },
+        "comp": {
+          "threshold_db": -15,
+          "ratio": 4,
+          "attack_ms": 10,
+          "release_ms": 160,
+          "knee_db": 6.0
+        },
+        "drive": 0.1
+      },
+      "electric_guitar": {
+        "highpass_hz": 85,
+        "low_shelf": {
+          "hz": 190,
+          "gain_db": -1.5
+        },
+        "peaks": [
+          {
+            "hz": 550,
+            "gain_db": -2.0,
+            "q": 1.0
+          },
+          {
+            "hz": 2600,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 8000,
+          "gain_db": -2.0
+        },
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 3,
+          "attack_ms": 12,
+          "release_ms": 170,
+          "knee_db": 6.0
+        },
+        "drive": 0.35
+      },
+      "lead_vocal": {
+        "highpass_hz": 130,
+        "peaks": [
+          {
+            "hz": 2800,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -11,
+          "ratio": 3.5,
+          "attack_ms": 6,
+          "release_ms": 140,
+          "knee_db": 6.0
+        },
+        "drive": 0.08,
+        "reverb_send": 0.15
+      },
+      "backing_vocal": {
+        "gain_db": -5.0,
+        "highpass_hz": 180,
+        "reverb_send": 0.2
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -10.5,
+    "true_peak_db": -1.0,
+    "highpass_hz": 32,
+    "low_shelf": {
+      "hz": 105,
+      "gain_db": 1.0
+    },
+    "peaks": [
+      {
+        "hz": 300,
+        "gain_db": -1.0,
+        "q": 1.0
+      },
+      {
+        "hz": 3000,
+        "gain_db": 1.5,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 8500,
+      "gain_db": -0.5
+    },
+    "saturation": 0.3,
+    "tape": 0.35,
+    "width": 1.1,
+    "bass_mono_hz": 120
+  }
+}

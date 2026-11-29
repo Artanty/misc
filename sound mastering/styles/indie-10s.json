@@ -1,0 +1,227 @@
+{
+  "id": "indie-10s",
+  "name": "Indie '10s (AM)",
+  "genre": "indie / alternative",
+  "reference_songs": [
+    "Arctic Monkeys - Do I Wanna Know? (AM, 2013)",
+    "Arctic Monkeys - R U Mine? (AM, 2013)",
+    "Royal Blood - Out of the Black (2014)"
+  ],
+  "description": "Modern indie weight: huge tight low end, dry punchy drums, guitars with slap vibe, vocals riding on short bright reverb. Loud, modern, bass-forward master.",
+  "mix": {
+    "reverb": {
+      "decay_s": 1.2,
+      "tone_hz": 5000,
+      "predelay_ms": 15,
+      "damping": 0.5
+    },
+    "roles": {
+      "kick": {
+        "gain_db": 0.5,
+        "highpass_hz": 40,
+        "low_shelf": {
+          "hz": 95,
+          "gain_db": 3.0
+        },
+        "peaks": [
+          {
+            "hz": 400,
+            "gain_db": -3.0,
+            "q": 1.0
+          },
+          {
+            "hz": 2000,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 4.5,
+          "attack_ms": 4,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.15
+      },
+      "snare": {
+        "gain_db": -0.5,
+        "highpass_hz": 120,
+        "peaks": [
+          {
+            "hz": 450,
+            "gain_db": -2.0,
+            "q": 1.0
+          },
+          {
+            "hz": 2200,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 4,
+          "attack_ms": 4,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.1,
+        "reverb_send": 0.12
+      },
+      "hats": {
+        "gain_db": -6.0,
+        "highpass_hz": 400,
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": 0.5
+        }
+      },
+      "drums": {
+        "highpass_hz": 50,
+        "comp": {
+          "threshold_db": -10,
+          "ratio": 3,
+          "attack_ms": 8,
+          "release_ms": 160,
+          "knee_db": 6.0
+        },
+        "drive": 0.1
+      },
+      "bass": {
+        "gain_db": 0.5,
+        "highpass_hz": 30,
+        "low_shelf": {
+          "hz": 80,
+          "gain_db": 3.0
+        },
+        "peaks": [
+          {
+            "hz": 250,
+            "gain_db": 1.0,
+            "q": 1.0
+          },
+          {
+            "hz": 800,
+            "gain_db": -1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -15,
+          "ratio": 5,
+          "attack_ms": 8,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.15
+      },
+      "electric_guitar": {
+        "gain_db": -1.0,
+        "highpass_hz": 85,
+        "low_shelf": {
+          "hz": 180,
+          "gain_db": -2.0
+        },
+        "peaks": [
+          {
+            "hz": 1500,
+            "gain_db": 1.0,
+            "q": 1.0
+          },
+          {
+            "hz": 3500,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": -1.0
+        },
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 3,
+          "attack_ms": 15,
+          "release_ms": 180,
+          "knee_db": 6.0
+        },
+        "drive": 0.3,
+        "reverb_send": 0.15
+      },
+      "synth": {
+        "gain_db": -4.0,
+        "highpass_hz": 150,
+        "reverb_send": 0.3
+      },
+      "keys": {
+        "gain_db": -4.0,
+        "reverb_send": 0.25
+      },
+      "lead_vocal": {
+        "highpass_hz": 110,
+        "peaks": [
+          {
+            "hz": 2800,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": 1.0
+        },
+        "comp": {
+          "threshold_db": -10,
+          "ratio": 4,
+          "attack_ms": 5,
+          "release_ms": 130,
+          "knee_db": 6.0
+        },
+        "drive": 0.05,
+        "reverb_send": 0.25
+      },
+      "backing_vocal": {
+        "gain_db": -5.0,
+        "highpass_hz": 160,
+        "reverb_send": 0.35
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -8.5,
+    "true_peak_db": -0.8,
+    "highpass_hz": 30,
+    "low_shelf": {
+      "hz": 85,
+      "gain_db": 2.0
+    },
+    "peaks": [
+      {
+        "hz": 600,
+        "gain_db": -1.0,
+        "q": 1.0
+      },
+      {
+        "hz": 2500,
+        "gain_db": 1.5,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 9500,
+      "gain_db": 1.0
+    },
+    "saturation": 0.3,
+    "tape": 0.15,
+    "width": 1.2,
+    "bass_mono_hz": 100,
+    "glue_comp": {
+      "threshold_db": -8,
+      "ratio": 2,
+      "attack_ms": 15,
+      "release_ms": 200,
+      "knee_db": 6.0
+    }
+  }
+}

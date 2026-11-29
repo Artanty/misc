@@ -1,0 +1,10 @@
+# runtime data: uploaded projects and bounced masters
+uploads/
+
+# generated test audio (regenerate with:
+#   python tests/make_demo_song.py && python tests/run_pipeline_test.py )
+tests/bounces/
+tests/demo_song/
+
+__pycache__/
+*.pyc

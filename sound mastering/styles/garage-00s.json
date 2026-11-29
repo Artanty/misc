@@ -1,0 +1,161 @@
+{
+  "id": "garage-00s",
+  "name": "Garage '00s",
+  "genre": "punk / garage rock",
+  "reference_songs": [
+    "The White Stripes - Seven Nation Army (Elephant, 2003)",
+    "The Strokes - Last Nite (Is This It, 2001)",
+    "The Hives - Hate to Say I Told You So (2000)"
+  ],
+  "description": "Lo-fi, saturated and narrow. Crunched drums, mid-humped guitars, close dry vocals, heavy drive everywhere, deliberately raw master.",
+  "mix": {
+    "reverb": {
+      "decay_s": 1.1,
+      "tone_hz": 3800,
+      "predelay_ms": 8,
+      "damping": 0.75
+    },
+    "roles": {
+      "kick": {
+        "highpass_hz": 45,
+        "low_shelf": {
+          "hz": 110,
+          "gain_db": 1.5
+        },
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 4,
+          "attack_ms": 5,
+          "release_ms": 140,
+          "knee_db": 6.0
+        },
+        "drive": 0.3
+      },
+      "snare": {
+        "highpass_hz": 140,
+        "comp": {
+          "threshold_db": -11,
+          "ratio": 4.5,
+          "attack_ms": 4,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.35,
+        "reverb_send": 0.18
+      },
+      "hats": {
+        "gain_db": -8.0,
+        "highpass_hz": 500,
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": -2.0
+        }
+      },
+      "drums": {
+        "highpass_hz": 55,
+        "comp": {
+          "threshold_db": -9,
+          "ratio": 3.5,
+          "attack_ms": 8,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.3
+      },
+      "bass": {
+        "highpass_hz": 35,
+        "low_shelf": {
+          "hz": 90,
+          "gain_db": 2.0
+        },
+        "comp": {
+          "threshold_db": -15,
+          "ratio": 5,
+          "attack_ms": 10,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.2
+      },
+      "electric_guitar": {
+        "highpass_hz": 85,
+        "low_shelf": {
+          "hz": 180,
+          "gain_db": -1.5
+        },
+        "peaks": [
+          {
+            "hz": 600,
+            "gain_db": -1.5,
+            "q": 1.0
+          },
+          {
+            "hz": 2200,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 7500,
+          "gain_db": -3.0
+        },
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 4,
+          "attack_ms": 12,
+          "release_ms": 170,
+          "knee_db": 6.0
+        },
+        "drive": 0.45
+      },
+      "lead_vocal": {
+        "highpass_hz": 140,
+        "peaks": [
+          {
+            "hz": 2200,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -11,
+          "ratio": 3.5,
+          "attack_ms": 6,
+          "release_ms": 130,
+          "knee_db": 6.0
+        },
+        "drive": 0.15,
+        "reverb_send": 0.12
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -10.0,
+    "true_peak_db": -1.0,
+    "highpass_hz": 35,
+    "low_shelf": {
+      "hz": 110,
+      "gain_db": 1.0
+    },
+    "peaks": [
+      {
+        "hz": 700,
+        "gain_db": -1.0,
+        "q": 1.0
+      },
+      {
+        "hz": 2500,
+        "gain_db": 1.5,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 8500,
+      "gain_db": -1.0
+    },
+    "saturation": 0.5,
+    "tape": 0.5,
+    "width": 0.8,
+    "bass_mono_hz": 140
+  }
+}

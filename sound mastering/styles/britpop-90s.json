@@ -1,0 +1,188 @@
+{
+  "id": "britpop-90s",
+  "name": "Britpop '90s",
+  "genre": "rock / britpop",
+  "reference_songs": [
+    "Oasis - Don't Look Back in Anger ((What's the Story) Morning Glory?, 1995)",
+    "Oasis - Wonderwall ((What's the Story) Morning Glory?, 1995)",
+    "Blur - Song 2 (1997)"
+  ],
+  "description": "Thick wide guitar layers, bright hats, big snare with splash, natural but present vocals. Bright, confident '90s CD loudness.",
+  "mix": {
+    "reverb": {
+      "decay_s": 1.8,
+      "tone_hz": 5000,
+      "predelay_ms": 18,
+      "damping": 0.5
+    },
+    "roles": {
+      "kick": {
+        "gain_db": -1.5,
+        "highpass_hz": 40,
+        "low_shelf": {
+          "hz": 100,
+          "gain_db": 1.0
+        },
+        "peaks": [
+          {
+            "hz": 350,
+            "gain_db": -2.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -15,
+          "ratio": 3,
+          "attack_ms": 10,
+          "release_ms": 200,
+          "knee_db": 6.0
+        }
+      },
+      "snare": {
+        "gain_db": 0.5,
+        "highpass_hz": 120,
+        "peaks": [
+          {
+            "hz": 1800,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 3.5,
+          "attack_ms": 6,
+          "release_ms": 160,
+          "knee_db": 6.0
+        },
+        "reverb_send": 0.25
+      },
+      "hats": {
+        "gain_db": -5.0,
+        "highpass_hz": 300,
+        "high_shelf": {
+          "hz": 10000,
+          "gain_db": 1.0
+        }
+      },
+      "cymbals": {
+        "gain_db": -3.5,
+        "highpass_hz": 220,
+        "reverb_send": 0.2
+      },
+      "drums": {
+        "highpass_hz": 50,
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 2.5,
+          "attack_ms": 12,
+          "release_ms": 220,
+          "knee_db": 6.0
+        },
+        "reverb_send": 0.15
+      },
+      "bass": {
+        "highpass_hz": 32,
+        "low_shelf": {
+          "hz": 90,
+          "gain_db": 2.0
+        },
+        "comp": {
+          "threshold_db": -17,
+          "ratio": 4,
+          "attack_ms": 12,
+          "release_ms": 200,
+          "knee_db": 6.0
+        },
+        "drive": 0.1
+      },
+      "electric_guitar": {
+        "highpass_hz": 75,
+        "low_shelf": {
+          "hz": 160,
+          "gain_db": 1.0
+        },
+        "peaks": [
+          {
+            "hz": 450,
+            "gain_db": -1.0,
+            "q": 1.0
+          },
+          {
+            "hz": 2500,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 8500,
+          "gain_db": -1.0
+        },
+        "comp": {
+          "threshold_db": -14,
+          "ratio": 3,
+          "attack_ms": 18,
+          "release_ms": 200,
+          "knee_db": 6.0
+        },
+        "drive": 0.3,
+        "reverb_send": 0.08
+      },
+      "lead_vocal": {
+        "highpass_hz": 120,
+        "peaks": [
+          {
+            "hz": 3000,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 3,
+          "attack_ms": 8,
+          "release_ms": 160,
+          "knee_db": 6.0
+        },
+        "drive": 0.05,
+        "reverb_send": 0.22
+      },
+      "backing_vocal": {
+        "gain_db": -4.0,
+        "highpass_hz": 160,
+        "reverb_send": 0.3
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -10.5,
+    "true_peak_db": -1.0,
+    "highpass_hz": 30,
+    "low_shelf": {
+      "hz": 100,
+      "gain_db": 1.0
+    },
+    "peaks": [
+      {
+        "hz": 3200,
+        "gain_db": 1.5,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 9500,
+      "gain_db": 1.0
+    },
+    "saturation": 0.3,
+    "tape": 0.35,
+    "width": 1.2,
+    "bass_mono_hz": 110,
+    "glue_comp": {
+      "threshold_db": -11,
+      "ratio": 1.5,
+      "attack_ms": 30,
+      "release_ms": 300,
+      "knee_db": 6.0
+    }
+  }
+}

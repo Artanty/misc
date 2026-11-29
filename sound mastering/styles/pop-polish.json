@@ -1,0 +1,242 @@
+{
+  "id": "pop-polish",
+  "name": "Pop Polish (Max Martin)",
+  "genre": "pop",
+  "reference_songs": [
+    "Britney Spears - ...Baby One More Time (1999)",
+    "P!nk - So What (Funhouse, 2008)",
+    "Taylor Swift - Shake It Off (1989, 2014)"
+  ],
+  "description": "Max Martin-school pop-rock: ultra tight drums, scooped glossy guitars, razor vocals, loud clean master with silky air.",
+  "mix": {
+    "reverb": {
+      "decay_s": 1.5,
+      "tone_hz": 6500,
+      "predelay_ms": 15,
+      "damping": 0.4
+    },
+    "roles": {
+      "kick": {
+        "highpass_hz": 45,
+        "low_shelf": {
+          "hz": 100,
+          "gain_db": 2.5
+        },
+        "peaks": [
+          {
+            "hz": 420,
+            "gain_db": -3.0,
+            "q": 1.0
+          },
+          {
+            "hz": 3500,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 4.5,
+          "attack_ms": 4,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.1
+      },
+      "snare": {
+        "highpass_hz": 130,
+        "peaks": [
+          {
+            "hz": 450,
+            "gain_db": -2.0,
+            "q": 1.0
+          },
+          {
+            "hz": 2000,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -11,
+          "ratio": 5,
+          "attack_ms": 3,
+          "release_ms": 110,
+          "knee_db": 6.0
+        },
+        "drive": 0.08,
+        "reverb_send": 0.18
+      },
+      "hats": {
+        "gain_db": -5.0,
+        "highpass_hz": 380,
+        "high_shelf": {
+          "hz": 11000,
+          "gain_db": 2.0
+        }
+      },
+      "drums": {
+        "highpass_hz": 50,
+        "comp": {
+          "threshold_db": -10,
+          "ratio": 3,
+          "attack_ms": 8,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.08
+      },
+      "bass": {
+        "highpass_hz": 30,
+        "low_shelf": {
+          "hz": 80,
+          "gain_db": 2.5
+        },
+        "peaks": [
+          {
+            "hz": 150,
+            "gain_db": 1.0,
+            "q": 1.0
+          },
+          {
+            "hz": 650,
+            "gain_db": -1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -15,
+          "ratio": 5,
+          "attack_ms": 8,
+          "release_ms": 140,
+          "knee_db": 6.0
+        },
+        "drive": 0.1
+      },
+      "electric_guitar": {
+        "gain_db": -2.0,
+        "highpass_hz": 90,
+        "low_shelf": {
+          "hz": 180,
+          "gain_db": -2.5
+        },
+        "peaks": [
+          {
+            "hz": 500,
+            "gain_db": -2.0,
+            "q": 1.0
+          },
+          {
+            "hz": 3200,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 10000,
+          "gain_db": 1.5
+        },
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 3.5,
+          "attack_ms": 10,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.2
+      },
+      "acoustic_guitar": {
+        "gain_db": -4.0,
+        "highpass_hz": 100,
+        "high_shelf": {
+          "hz": 10000,
+          "gain_db": 1.0
+        },
+        "reverb_send": 0.15
+      },
+      "synth": {
+        "gain_db": -3.0,
+        "highpass_hz": 120,
+        "high_shelf": {
+          "hz": 9500,
+          "gain_db": 1.0
+        },
+        "reverb_send": 0.2
+      },
+      "lead_vocal": {
+        "gain_db": 0.5,
+        "highpass_hz": 110,
+        "peaks": [
+          {
+            "hz": 700,
+            "gain_db": -1.5,
+            "q": 1.0
+          },
+          {
+            "hz": 3300,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 11000,
+          "gain_db": 2.0
+        },
+        "comp": {
+          "threshold_db": -8,
+          "ratio": 4.5,
+          "attack_ms": 4,
+          "release_ms": 110,
+          "knee_db": 6.0
+        },
+        "drive": 0.04,
+        "reverb_send": 0.16
+      },
+      "backing_vocal": {
+        "gain_db": -4.0,
+        "highpass_hz": 150,
+        "high_shelf": {
+          "hz": 10500,
+          "gain_db": 1.5
+        },
+        "reverb_send": 0.25
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -8.5,
+    "true_peak_db": -0.8,
+    "highpass_hz": 30,
+    "low_shelf": {
+      "hz": 95,
+      "gain_db": 1.5
+    },
+    "peaks": [
+      {
+        "hz": 280,
+        "gain_db": -1.0,
+        "q": 1.0
+      },
+      {
+        "hz": 3300,
+        "gain_db": 2.0,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 11000,
+      "gain_db": 2.0
+    },
+    "saturation": 0.2,
+    "tape": 0.1,
+    "width": 1.25,
+    "bass_mono_hz": 100,
+    "glue_comp": {
+      "threshold_db": -8,
+      "ratio": 2,
+      "attack_ms": 15,
+      "release_ms": 200,
+      "knee_db": 6.0
+    }
+  }
+}

@@ -1,0 +1,166 @@
+{
+  "id": "punk-77",
+  "name": "Punk '77",
+  "genre": "punk",
+  "reference_songs": [
+    "Ramones - Blitzkrieg Bop (Ramones, 1976)",
+    "The Clash - London Calling (1979)",
+    "Sex Pistols - God Save the Queen (1977)"
+  ],
+  "description": "Fast, raw and narrow-stereo. Compressed dry drums, walls of crunchy midrange guitars, shouty lead vocal. Heavy saturation, mono-ish low end.",
+  "mix": {
+    "reverb": {
+      "decay_s": 0.9,
+      "tone_hz": 4000,
+      "predelay_ms": 5,
+      "damping": 0.8
+    },
+    "roles": {
+      "kick": {
+        "gain_db": -1.0,
+        "highpass_hz": 40,
+        "low_shelf": {
+          "hz": 110,
+          "gain_db": 1.0
+        },
+        "comp": {
+          "threshold_db": -14,
+          "ratio": 4,
+          "attack_ms": 6,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.2
+      },
+      "snare": {
+        "gain_db": 0.5,
+        "highpass_hz": 150,
+        "peaks": [
+          {
+            "hz": 2000,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 5,
+          "attack_ms": 4,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.25,
+        "reverb_send": 0.15
+      },
+      "hats": {
+        "gain_db": -8.0,
+        "highpass_hz": 400
+      },
+      "drums": {
+        "highpass_hz": 60,
+        "comp": {
+          "threshold_db": -10,
+          "ratio": 3,
+          "attack_ms": 10,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.15
+      },
+      "bass": {
+        "highpass_hz": 35,
+        "low_shelf": {
+          "hz": 90,
+          "gain_db": 2.0
+        },
+        "comp": {
+          "threshold_db": -16,
+          "ratio": 5,
+          "attack_ms": 10,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.15
+      },
+      "electric_guitar": {
+        "highpass_hz": 90,
+        "low_shelf": {
+          "hz": 200,
+          "gain_db": -2.0
+        },
+        "peaks": [
+          {
+            "hz": 500,
+            "gain_db": -1.5,
+            "q": 1.0
+          },
+          {
+            "hz": 2500,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 8000,
+          "gain_db": -2.0
+        },
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 4,
+          "attack_ms": 15,
+          "release_ms": 180,
+          "knee_db": 6.0
+        },
+        "drive": 0.4
+      },
+      "lead_vocal": {
+        "highpass_hz": 150,
+        "peaks": [
+          {
+            "hz": 2500,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -10,
+          "ratio": 4,
+          "attack_ms": 6,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.12,
+        "reverb_send": 0.1
+      },
+      "backing_vocal": {
+        "gain_db": -5.0,
+        "highpass_hz": 200,
+        "reverb_send": 0.15
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -10.0,
+    "true_peak_db": -1.0,
+    "highpass_hz": 35,
+    "low_shelf": {
+      "hz": 110,
+      "gain_db": 1.0
+    },
+    "peaks": [
+      {
+        "hz": 2800,
+        "gain_db": 1.5,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 9000,
+      "gain_db": 0.5
+    },
+    "saturation": 0.45,
+    "tape": 0.2,
+    "width": 0.85,
+    "bass_mono_hz": 130
+  }
+}

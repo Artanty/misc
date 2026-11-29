@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>StyleBounce — multitrack style mastering</title>
+<link rel="stylesheet" href="/static/style.css"/>
+</head>
+<body>
+<header>
+  <div class="logo">🎸 <b>StyleBounce</b><span class="sub">multitrack → identify → style → master</span></div>
+  <nav><a href="https://github.com/sergree/matchering" target="_blank">Matchering</a>
+       <a href="https://github.com/adolfos94/demucs" target="_blank">Demucs</a></nav>
+</header>
+
+<main>
+  <section id="uploadSection" class="card">
+    <h2>1 · Drop your multitrack</h2>
+    <div id="dropzone">
+      <div class="dz-icon">📂</div>
+      <div><b>Drag &amp; drop stems here</b><br/>or click to select files — wav · flac · aiff · ogg · mp3</div>
+      <input id="fileInput" type="file" multiple accept=".wav,.flac,.aiff,.aif,.ogg,.opus,.mp3,.m4a"/>
+    </div>
+    <div class="hint">Tip: upload individual stems (kick.wav, bass.wav, lead_vox.wav…). One mixed file also works — install <a href="https://github.com/nomadkaraoke/python-audio-separator">audio-separator</a> or <a href="https://github.com/adolfos94/demucs">demucs</a> to auto-split it.</div>
+    <div id="uploadProgress" class="hidden">analyzing… <span id="upPct">0%</span></div>
+  </section>
+
+  <section id="projectSection" class="card hidden">
+    <h2>2 · Identified elements</h2>
+    <div class="analysis-cards">
+      <div class="acard"><div class="acard-label">Key</div><div class="acard-value" id="keyVal">–</div></div>
+      <div class="acard"><div class="acard-label">Tempo</div><div class="acard-value" id="tempoVal">–</div></div>
+      <div class="acard"><div class="acard-label">Length</div><div class="acard-value" id="durVal">–</div></div>
+      <div class="acard"><div class="acard-label">Stems</div><div class="acard-value" id="stemsVal">–</div></div>
+    </div>
+    <table id="stemsTable">
+      <thead><tr><th>File</th><th>Detected as</th><th>Confidence</th><th>Method</th><th>Level</th></tr></thead>
+      <tbody id="stemsBody"></tbody>
+    </table>
+    <div class="hint">Change a role from the dropdown if the guess is wrong — the style engine follows your choice.</div>
+  </section>
+
+  <section id="styleSection" class="card hidden">
+    <h2>3 · Pick a mastering style</h2>
+    <div id="stylesGrid" class="styles-grid"></div>
+    <div class="options-row">
+      <label class="opt"><input type="checkbox" id="mp3opt"/> also export MP3 320</label>
+      <label class="opt" title="Optional: master by matching a reference track (requires: pip install matchering)">reference file (optional):
+        <input type="file" id="refInput" accept=".wav,.flac,.aiff,.mp3"/>
+      </label>
+      <button id="bounceBtn" class="primary">🎚 Bounce styled master</button>
+    </div>
+    <div id="bounceStatus" class="hidden"></div>
+  </section>
+
+  <section id="resultSection" class="card hidden">
+    <h2>4 · Result</h2>
+    <div id="resultInfo" class="result-info"></div>
+    <div class="ab-player">
+      <button id="abDry" class="ab-btn">A · Dry mix</button>
+      <button id="abMaster" class="ab-btn active">B · Styled master</button>
+      <audio id="player" controls></audio>
+    </div>
+    <div class="downloads">
+      <a id="dlMaster" class="dl-btn" download>⬇ Master WAV</a>
+      <a id="dlDry" class="dl-btn" download>⬇ Dry mix WAV</a>
+      <a id="dlMp3" class="dl-btn hidden" download>⬇ MP3 320</a>
+    </div>
+  </section>
+</main>
+
+<footer>StyleBounce — local style mastering pipeline · DSP: numpy/scipy · concepts from Matchering, Demucs, MixingStyleTransfer</footer>
+<script src="/static/app.js"></script>
+</body>
+</html>

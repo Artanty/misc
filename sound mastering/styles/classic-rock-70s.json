@@ -1,0 +1,204 @@
+{
+  "id": "classic-rock-70s",
+  "name": "Classic Rock '70s",
+  "genre": "rock",
+  "reference_songs": [
+    "Led Zeppelin - When the Levee Breaks (Led Zeppelin IV, 1971)",
+    "Led Zeppelin - Rock and Roll (Led Zeppelin IV, 1971)",
+    "Deep Purple - Smoke on the Water (Machine Head, 1972)"
+  ],
+  "description": "Warm, dynamic and roomy. Big chamber drums, round bass, wall-of-warm guitars, natural mid-forward vocals. Tape-heavy, darker top end, gentle loudness.",
+  "mix": {
+    "reverb": {
+      "decay_s": 2.2,
+      "tone_hz": 4200,
+      "predelay_ms": 25,
+      "damping": 0.6
+    },
+    "roles": {
+      "kick": {
+        "gain_db": -2.0,
+        "highpass_hz": 40,
+        "low_shelf": {
+          "hz": 90,
+          "gain_db": 1.0
+        },
+        "comp": {
+          "threshold_db": -16,
+          "ratio": 2.5,
+          "attack_ms": 15,
+          "release_ms": 250,
+          "knee_db": 6.0
+        },
+        "reverb_send": 0.15
+      },
+      "snare": {
+        "highpass_hz": 110,
+        "peaks": [
+          {
+            "hz": 2000,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -14,
+          "ratio": 3,
+          "attack_ms": 8,
+          "release_ms": 200,
+          "knee_db": 6.0
+        },
+        "drive": 0.12,
+        "reverb_send": 0.3
+      },
+      "hats": {
+        "gain_db": -7.0,
+        "highpass_hz": 350,
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": -2.0
+        }
+      },
+      "cymbals": {
+        "gain_db": -5.0,
+        "highpass_hz": 200,
+        "reverb_send": 0.25
+      },
+      "toms": {
+        "highpass_hz": 80,
+        "low_shelf": {
+          "hz": 150,
+          "gain_db": 1.0
+        },
+        "reverb_send": 0.35
+      },
+      "drums": {
+        "highpass_hz": 45,
+        "comp": {
+          "threshold_db": -14,
+          "ratio": 2,
+          "attack_ms": 20,
+          "release_ms": 300,
+          "knee_db": 6.0
+        },
+        "drive": 0.1,
+        "reverb_send": 0.25
+      },
+      "bass": {
+        "highpass_hz": 30,
+        "low_shelf": {
+          "hz": 85,
+          "gain_db": 2.5
+        },
+        "high_shelf": {
+          "hz": 7000,
+          "gain_db": -1.0
+        },
+        "comp": {
+          "threshold_db": -18,
+          "ratio": 3,
+          "attack_ms": 15,
+          "release_ms": 220,
+          "knee_db": 6.0
+        },
+        "drive": 0.08
+      },
+      "electric_guitar": {
+        "highpass_hz": 60,
+        "low_shelf": {
+          "hz": 130,
+          "gain_db": 1.0
+        },
+        "peaks": [
+          {
+            "hz": 3000,
+            "gain_db": 0.5,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 8000,
+          "gain_db": -2.5
+        },
+        "comp": {
+          "threshold_db": -16,
+          "ratio": 2.5,
+          "attack_ms": 25,
+          "release_ms": 250,
+          "knee_db": 6.0
+        },
+        "drive": 0.2
+      },
+      "acoustic_guitar": {
+        "gain_db": -3.0,
+        "highpass_hz": 90,
+        "high_shelf": {
+          "hz": 10000,
+          "gain_db": -1.0
+        },
+        "reverb_send": 0.25
+      },
+      "synth": {
+        "gain_db": -6.0,
+        "reverb_send": 0.3
+      },
+      "keys": {
+        "gain_db": -4.0,
+        "reverb_send": 0.3
+      },
+      "lead_vocal": {
+        "highpass_hz": 110,
+        "peaks": [
+          {
+            "hz": 2800,
+            "gain_db": 1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -14,
+          "ratio": 2.8,
+          "attack_ms": 10,
+          "release_ms": 200,
+          "knee_db": 6.0
+        },
+        "drive": 0.06,
+        "reverb_send": 0.28
+      },
+      "backing_vocal": {
+        "gain_db": -5.0,
+        "highpass_hz": 180,
+        "reverb_send": 0.35
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -12.0,
+    "true_peak_db": -1.2,
+    "highpass_hz": 28,
+    "low_shelf": {
+      "hz": 95,
+      "gain_db": 1.5
+    },
+    "peaks": [
+      {
+        "hz": 300,
+        "gain_db": 1.0,
+        "q": 0.8
+      },
+      {
+        "hz": 2500,
+        "gain_db": 0.8,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 9000,
+      "gain_db": -0.5
+    },
+    "saturation": 0.2,
+    "tape": 0.5,
+    "width": 1.05,
+    "bass_mono_hz": 100
+  }
+}

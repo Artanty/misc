@@ -1,0 +1,196 @@
+{
+  "id": "synthpop-modern",
+  "name": "Synth-Pop Gloss",
+  "genre": "pop",
+  "reference_songs": [
+    "The Weeknd - Blinding Lights (After Hours, 2019)",
+    "Depeche Mode - Enjoy the Silence (Violator, 1990)",
+    "a-ha - Take On Me (Hunting High and Low, 1985)"
+  ],
+  "description": "Bright glossy synth-pop: huge reverb snare, wide bright synths, dry punchy kick, airy loud master with wide stereo image.",
+  "mix": {
+    "reverb": {
+      "decay_s": 2.0,
+      "tone_hz": 6500,
+      "predelay_ms": 20,
+      "damping": 0.35
+    },
+    "roles": {
+      "kick": {
+        "highpass_hz": 38,
+        "low_shelf": {
+          "hz": 85,
+          "gain_db": 2.0
+        },
+        "peaks": [
+          {
+            "hz": 400,
+            "gain_db": -2.0,
+            "q": 1.0
+          },
+          {
+            "hz": 3000,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -13,
+          "ratio": 4,
+          "attack_ms": 5,
+          "release_ms": 130,
+          "knee_db": 6.0
+        }
+      },
+      "snare": {
+        "highpass_hz": 120,
+        "peaks": [
+          {
+            "hz": 2000,
+            "gain_db": 1.5,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -12,
+          "ratio": 4,
+          "attack_ms": 5,
+          "release_ms": 140,
+          "knee_db": 6.0
+        },
+        "reverb_send": 0.3
+      },
+      "hats": {
+        "gain_db": -4.0,
+        "highpass_hz": 400,
+        "high_shelf": {
+          "hz": 10000,
+          "gain_db": 2.0
+        }
+      },
+      "cymbals": {
+        "gain_db": -4.0,
+        "highpass_hz": 250,
+        "high_shelf": {
+          "hz": 9500,
+          "gain_db": 1.5
+        }
+      },
+      "bass": {
+        "highpass_hz": 30,
+        "low_shelf": {
+          "hz": 75,
+          "gain_db": 3.0
+        },
+        "peaks": [
+          {
+            "hz": 500,
+            "gain_db": -1.0,
+            "q": 1.0
+          }
+        ],
+        "comp": {
+          "threshold_db": -15,
+          "ratio": 5,
+          "attack_ms": 8,
+          "release_ms": 150,
+          "knee_db": 6.0
+        },
+        "drive": 0.1
+      },
+      "electric_guitar": {
+        "gain_db": -3.0,
+        "highpass_hz": 90,
+        "high_shelf": {
+          "hz": 9000,
+          "gain_db": 1.0
+        },
+        "drive": 0.15,
+        "reverb_send": 0.2
+      },
+      "synth": {
+        "highpass_hz": 110,
+        "low_shelf": {
+          "hz": 140,
+          "gain_db": -1.0
+        },
+        "high_shelf": {
+          "hz": 9500,
+          "gain_db": 1.5
+        },
+        "comp": {
+          "threshold_db": -15,
+          "ratio": 2.5,
+          "attack_ms": 15,
+          "release_ms": 200,
+          "knee_db": 6.0
+        },
+        "reverb_send": 0.2
+      },
+      "keys": {
+        "gain_db": -2.0,
+        "highpass_hz": 100,
+        "reverb_send": 0.25
+      },
+      "lead_vocal": {
+        "highpass_hz": 105,
+        "peaks": [
+          {
+            "hz": 3200,
+            "gain_db": 2.0,
+            "q": 1.0
+          }
+        ],
+        "high_shelf": {
+          "hz": 10500,
+          "gain_db": 2.0
+        },
+        "comp": {
+          "threshold_db": -9,
+          "ratio": 4,
+          "attack_ms": 5,
+          "release_ms": 120,
+          "knee_db": 6.0
+        },
+        "drive": 0.05,
+        "reverb_send": 0.2
+      },
+      "backing_vocal": {
+        "gain_db": -4.0,
+        "highpass_hz": 160,
+        "reverb_send": 0.3
+      }
+    }
+  },
+  "master": {
+    "target_lufs": -8.0,
+    "true_peak_db": -0.8,
+    "highpass_hz": 30,
+    "low_shelf": {
+      "hz": 90,
+      "gain_db": 1.5
+    },
+    "peaks": [
+      {
+        "hz": 3200,
+        "gain_db": 1.5,
+        "q": 1.0
+      }
+    ],
+    "high_shelf": {
+      "hz": 11000,
+      "gain_db": 2.0
+    },
+    "saturation": 0.2,
+    "tape": 0.1,
+    "width": 1.3,
+    "bass_mono_hz": 90,
+    "glue_comp": {
+      "threshold_db": -8,
+      "ratio": 2,
+      "attack_ms": 15,
+      "release_ms": 200,
+      "knee_db": 6.0
+    }
+  }
+}
