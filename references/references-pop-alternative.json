@@ -1,0 +1,2130 @@
+[
+  {
+    "id": "the-beatles-rubber-soul",
+    "artist": "The Beatles",
+    "album": "Rubber Soul",
+    "year": 1965,
+    "genres": ["pop", "rock"],
+    "country": "UK",
+    "pattern": "big-word",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": ["#5a3a22", "#c9a96a", "#2b1c10"],
+    "artistPos": "none",
+    "titlePos": "top-right",
+    "notes": "Only the title appears: 'Rubber Soul' in vertically stretched, warped serif letters anchored in the top-right corner; no artist name at all. The lettering distortion mimics the fish-eye perspective of the band photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Rubber_Soul",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Beatles+Rubber+Soul"
+    }
+  },
+  {
+    "id": "the-beach-boys-pet-sounds",
+    "artist": "The Beach Boys",
+    "album": "Pet Sounds",
+    "year": 1966,
+    "genres": ["art-pop", "baroque-pop"],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": ["#2b3d1f", "#c9b26b", "#8a9a5b"],
+    "artistPos": "none",
+    "titlePos": "none",
+    "notes": "Text-free front cover: green-tinted photo of the band feeding goats at a petting zoo carries no type at all; title and credits live on the back. To imitate, keep the photo clean and relegate any label to a spine-like strip.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Pet_Sounds",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Beach+Boys+Pet+Sounds"
+    }
+  },
+  {
+    "id": "the-beatles-sgt-peppers-lonely-hearts-club-band",
+    "artist": "The Beatles",
+    "album": "Sgt. Pepper's Lonely Hearts Club Band",
+    "year": 1967,
+    "genres": ["psychedelic-pop", "art-pop"],
+    "country": "UK",
+    "pattern": "logo-lockup",
+    "fontClass": "psychedelic",
+    "casing": "title",
+    "palette": ["#d4af37", "#8b0000", "#3b2f8f"],
+    "artistPos": "middle-center",
+    "titlePos": "middle-center",
+    "notes": "Band name and title are painted around a floral drum skin in the lower half of the crowded waxwork collage, reading as a circular badge; no typeset text anywhere else. The type is huge relative to the crowd but stays inside the drum oval.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Sgt._Pepper%27s_Lonely_Hearts_Club_Band",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Beatles+Sgt+Pepper%27s+Lonely+Hearts+Club+Band"
+    }
+  },
+  {
+    "id": "cream-disraeli-gears",
+    "artist": "Cream",
+    "album": "Disraeli Gears",
+    "year": 1967,
+    "genres": ["psychedelic-rock", "blues-rock"],
+    "country": "UK",
+    "pattern": "centered-stack",
+    "fontClass": "psychedelic",
+    "casing": "upper",
+    "palette": ["#e85d2a", "#f2c94c", "#7a3b8f"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "'CREAM' in hot orange-pink psychedelic hand-lettering curves across the top of Martin Sharp's flower-machine painting, with 'DISRAELI GEARS' in smaller matching lettering right beneath; both centered and warped to echo the paint swirls.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Disraeli_Gears",
+      "mb": "https://musicbrainz.org/search?type=release&query=Cream+Disraeli+Gears"
+    }
+  },
+  {
+    "id": "the-velvet-underground-nico",
+    "artist": "The Velvet Underground",
+    "album": "The Velvet Underground & Nico",
+    "year": 1967,
+    "genres": ["art-rock", "proto-punk"],
+    "country": "US",
+    "pattern": "side-edge",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": ["#111111", "#f5f0e6", "#e6c93c"],
+    "artistPos": "middle-right",
+    "titlePos": "middle-right",
+    "notes": "The banana sits alone on an off-white field; the only type is 'the velvet underground & nico' in one thin lowercase line running vertically down the right edge, black, tiny relative to the image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Velvet_Underground_%26_Nico",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Velvet+Underground+%26+Nico"
+    }
+  },
+  {
+    "id": "the-doors-the-doors",
+    "artist": "The Doors",
+    "album": "The Doors",
+    "year": 1967,
+    "genres": ["psychedelic-rock", "blues-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": ["#f0e6c8", "#1a1a2e", "#c9843a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Hand-lettered 'The Doors' in pale cream sits in the top-left corner over the dark photo of the band around a steel globe; the title is folded into the same hand-drawn lockup rather than set separately.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Doors_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Doors+The+Doors"
+    }
+  },
+  {
+    "id": "the-beatles-white-album",
+    "artist": "The Beatles",
+    "album": "The Beatles (White Album)",
+    "year": 1968,
+    "genres": ["art-rock", "pop"],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f5f5f5", "#b0b0b0", "#333333"],
+    "artistPos": "top-left",
+    "titlePos": "none",
+    "notes": "Pure white gatefold; the sole marking is 'The Beatles' embossed in pale grey near the top-left. Emptiness is the design — imitate with debossed-style lettering and nothing else.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Beatles+The+Beatles"
+    }
+  },
+  {
+    "id": "small-faces-ogdens-nut-gone-flake",
+    "artist": "Small Faces",
+    "album": "Ogdens' Nut Gone Flake",
+    "year": 1968,
+    "genres": ["psychedelic-pop", "art-rock"],
+    "country": "UK",
+    "pattern": "frame",
+    "fontClass": "psychedelic",
+    "casing": "upper",
+    "palette": ["#d4af37", "#3a3a3a", "#e8e8e8"],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Round picture disc: concentric circular text 'SMALL FACES' and 'OGDENS' NUT GONE FLAKE' rings the outer edge of the collage, reading around the circumference — type follows the disc geometry, no straight baselines.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Ogdens%27_Nut_Gone_Flake",
+      "mb": "https://musicbrainz.org/search?type=release&query=Small+Faces+Ogdens+Nut+Gone+Flake"
+    }
+  },
+  {
+    "id": "the-rolling-stones-beggars-banquet",
+    "artist": "The Rolling Stones",
+    "album": "Beggars Banquet",
+    "year": 1968,
+    "genres": ["blues-rock", "rock"],
+    "country": "UK",
+    "pattern": "centered-stack",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f5f0e6", "#2a2a2a", "#8a8a8a"],
+    "artistPos": "middle-center",
+    "titlePos": "middle-center",
+    "notes": "Original sleeve is styled as a formal dinner invitation: small centered engraved-serif lines ('The Rolling Stones request...' / title) on an unadorned cream card — classic invitation typography with generous margins.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Beggars_Banquet",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Rolling+Stones+Beggars+Banquet"
+    }
+  },
+  {
+    "id": "the-beatles-abbey-road",
+    "artist": "The Beatles",
+    "album": "Abbey Road",
+    "year": 1969,
+    "genres": ["pop", "rock"],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": ["#1a1a1a", "#f2f2f2", "#6a6a6a"],
+    "artistPos": "none",
+    "titlePos": "none",
+    "notes": "No text whatsoever on the famous zebra-crossing photo; label info appears only on the back. To mimic, leave the frame completely untouched.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Abbey_Road",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Beatles+Abbey+Road"
+    }
+  },
+  {
+    "id": "simon-garfunkel-bridge-over-troubled-water",
+    "artist": "Simon & Garfunkel",
+    "album": "Bridge Over Troubled Water",
+    "year": 1970,
+    "genres": ["folk-pop", "singer-songwriter"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f5f0e6", "#3a3a3a", "#8a6a4a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white serif caps stacked in the top-left corner over the low-angle photo of the duo: 'Simon & Garfunkel' on one line, the long title wrapped beneath, both left-aligned with a slim margin.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Bridge_Over_Troubled_Water",
+      "mb": "https://musicbrainz.org/search?type=release&query=Simon+%26+Garfunkel+Bridge+Over+Troubled+Water"
+    }
+  },
+  {
+    "id": "the-rolling-stones-sticky-fingers",
+    "artist": "The Rolling Stones",
+    "album": "Sticky Fingers",
+    "year": 1971,
+    "genres": ["rock", "blues-rock"],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "geometric-sans",
+    "casing": "title",
+    "palette": ["#2b4a8f", "#c9b26a", "#e8e8e8"],
+    "artistPos": "none",
+    "titlePos": "none",
+    "notes": "Warhol's jeans close-up carries zero type on the front (the working zipper was the concept); even the band name is absent. Imitation = keep the photo bare.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Sticky_Fingers",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Rolling+Stones+Sticky+Fingers"
+    }
+  },
+  {
+    "id": "marvin-gaye-whats-going-on",
+    "artist": "Marvin Gaye",
+    "album": "What's Going On",
+    "year": 1971,
+    "genres": ["soul", "r&b"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#2a2a2a", "#8a8a8a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White serif lines in the top-left over the rain-on-forehead portrait: artist name above the title, both small and left-aligned so the emotional close-up dominates.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/What%27s_Going_On_(Marvin_Gaye_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Marvin+Gaye+What%27s+Going+On"
+    }
+  },
+  {
+    "id": "nick-drake-pink-moon",
+    "artist": "Nick Drake",
+    "album": "Pink Moon",
+    "year": 1972,
+    "genres": ["folk", "singer-songwriter"],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": ["#f0d8d8", "#e8e0d0", "#8a5a5a"],
+    "artistPos": "none",
+    "titlePos": "none",
+    "notes": "Pink-toned drawing of moons and foliage with no type on the front at all. Imitation: a tiny hand-lettered title tucked among the illustration, otherwise untouched.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Pink_Moon",
+      "mb": "https://musicbrainz.org/search?type=release&query=Nick+Drake+Pink+Moon"
+    }
+  },
+  {
+    "id": "david-bowie-ziggy-stardust",
+    "artist": "David Bowie",
+    "album": "The Rise and Fall of Ziggy Stardust and the Spiders from Mars",
+    "year": 1972,
+    "genres": ["glam-rock", "art-rock"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#1c1c1c", "#d8b25a", "#c94f38"],
+    "artistPos": "bottom-right",
+    "titlePos": "bottom-right",
+    "notes": "Dark condensed caps pinned to the bottom-right pavement: 'DAVID BOWIE' with the long title in smaller caps beneath, left-aligned inside the corner; the K. WEST sign above stays the focal point.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_Ziggy_Stardust_and_the_Spiders_from_Mars",
+      "mb": "https://musicbrainz.org/search?type=release&query=David+Bowie+Ziggy+Stardust"
+    }
+  },
+  {
+    "id": "lou-reed-transformer",
+    "artist": "Lou Reed",
+    "album": "Transformer",
+    "year": 1972,
+    "genres": ["glam-rock", "art-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#1c1c1c", "#c02020"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Compact white text block in the top-left over the Mick Rock silhouette photo: 'Lou Reed' caps line with 'Transformer' beneath it; the red wall stripe remains the only saturated color.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Transformer_(Lou_Reed_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Lou+Reed+Transformer"
+    }
+  },
+  {
+    "id": "david-bowie-aladdin-sane",
+    "artist": "David Bowie",
+    "album": "Aladdin Sane",
+    "year": 1973,
+    "genres": ["glam-rock", "art-pop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": ["#c8202f", "#e8b4c8", "#f2f2f2"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Chunky red display caps in the bottom-left corner: 'DAVID BOWIE' above 'ALADDIN SANE', both lines left-aligned; the red type rhymes with the lightning-bolt makeup across the pale portrait.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Aladdin_Sane",
+      "mb": "https://musicbrainz.org/search?type=release&query=David+Bowie+Aladdin+Sane"
+    }
+  },
+  {
+    "id": "elton-john-goodbye-yellow-brick-road",
+    "artist": "Elton John",
+    "album": "Goodbye Yellow Brick Road",
+    "year": 1973,
+    "genres": ["glam-pop", "piano-pop"],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": ["#c8202f", "#e8c838", "#2a2a2a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Red painterly caps 'ELTON JOHN' run across the top of the Wizard-of-Oz mural with the title beneath in the same hand-painted lettering — type is painted straight into the artwork, following the mural style.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Goodbye_Yellow_Brick_Road",
+      "mb": "https://musicbrainz.org/search?type=release&query=Elton+John+Goodbye+Yellow+Brick+Road"
+    }
+  },
+  {
+    "id": "patti-smith-horses",
+    "artist": "Patti Smith",
+    "album": "Horses",
+    "year": 1975,
+    "genres": ["art-punk", "singer-songwriter"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "typewriter",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#1a1a1a", "#c0c0c0"],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "On the Mapplethorpe B&W portrait, small white lowercase 'patti smith' sits at the top-left and 'horses' mirrors it at the bottom-left — typewriter-plain lowercase in opposite corners, nothing else.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Horses_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Patti+Smith+Horses"
+    }
+  },
+  {
+    "id": "eagles-hotel-california",
+    "artist": "Eagles",
+    "album": "Hotel California",
+    "year": 1976,
+    "genres": ["rock", "pop"],
+    "country": "US",
+    "pattern": "logo-lockup",
+    "fontClass": "script",
+    "casing": "upper",
+    "palette": ["#2a2a2a", "#e0b05a", "#8a2a2a"],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "All typography lives inside the artwork: 'HOTEL CALIFORNIA' glows as the neon sign over the hotel entrance in the twilight photo; no added type, no artist name. Imitate by turning the title into a glowing in-scene sign.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Hotel_California_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Eagles+Hotel+California"
+    }
+  },
+  {
+    "id": "fleetwood-mac-rumours",
+    "artist": "Fleetwood Mac",
+    "album": "Rumours",
+    "year": 1977,
+    "genres": ["soft-rock", "pop"],
+    "country": "UK/US",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#c9a227", "#3a2a1a", "#202020"],
+    "artistPos": "bottom-right",
+    "titlePos": "bottom-right",
+    "notes": "Small gold serif caps in the bottom-right over the dark stage portrait: 'FLEETWOOD MAC' above 'RUMOURS'; deliberately understated so the gold lettering glints against the black clothes.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Rumours",
+      "mb": "https://musicbrainz.org/search?type=release&query=Fleetwood+Mac+Rumours"
+    }
+  },
+  {
+    "id": "queen-news-of-the-world",
+    "artist": "Queen",
+    "album": "News of the World",
+    "year": 1977,
+    "genres": ["rock", "arena-pop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#c02020", "#f0f0f0", "#1a1a2e"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Red serif 'QUEEN' in the classic logo style top-left with the small white title line beneath, both kept clear of the robot-and-man sci-fi painting.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/News_of_the_World_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Queen+News+of+the+World"
+    }
+  },
+  {
+    "id": "sex-pistols-never-mind-the-bollocks",
+    "artist": "Sex Pistols",
+    "album": "Never Mind the Bollocks, Here's the Sex Pistols",
+    "year": 1977,
+    "genres": ["punk-rock"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "wide-display",
+    "casing": "title",
+    "palette": ["#e89ac8", "#e8d820", "#f0f0f0"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Flat pink field; 'Sex Pistols' in huge yellow/pink ransom-note display letters (with X'd-out characters) stacked top-left, and the album title squeezed into a small white bar directly beneath — cut-and-paste collage lettering does all the shouting.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Never_Mind_the_Bollocks,_Here%27s_the_Sex_Pistols",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sex+Pistols+Never+Mind+the+Bollocks"
+    }
+  },
+  {
+    "id": "david-bowie-heroes",
+    "artist": "David Bowie",
+    "album": "\"Heroes\"",
+    "year": 1977,
+    "genres": ["art-rock", "electronic"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "mixed",
+    "palette": ["#f2f2f2", "#2a2a2a", "#8a4a2a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Minimal white sans in the empty upper-left of the Sukita photo: 'DAVID BOWIE' in caps with the quoted title '\"Heroes\"' in a lighter line beneath; a handful of letters floating in the frame.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/%22Heroes%22_(David_Bowie_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=David+Bowie+Heroes"
+    }
+  },
+  {
+    "id": "talking-heads-more-songs-about-buildings-and-food",
+    "artist": "Talking Heads",
+    "album": "More Songs About Buildings and Food",
+    "year": 1978,
+    "genres": ["new-wave", "art-pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#f0f0f0", "#1a1a2e", "#b04a4a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White condensed caps block pinned top-left over the polaroid-mosaic portrait: 'TALKING HEADS' on line one, the deliberately overlong title wrapped in same-size caps beneath — a plain info card against the pixelated photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/More_Songs_About_Buildings_and_Food",
+      "mb": "https://musicbrainz.org/search?type=release&query=Talking+Heads+More+Songs+About+Buildings+and+Food"
+    }
+  },
+  {
+    "id": "blondie-parallel-lines",
+    "artist": "Blondie",
+    "album": "Parallel Lines",
+    "year": 1978,
+    "genres": ["new-wave", "pop"],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": ["#f5f5f5", "#1a1a2e", "#c0c0c0"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'BLONDIE' in big white display caps spans the upper area of the black-clad group portrait with 'Parallel Lines' in much smaller lettering beneath — artist reads as a marquee, title as a subtitle.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Parallel_Lines_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Blondie+Parallel+Lines"
+    }
+  },
+  {
+    "id": "kraftwerk-the-man-machine",
+    "artist": "Kraftwerk",
+    "album": "The Man-Machine",
+    "year": 1978,
+    "genres": ["electronic", "synth-pop"],
+    "country": "Germany",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "upper",
+    "palette": ["#c8202f", "#111111", "#f0f0f0"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Bauhaus-system cover: flat red panel with black silhouette, clean white sans caps 'KRAFTWERK / THE MAN-MACHINE' stacked top-left with generous margins — no effects, pure grid.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Man-Machine",
+      "mb": "https://musicbrainz.org/search?type=release&query=Kraftwerk+The+Man-Machine"
+    }
+  },
+  {
+    "id": "the-rolling-stones-some-girls",
+    "artist": "The Rolling Stones",
+    "album": "Some Girls",
+    "year": 1978,
+    "genres": ["rock", "disco-pop"],
+    "country": "UK",
+    "pattern": "frame",
+    "fontClass": "psychedelic",
+    "casing": "title",
+    "palette": ["#e8402a", "#f2d02a", "#1a1a1a"],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "The sleeve mimics a blister-pack / hair-salon card: band faces inside cut-out slots with title and credits typeset around the frame like packaging copy — text is part of the fake-product design.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Some_Girls",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Rolling+Stones+Some+Girls"
+    }
+  },
+  {
+    "id": "joy-division-unknown-pleasures",
+    "artist": "Joy Division",
+    "album": "Unknown Pleasures",
+    "year": 1979,
+    "genres": ["post-punk", "gothic-rock"],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "typewriter",
+    "casing": "lower",
+    "palette": ["#f5f5f5", "#111111", "#e8e8e8"],
+    "artistPos": "none",
+    "titlePos": "none",
+    "notes": "White sleeve, black pulsar-wave plot centered, no type on the front (credits live on the back). Imitation: leave the graphic bare and keep any label micro-sized at an edge.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Unknown_Pleasures",
+      "mb": "https://musicbrainz.org/search?type=release&query=Joy+Division+Unknown+Pleasures"
+    }
+  },
+  {
+    "id": "kraftwerk-computer-world",
+    "artist": "Kraftwerk",
+    "album": "Computer World",
+    "year": 1981,
+    "genres": ["electronic", "synth-pop"],
+    "country": "Germany",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "upper",
+    "palette": ["#1a3a8a", "#f0f0f0", "#7ab0e8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Same grid system as The Man-Machine: white sans caps stacked top-left over the blue monitor-heads artwork; name line, title line, flush left, generous margin.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Computer_World",
+      "mb": "https://musicbrainz.org/search?type=release&query=Kraftwerk+Computer+World"
+    }
+  },
+  {
+    "id": "duran-duran-rio",
+    "artist": "Duran Duran",
+    "album": "Rio",
+    "year": 1982,
+    "genres": ["new-wave", "synth-pop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "title",
+    "palette": ["#111111", "#e8e8e8", "#c04a7a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Black geometric caps hug the top-left of Patrick Nagel's pastel painting: 'DURAN DURAN' in bold block letters with 'Rio' beneath; both lines stay clear of the face.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Rio_(Duran_Duran_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Duran+Duran+Rio"
+    }
+  },
+  {
+    "id": "michael-jackson-thriller",
+    "artist": "Michael Jackson",
+    "album": "Thriller",
+    "year": 1982,
+    "genres": ["pop", "funk"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": ["#c02020", "#c8ccd0", "#1a1a1a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'MICHAEL JACKSON' in bold red caps sits top-left with 'THRILLER' in large chrome-silver display letters across the top — B-movie horror-poster lettering over the dark reclining white-suit portrait.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Thriller_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Michael+Jackson+Thriller"
+    }
+  },
+  {
+    "id": "eurythmics-sweet-dreams",
+    "artist": "Eurythmics",
+    "album": "Sweet Dreams (Are Made of This)",
+    "year": 1983,
+    "genres": ["synth-pop", "new-wave"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": ["#1a1a2e", "#e8940a", "#f0f0f0"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Dark bold caps stacked in the top-left over the flat orange painting: 'EURYTHMICS' with the parenthesized title beneath in smaller letters; the type stays in the corner and the painting owns the field.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Sweet_Dreams_(Are_Made_of_This)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Eurythmics+Sweet+Dreams"
+    }
+  },
+  {
+    "id": "new-order-blue-monday",
+    "artist": "New Order",
+    "album": "Blue Monday",
+    "year": 1983,
+    "genres": ["synth-pop", "post-punk"],
+    "country": "UK",
+    "pattern": "stamp-badge",
+    "fontClass": "geometric-sans",
+    "casing": "upper",
+    "palette": ["#f0f0f0", "#111111", "#1a3a8a"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Sleeve mimics a 5.25-inch floppy disk: black die-cut notches and punch holes at the edges, with a white label strip across the top carrying 'NEW ORDER / BLUE MONDAY' in small uppercase sans like disk header text.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Blue_Monday_(New_Order_song)",
+      "mb": "https://musicbrainz.org/search?type=release&query=New+Order+Blue+Monday"
+    }
+  },
+  {
+    "id": "cyndi-lauper-shes-so-unusual",
+    "artist": "Cyndi Lauper",
+    "album": "She's So Unusual",
+    "year": 1983,
+    "genres": ["pop", "new-wave"],
+    "country": "US",
+    "pattern": "centered-stack",
+    "fontClass": "script",
+    "casing": "title",
+    "palette": ["#e85a9a", "#f2e6d8", "#2a2a2a"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Pink hand-lettered script 'Cyndi Lauper' arcs across the top of the dollhouse-scene photo with the title in small caps beneath; girly hand-drawn lettering against the 50s-housewife pastel set.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/She%27s_So_Unusual",
+      "mb": "https://musicbrainz.org/search?type=release&query=Cyndi+Lauper+She%27s+So+Unusual"
+    }
+  },
+  {
+    "id": "sade-diamond-life",
+    "artist": "Sade",
+    "album": "Diamond Life",
+    "year": 1984,
+    "genres": ["sophisti-pop", "soul"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#1a1a1a", "#7a8a8f"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Elegant white serif caps stacked in the top-left over the moody red-toned portrait: 'SADE' above 'Diamond Life'; understated, with plenty of margin.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Diamond_Life",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sade+Diamond+Life"
+    }
+  },
+  {
+    "id": "prince-purple-rain",
+    "artist": "Prince",
+    "album": "Purple Rain",
+    "year": 1984,
+    "genres": ["pop", "funk-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "script",
+    "casing": "mixed",
+    "palette": ["#8a5ac8", "#e8e8e8", "#c86a9a"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Big retro 50s-style hand-lettered script 'Purple Rain' in purple sits at the bottom-left over the motorcycle photo, with 'PRINCE' in small caps above it; the custom script curls echo the bike chrome.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Purple_Rain_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Prince+Purple+Rain"
+    }
+  },
+  {
+    "id": "bruce-springsteen-born-in-the-usa",
+    "artist": "Bruce Springsteen",
+    "album": "Born in the U.S.A.",
+    "year": 1984,
+    "genres": ["heartland-rock", "pop-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#e8e8e8", "#b02020", "#2a2a2a"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Tiny white caps block bottom-left against the jeans-and-flag photo: 'BRUCE SPRINGSTEEN' over 'BORN IN THE U.S.A.', left-aligned, barely caption-sized — the flag does the talking.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Born_in_the_U.S.A.",
+      "mb": "https://musicbrainz.org/search?type=release&query=Bruce+Springsteen+Born+in+the+U.S.A."
+    }
+  },
+  {
+    "id": "a-ha-hunting-high-and-low",
+    "artist": "a-ha",
+    "album": "Hunting High and Low",
+    "year": 1985,
+    "genres": ["synth-pop", "pop"],
+    "country": "Norway",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f0f4f8", "#1a3a5a", "#7ab0d8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small dark serif text stacked top-left over the pale blue painted portrait: 'a-ha' with 'Hunting High and Low' beneath; quiet type against the airbrushed face.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Hunting_High_and_Low",
+      "mb": "https://musicbrainz.org/search?type=release&query=a-ha+Hunting+High+and+Low"
+    }
+  },
+  {
+    "id": "kate-bush-hounds-of-love",
+    "artist": "Kate Bush",
+    "album": "Hounds of Love",
+    "year": 1985,
+    "genres": ["art-pop", "new-wave"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": ["#f0e6d8", "#2a2a3a", "#6a5a4a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White hand-lettered style 'Kate Bush' with 'Hounds of Love' beneath, pinned to the top-left over the dark photo of the artist with hounds; type stays small against the dramatic scene.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Hounds_of_Love",
+      "mb": "https://musicbrainz.org/search?type=release&query=Kate+Bush+Hounds+of+Love"
+    }
+  },
+  {
+    "id": "depeche-mode-black-celebration",
+    "artist": "Depeche Mode",
+    "album": "Black Celebration",
+    "year": 1986,
+    "genres": ["synth-pop", "new-wave"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#f0f0f0", "#111111", "#808080"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white caps top-left over the grainy B&W press-conference photo: 'DEPECHE MODE' on top, 'BLACK CELEBRATION' beneath; quiet type lets the moody photo carry the goth atmosphere.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Black_Celebration",
+      "mb": "https://musicbrainz.org/search?type=release&query=Depeche+Mode+Black+Celebration"
+    }
+  },
+  {
+    "id": "pet-shop-boys-actually",
+    "artist": "Pet Shop Boys",
+    "album": "Actually",
+    "year": 1987,
+    "genres": ["synth-pop", "dance-pop"],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "mixed",
+    "palette": ["#111111", "#f2f2f2", "#c02020"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "B&W duo portrait against flat white with bold type running across the top: 'PET SHOP BOYS' in heavy caps, 'actually.' in lowercase beneath — ironic plain-typography poster style (Mark Farrow design).",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Actually_(Pet_Shop_Boys_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pet+Shop+Boys+Actually"
+    }
+  },
+  {
+    "id": "depeche-mode-music-for-the-masses",
+    "artist": "Depeche Mode",
+    "album": "Music for the Masses",
+    "year": 1987,
+    "genres": ["synth-pop", "electronic"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#f0f0f0", "#2a3a4a", "#8ab0c8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White caps stacked top-left over the blue-grey speaker-tower photo: band name line, title line, flush left — same house style as Black Celebration.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Music_for_the_Masses",
+      "mb": "https://musicbrainz.org/search?type=release&query=Depeche+Mode+Music+for+the+Masses"
+    }
+  },
+  {
+    "id": "u2-the-joshua-tree",
+    "artist": "U2",
+    "album": "The Joshua Tree",
+    "year": 1987,
+    "genres": ["stadium-rock", "post-punk"],
+    "country": "Ireland",
+    "pattern": "corner-block",
+    "fontClass": "slab",
+    "casing": "title",
+    "palette": ["#f0f0f0", "#b03020", "#c98a4a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'U2' in white caps sits top-left with 'The Joshua Tree' beneath in red western-slab lettering; both occupy the empty sky area above the group in the desert photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Joshua_Tree",
+      "mb": "https://musicbrainz.org/search?type=release&query=U2+The+Joshua+Tree"
+    }
+  },
+  {
+    "id": "roxy-music-avalon",
+    "artist": "Roxy Music",
+    "album": "Avalon",
+    "year": 1982,
+    "genres": ["art-rock", "sophisti-pop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#3a4a5a", "#c8d8e0"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white serif 'Roxy Music' with 'Avalon' beneath in the upper-left of the misty-island photo; barely-there type floating in the fog.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Avalon_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Roxy+Music+Avalon"
+    }
+  },
+  {
+    "id": "cocteau-twins-heaven-or-las-vegas",
+    "artist": "Cocteau Twins",
+    "album": "Heaven or Las Vegas",
+    "year": 1990,
+    "genres": ["dream-pop", "ethereal-wave"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#1a1a1a", "#8ab0c8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Tiny white lowercase 'cocteau twins' with 'heaven or las vegas' beneath, tucked top-left over the abstract blurred photo; the majority of the frame stays pure imagery.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Heaven_or_Las_Vegas",
+      "mb": "https://musicbrainz.org/search?type=release&query=Cocteau+Twins+Heaven+or+Las+Vegas"
+    }
+  },
+  {
+    "id": "abba-gold-greatest-hits",
+    "artist": "ABBA",
+    "album": "Gold: Greatest Hits",
+    "year": 1992,
+    "genres": ["pop", "europop"],
+    "country": "Sweden",
+    "pattern": "top-band",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#d4af37", "#2a2a2a", "#f2f2f2"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Gold serif 'ABBA' runs across the top band of the white-clad group photo with 'Gold Greatest Hits' in smaller gold serif beneath; metallic-gold type is the only ornament.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/ABBA_Gold",
+      "mb": "https://musicbrainz.org/search?type=release&query=ABBA+Gold"
+    }
+  },
+  {
+    "id": "nirvana-nevermind",
+    "artist": "Nirvana",
+    "album": "Nevermind",
+    "year": 1991,
+    "genres": ["grunge", "alt-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "mixed",
+    "palette": ["#f0f0f0", "#1a1a1a", "#4a90d8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'NIRVANA' in white caps hugs the top-left of the underwater baby photo with 'nevermind' in smaller lowercase right beneath; both ride the wave-line of the pool water.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Nevermind",
+      "mb": "https://musicbrainz.org/search?type=release&query=Nirvana+Nevermind"
+    }
+  },
+  {
+    "id": "pearl-jam-ten",
+    "artist": "Pearl Jam",
+    "album": "Ten",
+    "year": 1991,
+    "genres": ["grunge", "alt-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": ["#f0f0f0", "#4a2a6a", "#1a1a1a"],
+    "artistPos": "top-right",
+    "titlePos": "top-right",
+    "notes": "White lowercase band name with 'ten' beneath, pinned to the top-right of the magenta-tinted band-collage photo; keep it small so the purple-tinted image dominates.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Ten_(Pearl_Jam_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pearl+Jam+Ten"
+    }
+  },
+  {
+    "id": "my-bloody-valentine-loveless",
+    "artist": "My Bloody Valentine",
+    "album": "Loveless",
+    "year": 1991,
+    "genres": ["shoegaze", "noise-pop"],
+    "country": "UK/IE",
+    "pattern": "minimal-corner",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#c84a6a", "#2a1a1a", "#e8b0b8"],
+    "artistPos": "none",
+    "titlePos": "none",
+    "notes": "Magenta-red blurred swirl photograph with no type on the front; the texture IS the cover. Mimic by leaving the photo completely untouched.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Loveless_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=My+Bloody+Valentine+Loveless"
+    }
+  },
+  {
+    "id": "blur-parklife",
+    "artist": "Blur",
+    "album": "Parklife",
+    "year": 1994,
+    "genres": ["britpop", "alt-rock"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "title",
+    "palette": ["#c02020", "#111111", "#e8e8e8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'BLUR' in the red slab logo letters top-left with 'PARKLIFE' in heavy black caps directly beneath; both left-aligned over the greyhound-walking photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Parklife",
+      "mb": "https://musicbrainz.org/search?type=release&query=Blur+Parklife"
+    }
+  },
+  {
+    "id": "oasis-definitely-maybe",
+    "artist": "Oasis",
+    "album": "Definitely Maybe",
+    "year": 1994,
+    "genres": ["britpop", "rock"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": ["#f0f0f0", "#3a3a3a", "#c0a060"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'OASIS' in white caps top-left with 'Definitely Maybe' beneath in smaller white lettering over the cluttered living-room photo; the type sits in the darker upper area of the frame.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Definitely_Maybe",
+      "mb": "https://musicbrainz.org/search?type=release&query=Oasis+Definitely+Maybe"
+    }
+  },
+  {
+    "id": "weezer-blue-album",
+    "artist": "Weezer",
+    "album": "Weezer (Blue Album)",
+    "year": 1994,
+    "genres": ["alt-rock", "power-pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "lower",
+    "palette": ["#1a5a9a", "#111111", "#e8e8e8"],
+    "artistPos": "top-right",
+    "titlePos": "none",
+    "notes": "Flat blue field with four deadpan band members; the only text is the tiny lowercase 'weezer' wordmark in black Century-Gothic-style geometric sans in the top-right corner. The title never appears on the front.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Weezer_(Blue_Album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Weezer+Blue+Album"
+    }
+  },
+  {
+    "id": "green-day-dookie",
+    "artist": "Green Day",
+    "album": "Dookie",
+    "year": 1994,
+    "genres": ["punk-rock", "pop-punk"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "graffiti",
+    "casing": "title",
+    "palette": ["#c02020", "#3a5ad8", "#e8e8e8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Spray-paint style 'GREEN DAY' in red at the top-left of the cartoon-riot drawing with 'DOOKIE' beneath in blue graffiti lettering — street-art lettering over comic chaos.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Dookie",
+      "mb": "https://musicbrainz.org/search?type=release&query=Green+Day+Dookie"
+    }
+  },
+  {
+    "id": "oasis-whats-the-story-morning-glory",
+    "artist": "Oasis",
+    "album": "(What's the Story) Morning Glory?",
+    "year": 1995,
+    "genres": ["britpop", "rock"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": ["#f0f0f0", "#3a3a3a", "#8a2a2a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'OASIS' white caps top-left with the parenthesized long title in smaller lettering beneath, over the street-scene photo; same quiet top-left system as Definitely Maybe.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/(What%27s_the_Story)_Morning_Glory%3F",
+      "mb": "https://musicbrainz.org/search?type=release&query=Oasis+Morning+Glory"
+    }
+  },
+  {
+    "id": "pulp-different-class",
+    "artist": "Pulp",
+    "album": "Different Class",
+    "year": 1995,
+    "genres": ["britpop", "art-pop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#1a1a1a", "#c02020"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White lowercase 'pulp' with 'different class' beneath, small, top-left over the B&W office-party photo; an understated logo-style lockup against the grey image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Different_Class",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pulp+Different+Class"
+    }
+  },
+  {
+    "id": "radiohead-ok-computer",
+    "artist": "Radiohead",
+    "album": "OK Computer",
+    "year": 1997,
+    "genres": ["art-rock", "alt-rock"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#3a6ab8", "#8ab0d8"],
+    "artistPos": "top-right",
+    "titlePos": "top-right",
+    "notes": "Highway-sign aesthetic: 'RADIOHEAD' in Eurostile-style bold extended caps with 'OKCOMPUTER' in Franklin-Gothic caps beneath, all white on the blue collage, pinned toward the top-right like a road sign; faint handwritten lyrics are scattered through the artwork.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/OK_Computer",
+      "mb": "https://musicbrainz.org/search?type=release&query=Radiohead+OK+Computer"
+    }
+  },
+  {
+    "id": "the-verve-urban-hymns",
+    "artist": "The Verve",
+    "album": "Urban Hymns",
+    "year": 1997,
+    "genres": ["britpop", "alt-rock"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f0f0f0", "#3a3a3a", "#8a7a5a"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Small white serif text block bottom-left over the moody band portrait: 'The Verve' with 'Urban Hymns' beneath; keeps the frame photo-first.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Urban_Hymns",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Verve+Urban+Hymns"
+    }
+  },
+  {
+    "id": "bjork-homogenic",
+    "artist": "Björk",
+    "album": "Homogenic",
+    "year": 1997,
+    "genres": ["art-pop", "electronic"],
+    "country": "Iceland",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#1a1a1a", "#c8b0d8"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Small white lowercase 'björk' with 'homogenic' beneath, pinned to a lower corner of the warrior-queen portrait; everything else is the Alexander McQueen-styled image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Homogenic",
+      "mb": "https://musicbrainz.org/search?type=release&query=Bj%C3%B6rk+Homogenic"
+    }
+  },
+  {
+    "id": "madonna-ray-of-light",
+    "artist": "Madonna",
+    "album": "Ray of Light",
+    "year": 1998,
+    "genres": ["electronica", "pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f0f0f0", "#3a2a2a", "#c8a878"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white caps stacked top-left over the long-exposure blurred portrait: 'Madonna' with 'Ray of Light' beneath; the motion-blurred photo does the rest.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Ray_of_Light",
+      "mb": "https://musicbrainz.org/search?type=release&query=Madonna+Ray+of+Light"
+    }
+  },
+  {
+    "id": "coldplay-parachutes",
+    "artist": "Coldplay",
+    "album": "Parachutes",
+    "year": 2000,
+    "genres": ["alt-rock", "post-britpop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#2a3a4a", "#d8c8a8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white text block top-left over the globe-in-park photo: 'Coldplay' with 'Parachutes' beneath; tiny type against the vast dark globe.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Parachutes_(Coldplay_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Coldplay+Parachutes"
+    }
+  },
+  {
+    "id": "fiona-apple-extraordinary-machine",
+    "artist": "Fiona Apple",
+    "album": "Extraordinary Machine",
+    "year": 2005,
+    "genres": ["singer-songwriter", "art-pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#2a2a2a", "#8a6a4a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white serif lines top-left over the doorway portrait: 'Fiona Apple' with 'Extraordinary Machine' beneath; book-plate restraint.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Extraordinary_Machine",
+      "mb": "https://musicbrainz.org/search?type=release&query=Fiona+Apple+Extraordinary+Machine"
+    }
+  },
+  {
+    "id": "franz-ferdinand-franz-ferdinand",
+    "artist": "Franz Ferdinand",
+    "album": "Franz Ferdinand",
+    "year": 2004,
+    "genres": ["indie-rock", "post-punk-revival"],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#1a1a1a", "#8a8a8a"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "White caps 'FRANZ FERDINAND' runs as a band across the top of the B&W photo with the title in smaller caps beneath; poster-plain, centered.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Franz_Ferdinand_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Franz+Ferdinand+Franz+Ferdinand"
+    }
+  },
+  {
+    "id": "green-day-american-idiot",
+    "artist": "Green Day",
+    "album": "American Idiot",
+    "year": 2004,
+    "genres": ["punk-rock", "pop-punk"],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "stencil",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#1a1a1a", "#8a1a1a"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "White stencil-style caps centered at the top: 'GREEN DAY' over 'AMERICAN IDIOT' against the black heart-grenade graphic; the type floats above the artwork on a dark field.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/American_Idiot",
+      "mb": "https://musicbrainz.org/search?type=release&query=Green+Day+American+Idiot"
+    }
+  },
+  {
+    "id": "the-killers-hot-fuss",
+    "artist": "The Killers",
+    "album": "Hot Fuss",
+    "year": 2004,
+    "genres": ["new-wave-revival", "pop-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#2a2a2a", "#e8c84a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white text top-left over the aerial night-shot of buildings: 'The Killers' with 'Hot Fuss' beneath; neon-toned photo carries the mood.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Hot_Fuss",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Killers+Hot+Fuss"
+    }
+  },
+  {
+    "id": "arctic-monkeys-whatever-people-say-i-am",
+    "artist": "Arctic Monkeys",
+    "album": "Whatever People Say I Am, That's What I'm Not",
+    "year": 2006,
+    "genres": ["indie-rock", "post-punk-revival"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#2a2a2a", "#c8a878"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White caps block top-left: 'ARCTIC MONKEYS' with the long conversational title wrapped beneath in smaller caps, over the smoky-room photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Whatever_People_Say_I_Am,_That%27s_What_I%27m_Not",
+      "mb": "https://musicbrainz.org/search?type=release&query=Arctic+Monkeys+Whatever+People+Say+I+Am"
+    }
+  },
+  {
+    "id": "amy-winehouse-back-to-black",
+    "artist": "Amy Winehouse",
+    "album": "Back to Black",
+    "year": 2006,
+    "genres": ["soul", "pop"],
+    "country": "UK",
+    "pattern": "centered-stack",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#1a1a1a", "#c8a878"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Serif caps centered at the top: 'Amy Winehouse' over 'Back to Black', both in white against the pink-toned beehive close-up; the text floats above the eyeliner-wings portrait.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Back_to_Black",
+      "mb": "https://musicbrainz.org/search?type=release&query=Amy+Winehouse+Back+to+Black"
+    }
+  },
+  {
+    "id": "my-chemical-romance-black-parade",
+    "artist": "My Chemical Romance",
+    "album": "The Black Parade",
+    "year": 2006,
+    "genres": ["emo", "alt-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#1a1a1a", "#8a1a1a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white serif text top-left: 'My Chemical Romance' with 'The Black Parade' beneath, over the marching-band-gone-goth group photo; the type stays out of the scene's way.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Black_Parade",
+      "mb": "https://musicbrainz.org/search?type=release&query=My+Chemical+Romance+The+Black+Parade"
+    }
+  },
+  {
+    "id": "bon-iver-for-emma-forever-ago",
+    "artist": "Bon Iver",
+    "album": "For Emma, Forever Ago",
+    "year": 2008,
+    "genres": ["indie-folk", "singer-songwriter"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#3a3a3a", "#8a9a7a"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Tiny white lowercase block in the bottom-left of the cabin-woods painting: 'Bon Iver' with 'For Emma, Forever Ago' beneath; whisper-small type in a big quiet frame.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/For_Emma,_Forever_Ago",
+      "mb": "https://musicbrainz.org/search?type=release&query=Bon+Iver+For+Emma+Forever+Ago"
+    }
+  },
+  {
+    "id": "the-xx-xx",
+    "artist": "The xx",
+    "album": "xx",
+    "year": 2009,
+    "genres": ["indie-pop", "dream-pop"],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "geometric-sans",
+    "casing": "lower",
+    "palette": ["#0a0a0a", "#ffffff", "#d0d0d0"],
+    "artistPos": "bottom-right",
+    "titlePos": "none",
+    "notes": "Near-black field with a floating white 'x' motif; the only type is 'the xx' in small white lowercase at the bottom-right. The title never appears on the front — vast empty space is the design.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/xx_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+xx+xx"
+    }
+  },
+  {
+    "id": "beyonce-renaissance",
+    "artist": "Beyoncé",
+    "album": "Renaissance",
+    "year": 2022,
+    "genres": ["dance-pop", "house"],
+    "country": "US",
+    "pattern": "overlay-center",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#e8e8f2", "#c0c0d8", "#8a8a9a"],
+    "artistPos": "middle-center",
+    "titlePos": "middle-center",
+    "notes": "Chrome-metallic serif 'BEYONCÉ' across the upper-center with 'RENAISSANCE' in the same liquid-chrome lettering beneath, overlaid on the silver-horse photo; mirrored-metal type is the whole costume.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Renaissance_(Beyonc%C3%A9_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Beyonc%C3%A9+Renaissance"
+    }
+  },
+  {
+    "id": "lana-del-rey-born-to-die",
+    "artist": "Lana Del Rey",
+    "album": "Born to Die",
+    "year": 2012,
+    "genres": ["art-pop", "baroque-pop"],
+    "country": "US",
+    "pattern": "centered-stack",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#2a4a6a", "#c8a8a0"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "'LANA DEL REY' in white spaced caps centered at the top with 'BORN TO DIE' beneath in smaller caps; both float in the dark sky above the car-interior photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Born_to_Die",
+      "mb": "https://musicbrainz.org/search?type=release&query=Lana+Del+Rey+Born+to+Die"
+    }
+  },
+  {
+    "id": "tame-impala-lonerism",
+    "artist": "Tame Impala",
+    "album": "Lonerism",
+    "year": 2012,
+    "genres": ["psychedelic-pop", "indie-rock"],
+    "country": "Australia",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#2a3a4a", "#d84a3a"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "White 'TAME IMPALA' with 'LONERISM' beneath, pinned to the bottom-left of the gate-and-panorama photo; small type against the split-image composition.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Lonerism",
+      "mb": "https://musicbrainz.org/search?type=release&query=Tame+Impala+Lonerism"
+    }
+  },
+  {
+    "id": "lorde-pure-heroine",
+    "artist": "Lorde",
+    "album": "Pure Heroine",
+    "year": 2013,
+    "genres": ["art-pop", "indie-pop"],
+    "country": "New Zealand",
+    "pattern": "centered-stack",
+    "fontClass": "geometric-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#0a0a0a", "#3a3a4a"],
+    "artistPos": "middle-center",
+    "titlePos": "middle-center",
+    "notes": "Austere text-only cover: 'LORDE' in white caps centered with 'PURE HEROINE' stacked directly beneath, over a subtly textured near-black halo field; the faint glow ring is the only image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Pure_Heroine",
+      "mb": "https://musicbrainz.org/search?type=release&query=Lorde+Pure+Heroine"
+    }
+  },
+  {
+    "id": "arctic-monkeys-am",
+    "artist": "Arctic Monkeys",
+    "album": "AM",
+    "year": 2013,
+    "genres": ["indie-rock", "alt-rock"],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#1a1a1a", "#c0c0c0"],
+    "artistPos": "top-center",
+    "titlePos": "none",
+    "notes": "'ARCTIC MONKEYS' in white condensed caps spans the entire top edge like a marquee; the 'AM' soundwave graphic below doubles as the title — no other type anywhere.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/AM_(Arctic_Monkeys_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Arctic+Monkeys+AM"
+    }
+  },
+  {
+    "id": "fx-pink-tape",
+    "artist": "f(x)",
+    "album": "Pink Tape",
+    "year": 2013,
+    "genres": ["k-pop", "electropop"],
+    "country": "South Korea",
+    "pattern": "stamp-badge",
+    "fontClass": "handwritten",
+    "casing": "upper",
+    "palette": ["#e86a9a", "#f2f2f2", "#1a1a1a"],
+    "artistPos": "integrated",
+    "titlePos": "top-center",
+    "notes": "Sleeve mimics a pink VHS cassette; artist name and title print like marker handwriting on the tape-label strip, complete with fake REC and write-protect details — prop-driven typography that K-pop designers still reference.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/F%28x%29_(musical_group)",
+      "mb": "https://musicbrainz.org/search?type=release&query=f%28x%29+Pink+Tape"
+    }
+  },
+  {
+    "id": "taylor-swift-1989",
+    "artist": "Taylor Swift",
+    "album": "1989",
+    "year": 2014,
+    "genres": ["synth-pop", "pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "handwritten",
+    "casing": "upper",
+    "palette": ["#111111", "#e8e8e8", "#c8d8e8"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Polaroid concept: cover photo inset in a white frame with 'TAYLOR SWIFT' scrawled in black marker across the bottom strip; the year doubles as the album title in the same handwriting.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/1989_(Taylor_Swift_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Taylor+Swift+1989"
+    }
+  },
+  {
+    "id": "st-vincent-masseduction",
+    "artist": "St. Vincent",
+    "album": "Masseduction",
+    "year": 2017,
+    "genres": ["art-pop", "art-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#1a1a1a", "#e84a7a"],
+    "artistPos": "bottom-center",
+    "titlePos": "bottom-center",
+    "notes": "White caps 'ST. VINCENT' with 'MASSEDUCTION' beneath, placed low on the pink-leotard glossy photo; bold sans letters against the pop-art framing.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Masseduction",
+      "mb": "https://musicbrainz.org/search?type=release&query=St.+Vincent+Masseduction"
+    }
+  },
+  {
+    "id": "cigarettes-after-sex-st",
+    "artist": "Cigarettes After Sex",
+    "album": "Cigarettes After Sex",
+    "year": 2017,
+    "genres": ["dream-pop", "ambient-pop"],
+    "country": "US",
+    "pattern": "bottom-bar",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#1a1a1a", "#8a8a8a"],
+    "artistPos": "bottom-center",
+    "titlePos": "bottom-center",
+    "notes": "White serif caps 'CIGARETTES AFTER SEX' centered along the bottom over the B&W portrait; the artist name is the title — one long quiet line does both jobs.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Cigarettes_After_Sex_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Cigarettes+After+Sex+Cigarettes+After+Sex"
+    }
+  },
+  {
+    "id": "paramore-after-laughter",
+    "artist": "Paramore",
+    "album": "After Laughter",
+    "year": 2017,
+    "genres": ["pop-rock", "new-wave"],
+    "country": "US",
+    "pattern": "centered-stack",
+    "fontClass": "script",
+    "casing": "title",
+    "palette": ["#e84a7a", "#f2e6d8", "#2a2a2a"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Pink script 'PARAMORE' centered at the top with 'after laughter' in small lowercase beneath, over the pastel 80s-video-set band photo; candy lettering against kitsch interiors.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/After_Laughter",
+      "mb": "https://musicbrainz.org/search?type=release&query=Paramore+After+Laughter"
+    }
+  },
+  {
+    "id": "slowdive-slowdive",
+    "artist": "Slowdive",
+    "album": "Slowdive",
+    "year": 2017,
+    "genres": ["shoegaze", "dream-pop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#3a4a5a", "#8ab0c8"],
+    "artistPos": "bottom-center",
+    "titlePos": "bottom-center",
+    "notes": "Tiny white lowercase 'slowdive' placed low-center over the blue mirror-cabinet photo; one letter-spaced word, everything else is the hazy image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Slowdive_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Slowdive+Slowdive"
+    }
+  },
+  {
+    "id": "billie-eilish-wwafawdwg",
+    "artist": "Billie Eilish",
+    "album": "When We All Fall Asleep, Where Do We Go?",
+    "year": 2019,
+    "genres": ["electropop", "art-pop"],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#2a2a2a", "#8a7a5a"],
+    "artistPos": "bottom-left",
+    "titlePos": "top-center",
+    "notes": "Title 'WHEN WE ALL FALL ASLEEP, WHERE DO WE GO?' in large white caps spans the upper portion, while 'BILLIE EILISH' sits small in white caps near the bottom-left above the floor strip; the bleached-eye portrait fills the middle.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/When_We_All_Fall_Asleep,_Where_Do_We_Go%3F",
+      "mb": "https://musicbrainz.org/search?type=release&query=Billie+Eilish+When+We+All+Fall+Asleep"
+    }
+  },
+  {
+    "id": "100-gecs-1000-gecs",
+    "artist": "100 gecs",
+    "album": "1000 gecs",
+    "year": 2019,
+    "genres": ["hyperpop", "screamo"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "handwritten",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#3a5a3a", "#e8d84a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Photo of the real Des Plaines 'gecs tree' with the costumed duo; small white lowercase '100 gecs' / '1000 gecs' pinned near the top in the duo's DIY internet-meme lettering style.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/1000_Gecs",
+      "mb": "https://musicbrainz.org/search?type=release&query=100+gecs+1000+gecs"
+    }
+  },
+  {
+    "id": "charli-xcx-brat",
+    "artist": "Charli XCX",
+    "album": "Brat",
+    "year": 2024,
+    "genres": ["electropop", "hyperpop"],
+    "country": "UK",
+    "pattern": "big-word",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": ["#8ace00", "#ffffff"],
+    "artistPos": "none",
+    "titlePos": "middle-center",
+    "notes": "The anti-cover: flat acid-green field with a single lowercase 'brat' in white Arial-like sans, slightly blurred, centered and huge; no artist wordmark at all. The blur is the only 'effect'.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Brat_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Charli+XCX+Brat"
+    }
+  },
+  {
+    "id": "dua-lipa-future-nostalgia",
+    "artist": "Dua Lipa",
+    "album": "Future Nostalgia",
+    "year": 2020,
+    "genres": ["disco-pop", "dance-pop"],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#2a2a2a", "#d84a7a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White caps 'DUA LIPA' top-left with 'FUTURE NOSTALGIA' beneath, over the disco-bokeh dance-floor portrait; retro-futura lettering on a neon-lit frame.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Future_Nostalgia",
+      "mb": "https://musicbrainz.org/search?type=release&query=Dua+Lipa+Future+Nostalgia"
+    }
+  },
+  {
+    "id": "taylor-swift-folklore",
+    "artist": "Taylor Swift",
+    "album": "Folklore",
+    "year": 2020,
+    "genres": ["indie-folk", "alt-pop"],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#3a3a3a", "#8a8a8a"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "White lowercase 'folklore' in an old-style IM-Fell-like serif sits in the bottom-left of the B&W forest photo, with 'taylor swift' in tiny lowercase beneath — book-plate typography, huge empty woods elsewhere.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Folklore_(Taylor_Swift_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Taylor+Swift+Folklore"
+    }
+  },
+  {
+    "id": "olivia-rodrigo-sour",
+    "artist": "Olivia Rodrigo",
+    "album": "Sour",
+    "year": 2021,
+    "genres": ["pop", "pop-punk"],
+    "country": "US",
+    "pattern": "scatter",
+    "fontClass": "handwritten",
+    "casing": "upper",
+    "palette": ["#7a3aa8", "#ffffff", "#e8c820"],
+    "artistPos": "integrated",
+    "titlePos": "middle-center",
+    "notes": "Purple field covered in cut-out stickers — photo sticker, smileys, stars — with 'SOUR' spelled in mismatched sticker letters near the center; the type participates in the scrapbook chaos and the artist name is absent.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Sour_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Olivia+Rodrigo+Sour"
+    }
+  },
+  {
+    "id": "taylor-swift-midnights",
+    "artist": "Taylor Swift",
+    "album": "Midnights",
+    "year": 2022,
+    "genres": ["synth-pop", "pop"],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "serif-text",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#2a3a5a", "#1a1a2a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white lowercase 'taylor swift' with 'midnights' beneath, tucked top-left over the flashlight-lit portrait; the rest of the frame stays midnight-dark.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Midnights",
+      "mb": "https://musicbrainz.org/search?type=release&query=Taylor+Swift+Midnights"
+    }
+  },
+  {
+    "id": "blackpink-born-pink",
+    "artist": "BLACKPINK",
+    "album": "Born Pink",
+    "year": 2022,
+    "genres": ["k-pop", "dance-pop"],
+    "country": "South Korea",
+    "pattern": "big-word",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#111111", "#f2a0b8", "#e8e8e8"],
+    "artistPos": "none",
+    "titlePos": "middle-center",
+    "notes": "Minimal K-pop statement: solid bubblegum-pink field with 'BORN PINK' in bold black serif-ish caps centered; no photo and no artist wordmark on the standard front.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Born_Pink",
+      "mb": "https://musicbrainz.org/search?type=release&query=BLACKPINK+Born+Pink"
+    }
+  },
+  {
+    "id": "chappell-roan-midwest-princess",
+    "artist": "Chappell Roan",
+    "album": "The Rise and Fall of a Midwest Princess",
+    "year": 2023,
+    "genres": ["pop", "camp"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "script",
+    "casing": "title",
+    "palette": ["#e85a7a", "#f2e6d8", "#2a2a2a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Pink script 'Chappell Roan' top-left with the long title beneath in smaller serif, over the cowboy-hat portrait; campy drag-show hand-lettering vibe.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Rise_and_Fall_of_a_Midwest_Princess",
+      "mb": "https://musicbrainz.org/search?type=release&query=Chappell+Roan+Midwest+Princess"
+    }
+  },
+  {
+    "id": "sabrina-carpenter-short-n-sweet",
+    "artist": "Sabrina Carpenter",
+    "album": "Short n' Sweet",
+    "year": 2024,
+    "genres": ["pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": ["#111111", "#f2e0c8", "#c84a4a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'SABRINA CARPENTER' in black serif caps top-left with 'SHORT N' SWEET' beneath, over the blue-lit lipstick-and-kiss photo; old-Hollywood serif on a pin-up frame.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Short_n%27_Sweet",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sabrina+Carpenter+Short+n%27+Sweet"
+    }
+  },
+  {
+    "id": "lana-del-rey-ultraviolence",
+    "artist": "Lana Del Rey",
+    "album": "Ultraviolence",
+    "year": 2014,
+    "genres": ["art-pop", "desert-rock"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#2a2a2a", "#4a6a8a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "'LANA DEL REY' white caps top-left with 'ULTRAVIOLENCE' beneath, over the moody car-and-rosary photo; same quiet serif system as Born to Die but corner-locked.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Ultraviolence",
+      "mb": "https://musicbrainz.org/search?type=release&query=Lana+Del+Rey+Ultraviolence"
+    }
+  },
+  {
+    "id": "vampire-weekend-modern-vampires-of-the-city",
+    "artist": "Vampire Weekend",
+    "album": "Modern Vampires of the City",
+    "year": 2013,
+    "genres": ["indie-rock", "baroque-pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#3a3a3a", "#c8b8d8"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White serif 'Vampire Weekend' top-left with 'Modern Vampires of the City' beneath, over the blurred skyline-through-flowers photo; small, patient type.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Modern_Vampires_of_the_City",
+      "mb": "https://musicbrainz.org/search?type=release&query=Vampire+Weekend+Modern+Vampires+of+the+City"
+    }
+  },
+  {
+    "id": "the-weeknd-beauty-behind-the-madness",
+    "artist": "The Weeknd",
+    "album": "Beauty Behind the Madness",
+    "year": 2015,
+    "genres": ["r&b", "alt-pop"],
+    "country": "Canada",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#1a1a1a", "#8a8a8a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Small white caps 'THE WEEKND' top-left with 'BEAUTY BEHIND THE MADNESS' beneath, over the B&W head-in-hand photo; quiet R&B-caption placement.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Beauty_Behind_the_Madness",
+      "mb": "https://musicbrainz.org/search?type=release&query=The+Weeknd+Beauty+Behind+the+Madness"
+    }
+  },
+  {
+    "id": "weyes-blood-titanic-rising",
+    "artist": "Weyes Blood",
+    "album": "Titanic Rising",
+    "year": 2019,
+    "genres": ["dream-pop", "orchestral-pop"],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#2a3a4a", "#5a8a9a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "White serif 'Weyes Blood' top-left with 'TITANIC RISING' beneath, over the underwater-bedroom photo; calm serif type over deep blues.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Titanic_Rising",
+      "mb": "https://musicbrainz.org/search?type=release&query=Weyes+Blood+Titanic+Rising"
+    }
+  },
+  {
+    "id": "molchat-doma-etazhi",
+    "artist": "Молчат Дома",
+    "album": "Этажи",
+    "year": 2018,
+    "genres": ["post-punk", "doomer"],
+    "country": "Belarus",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#f2e8e0", "#5a4a3a", "#c86a6a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Pale pink-tinted photo of the brutalist Hotel Panorama (Slovakia) fills the frame; 'МОЛЧАТ ДОМА' over 'ЭТАЖИ' in small white caps tucked into the top-left. The Cyrillic caps read like Soviet signage against the socialist-modernist slab.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Etazhi",
+      "mb": "https://musicbrainz.org/search?type=release&query=Молчат+Дома+Этажи"
+    }
+  },
+  {
+    "id": "molchat-doma-s-krysh-nashih-domov",
+    "artist": "Молчат Дома",
+    "album": "С крыш наших домов",
+    "year": 2017,
+    "genres": ["post-punk", "doomer"],
+    "country": "Belarus",
+    "pattern": "corner-block",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#3a5a4a", "#6a8a7a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Green-teal tinted apartment-block photo shot from below; white caps 'МОЛЧАТ ДОМА' stacked over 'С КРЫШ НАШИХ ДОМОВ' in the top-left. Same house system as Этажи: tinted architecture plus small white Cyrillic caps.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Молчат_дома",
+      "mb": "https://musicbrainz.org/search?type=release&query=Молчат+Дома+С+крыш+наших+домов"
+    }
+  },
+  {
+    "id": "zemfira-prosti-menya-moya-lyubov",
+    "artist": "Земфира",
+    "album": "Прости меня моя любовь",
+    "year": 2000,
+    "genres": ["pop-rock", "art-rock"],
+    "country": "Russia",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#1a1a1a", "#a02030"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Dark studio portrait with a single red-rose accent (Darkhouse design); small white lines 'Земфира' and the long title in the top-left. The restrained layout lets the red flower be the only saturated spot on the cover.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Прости_меня_моя_любовь",
+      "mb": "https://musicbrainz.org/search?type=release&query=Земфира+Прости+меня+моя+любовь"
+    }
+  },
+  {
+    "id": "zemfira-zemfira",
+    "artist": "Земфира",
+    "album": "Земфира",
+    "year": 1999,
+    "genres": ["pop-rock", "alt-rock"],
+    "country": "Russia",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#2a2a2a", "#6a6a6a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Black-and-white portrait of the young singer; name and title in small white type stacked top-left. Monochrome photo plus tiny white Cyrillic type became the template of her early era.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Земфира_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Земфира+Земфира"
+    }
+  },
+  {
+    "id": "mumiy-troll-morskaya",
+    "artist": "Мумий Тролль",
+    "album": "Морская",
+    "year": 1997,
+    "genres": ["pop-rock", "indie-rock"],
+    "country": "Russia",
+    "pattern": "minimal-corner",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": ["#2a5a8a", "#f2f2f2", "#1a3a5a"],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Deep-blue underwater photo of a colander on the seabed (Lagutenko's own choice of image) covers the frame; small white text 'Мумий Тролль' near the top and 'Морская' lower — an absurdist object stands in for a band portrait.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Мумий_Тролль",
+      "mb": "https://musicbrainz.org/search?type=release&query=Мумий+Тролль+Морская"
+    }
+  },
+  {
+    "id": "skriptonit-dom-s-normalnymi-yavleniyami",
+    "artist": "Скриптонит",
+    "album": "Дом с нормальными явлениями",
+    "year": 2015,
+    "genres": ["hip-hop", "r&b"],
+    "country": "Kazakhstan",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": ["#f2f2f2", "#1a1a1a", "#8a6a4a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Dark night photo of an ordinary wooden house ('An Unhaunted House' is the album subtitle); small white lowercase block 'Скриптонит' / 'Дом с нормальными явлениями' tucked top-left. Muted horror-poster restraint.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Дом_с_нормальными_явлениями",
+      "mb": "https://musicbrainz.org/search?type=release&query=Скриптонит+Дом+с+нормальными+явлениями"
+    }
+  },
+  {
+    "id": "lsp-tragic-city",
+    "artist": "ЛСП",
+    "album": "Tragic City",
+    "year": 2017,
+    "genres": ["hip-hop", "trap"],
+    "country": "Belarus",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#2a2a2a", "#c8b06a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Sepia-toned city panorama; 'ЛСП' logo caps with 'TRAGIC CITY' beneath pinned top-left. The Latin title under the Cyrillic logo gives the cover its bilingual street-signage look.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Tragic_City",
+      "mb": "https://musicbrainz.org/search?type=release&query=ЛСП+Tragic+City"
+    }
+  },
+  {
+    "id": "ivan-dorn-randorn",
+    "artist": "Иван Дорн",
+    "album": "Randorn",
+    "year": 2014,
+    "genres": ["electropop", "funk-pop"],
+    "country": "Ukraine",
+    "pattern": "scatter",
+    "fontClass": "handwritten",
+    "casing": "mixed",
+    "palette": ["#e8c83a", "#2a2a2a", "#e85a3a"],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Bright cartoon-collage artwork with the artist's caricature breaking out of the frame; 'Иван Дорн / RANDORN' painted into the collage in bubbly hand-lettering rather than set as a block — the name is part of the cartoon.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Randorn",
+      "mb": "https://musicbrainz.org/search?type=release&query=Иван+Дорн+Randorn"
+    }
+  },
+  {
+    "id": "delfin-tkani",
+    "artist": "Дельфин",
+    "album": "Ткани",
+    "year": 2001,
+    "genres": ["trip-hop", "alt-rock"],
+    "country": "Russia",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": ["#e8e8e8", "#1a1a1a", "#6a6a6a"],
+    "artistPos": "bottom-right",
+    "titlePos": "bottom-right",
+    "notes": "Black-and-white photo of Дельфин fills the frame; tiny white lowercase text tucked into a lower corner. The austere monochrome matches the spoken-word-era aesthetic.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Ткани_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Дельфин+Ткани"
+    }
+  },
+  {
+    "id": "poshlaya-molly-pristegni-remni",
+    "artist": "Пошлая Молли",
+    "album": "Пристегни ремни",
+    "year": 2020,
+    "genres": ["punk-pop", "alt-pop"],
+    "country": "Russia",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": ["#f2f2f2", "#c02040", "#2a2a2a"],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Red-tinted photo of Кирилл Бледный in a car; bold white logo caps 'ПОШЛАЯ МОЛЛИ' run across the top with the title beneath — pop-punk merch-table energy, red-and-white poster palette.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Пошлая_Молли",
+      "mb": "https://musicbrainz.org/search?type=release&query=Пошлая+Молли+Пристегни+ремни"
+    }
+  },
+  {
+    "id": "daite-tank-cheloveko-chasy",
+    "artist": "Дайте танк (!)",
+    "album": "Человеко-часы",
+    "year": 2020,
+    "genres": ["indie-rock", "punk-pop"],
+    "country": "Russia",
+    "pattern": "corner-block",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#3a3a3a", "#c8a878"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Photo of an office chair (the album is about work burnout) with the band name 'Дайте танк (!)' and title in small lowercase hand-styled type along the bottom edge — mundane-object cover with diary-like lettering.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Дайте_танк_(!)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Дайте+танк+Человеко-часы"
+    }
+  },
+  {
+    "id": "nayk-borzov-zanoza",
+    "artist": "Найк Борзов",
+    "album": "Заноза",
+    "year": 2002,
+    "genres": ["pop-rock", "art-rock"],
+    "country": "Russia",
+    "pattern": "scatter",
+    "fontClass": "graffiti",
+    "casing": "title",
+    "palette": ["#e8d83a", "#2a2a2a", "#e85a3a"],
+    "artistPos": "integrated",
+    "titlePos": "top-left",
+    "notes": "Comic/pop-art collage cover in comic-book colors (design associated with Andrey Vradiy); 'Найк Борзов' lettering is worked into the illustration and 'Заноза' is set like a comic title — pop-art energy over a pop single's graphic.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Найк_Борзов",
+      "mb": "https://musicbrainz.org/search?type=release&query=Найк+Борзов+Заноза"
+    }
+  },
+  {
+    "id": "kino-gruppa-krovi",
+    "artist": "Кино",
+    "album": "Группа крови",
+    "year": 1988,
+    "genres": ["post-punk", "new-wave"],
+    "country": "Russia",
+    "pattern": "logo-lockup",
+    "fontClass": "serif-text",
+    "casing": "upper",
+    "palette": ["#111318", "#e8e8e8", "#a02020"],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Dark poster adapted from Kazimir Malevich's 'Dr. Mabuse' film poster (artist A. Krisanov); band name and album title are drawn INTO the illustration rather than typeset separately — constructivist image-as-logo, endlessly merchandised since.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Группа_крови_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Кино+Группа+крови"
+    }
+  },
+  {
+    "id": "splin-granatovyy-album",
+    "artist": "Сплин",
+    "album": "Гранатовый альбом",
+    "year": 1998,
+    "genres": ["rock", "poetry-rock"],
+    "country": "Russia",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#3a3a3a", "#a02030"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Still-life built around pomegranate imagery ('гранат' means both fruit and grenade); white serif text 'Сплин' / 'Гранатовый альбом' in an upper corner over the dark moody photo.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Гранатовый_альбом",
+      "mb": "https://musicbrainz.org/search?type=release&query=Сплин+Гранатовый+альбом"
+    }
+  },
+  {
+    "id": "agata-kristi-opium",
+    "artist": "Агата Кристи",
+    "album": "Опиум",
+    "year": 1995,
+    "genres": ["gothic-rock", "alt-rock"],
+    "country": "Russia",
+    "pattern": "minimal-corner",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#1a1a1a", "#a02020"],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Notoriously minimal 1995 cover (layout by Olga Alisova and Andrey Zhurin): a modest, mostly dark photo and a tiny text block; the vast negative space makes the single word 'Опиум' feel like a tombstone engraving.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Опиум_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Агата+Кристи+Опиум"
+    }
+  },
+  {
+    "id": "monetochka-raskraski-dlya-vzroslyh",
+    "artist": "Монеточка",
+    "album": "Раскраски для взрослых",
+    "year": 2018,
+    "genres": ["indie-pop", "rap-pop"],
+    "country": "Russia",
+    "pattern": "scatter",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": ["#f2f2f2", "#e85a7a", "#4a8ad8"],
+    "artistPos": "top-center",
+    "titlePos": "middle-center",
+    "notes": "Cover designed as a coloring-book page: outline drawings of everyday objects across a pale field, with 'Монеточка' / 'Раскраски для взрослых' in crayon-style hand-lettering — the illustration literally acts out the title.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Раскраски_для_взрослых",
+      "mb": "https://musicbrainz.org/search?type=release&query=Монеточка+Раскраски+для+взрослых"
+    }
+  },
+  {
+    "id": "tatu-200-po-vstrechnoy",
+    "artist": "t.A.T.u.",
+    "album": "200 по встречной",
+    "year": 2001,
+    "genres": ["dance-pop", "synth-pop"],
+    "country": "Russia",
+    "pattern": "corner-block",
+    "fontClass": "stencil",
+    "casing": "upper",
+    "palette": ["#c02020", "#f2f2f2", "#2a3a5a"],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "The duo in school uniforms behind a chain-link mood; red stencil-style 't.A.T.u.' with the Cyrillic title in white beneath, top-left — military-stencil lettering against a cold school-photo palette.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/200_по_встречной",
+      "mb": "https://musicbrainz.org/search?type=release&query=t.A.T.u.+200+по+встречной"
+    }
+  }
+]

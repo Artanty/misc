@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>CoverLab — text-on-photo cover helper</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header id="topbar">
+  <div class="logo">COVER<span>LAB</span></div>
+  <div class="top-actions">
+    <button id="btn-generate" class="primary" title="Re-roll the design (keeps photo + texts)">🎲 Generate</button>
+    <button id="btn-random" title="Full shuffle — ignores the reference lock">🌪 Random</button>
+    <span id="seed-badge" title="Current design seed">seed: —</span>
+    <span class="lockbox">lock:
+      <label><input type="checkbox" id="lock-layout">layout</label>
+      <label><input type="checkbox" id="lock-fonts">fonts</label>
+      <label><input type="checkbox" id="lock-colors">colors</label>
+      <label><input type="checkbox" id="lock-casing">casing</label>
+      <label><input type="checkbox" id="lock-effects">effects</label>
+    </span>
+    <span class="sep"></span>
+    <button id="btn-export-png" title="Download full-res PNG">⬇ PNG</button>
+    <button id="btn-export-jpg" title="Download full-res JPG">⬇ JPG</button>
+    <button id="btn-save-img" title="Save into the img/ folder of this app">💾 to /img</button>
+    <span class="sep"></span>
+    <button id="btn-save-config" title="Download design config as JSON">cfg ⬇</button>
+    <button id="btn-load-config" title="Load design config JSON">cfg ⬆</button>
+    <input type="file" id="file-config" accept=".json" hidden>
+    <label class="chk" title="Show rule-of-thirds + safe margins (preview only)"><input type="checkbox" id="chk-grid"> grid</label>
+  </div>
+</header>
+
+<main>
+  <aside id="panel">
+
+    <section class="sec">
+      <h2>Photo</h2>
+      <div id="dropzone">drop photo here<br><small>or</small></div>
+      <div class="row">
+        <button id="btn-photo">📂 choose file</button>
+        <button id="btn-sample">🖼 sample</button>
+        <input type="file" id="file-photo" accept="image/*" hidden>
+      </div>
+      <div id="photo-info" class="muted">no photo loaded — canvas is a 1200×1200 placeholder</div>
+    </section>
+
+    <section class="sec">
+      <h2>Text blocks <small>(1–2, each tagged with a role for automation)</small></h2>
+
+      <div class="block" id="b0">
+        <div class="block-head">
+          <label class="chk"><input type="checkbox" class="b-enabled" checked> Block 1</label>
+          <select class="b-role" title="role tag — used for filenames & automation">
+            <option value="artist">role: artist</option>
+            <option value="release">role: release</option>
+            <option value="custom">role: custom</option>
+          </select>
+        </div>
+        <textarea class="b-text" rows="2" spellcheck="false" placeholder="Artist name"></textarea>
+        <div class="row"><input class="b-font-filter" type="text" placeholder="filter fonts… (name or tag)"><select class="b-font"></select></div>
+        <div class="row2">
+          <label>size <input type="range" class="b-size" min="1.5" max="34" step="0.5" value="10"><span class="val"></span></label>
+          <label>color <input type="color" class="b-color" value="#f4f1ea"></label>
+          <label>casing <select class="b-casing"><option value="as-typed">as typed</option><option value="upper">UPPER</option><option value="lower">lower</option><option value="title">Title</option></select></label>
+          <label>align <select class="b-align"><option value="left">left</option><option value="center" selected>center</option><option value="right">right</option></select></label>
+        </div>
+        <div class="row2">
+          <label>tracking <input type="range" class="b-ls" min="-0.05" max="0.45" step="0.01" value="0.02"><span class="val"></span></label>
+          <label>line-h <input type="range" class="b-lh" min="0.85" max="1.7" step="0.05" value="1.05"><span class="val"></span></label>
+          <label>rotate <input type="range" class="b-rot" min="-45" max="45" step="1" value="0"><span class="val"></span></label>
+          <label>opacity <input type="range" class="b-op" min="20" max="100" step="1" value="100"><span class="val"></span></label>
+          <label>bold <input type="range" class="b-weight" min="0" max="3" step="0.5" value="0"><span class="val"></span></label>
+        </div>
+        <div class="row2">
+          <label>plate <select class="b-plate"><option value="none">none</option><option value="bar">bar behind</option><option value="frame">frame/box</option></select></label>
+          <label>plate color <input type="color" class="b-plate-c" value="#000000"></label>
+          <label>plate op <input type="range" class="b-plate-op" min="5" max="100" step="1" value="45"><span class="val"></span></label>
+        </div>
+        <div class="row2">
+          <label class="chk"><input type="checkbox" class="b-stroke"> stroke</label>
+          <label>stroke color <input type="color" class="b-stroke-c" value="#111111"></label>
+          <label>stroke w <input type="range" class="b-stroke-w" min="1" max="14" step="0.5" value="6"><span class="val"></span></label>
+          <label class="chk"><input type="checkbox" class="b-shadow"> shadow</label>
+          <label>shadow op <input type="range" class="b-shadow-op" min="10" max="90" step="1" value="50"><span class="val"></span></label>
+          <label>fit width % <input type="range" class="b-fit" min="0" max="96" step="1" value="0"><span class="val"></span></label>
+        </div>
+      </div>
+
+      <div class="block" id="b1">
+        <div class="block-head">
+          <label class="chk"><input type="checkbox" class="b-enabled" checked> Block 2</label>
+          <select class="b-role" title="role tag — used for filenames & automation">
+            <option value="artist">role: artist</option>
+            <option value="release" selected>role: release</option>
+            <option value="custom">role: custom</option>
+          </select>
+        </div>
+        <textarea class="b-text" rows="2" spellcheck="false" placeholder="Album / single title"></textarea>
+        <div class="row"><input class="b-font-filter" type="text" placeholder="filter fonts… (name or tag)"><select class="b-font"></select></div>
+        <div class="row2">
+          <label>size <input type="range" class="b-size" min="1.5" max="34" step="0.5" value="6.5"><span class="val"></span></label>
+          <label>color <input type="color" class="b-color" value="#f4f1ea"></label>
+          <label>casing <select class="b-casing"><option value="as-typed" selected>as typed</option><option value="upper">UPPER</option><option value="lower">lower</option><option value="title">Title</option></select></label>
+          <label>align <select class="b-align"><option value="left">left</option><option value="center" selected>center</option><option value="right">right</option></select></label>
+        </div>
+        <div class="row2">
+          <label>tracking <input type="range" class="b-ls" min="-0.05" max="0.45" step="0.01" value="0.02"><span class="val"></span></label>
+          <label>line-h <input type="range" class="b-lh" min="0.85" max="1.7" step="0.05" value="1.05"><span class="val"></span></label>
+          <label>rotate <input type="range" class="b-rot" min="-45" max="45" step="1" value="0"><span class="val"></span></label>
+          <label>opacity <input type="range" class="b-op" min="20" max="100" step="1" value="100"><span class="val"></span></label>
+          <label>bold <input type="range" class="b-weight" min="0" max="3" step="0.5" value="0"><span class="val"></span></label>
+        </div>
+        <div class="row2">
+          <label>plate <select class="b-plate"><option value="none">none</option><option value="bar">bar behind</option><option value="frame">frame/box</option></select></label>
+          <label>plate color <input type="color" class="b-plate-c" value="#000000"></label>
+          <label>plate op <input type="range" class="b-plate-op" min="5" max="100" step="1" value="45"><span class="val"></span></label>
+        </div>
+        <div class="row2">
+          <label class="chk"><input type="checkbox" class="b-stroke"> stroke</label>
+          <label>stroke color <input type="color" class="b-stroke-c" value="#111111"></label>
+          <label>stroke w <input type="range" class="b-stroke-w" min="1" max="14" step="0.5" value="6"><span class="val"></span></label>
+          <label class="chk"><input type="checkbox" class="b-shadow"> shadow</label>
+          <label>shadow op <input type="range" class="b-shadow-op" min="10" max="90" step="1" value="50"><span class="val"></span></label>
+          <label>fit width % <input type="range" class="b-fit" min="0" max="96" step="1" value="0"><span class="val"></span></label>
+        </div>
+      </div>
+      <div class="muted">drag text directly on the canvas to reposition</div>
+    </section>
+
+    <section class="sec">
+      <h2>Reference base <small>(album covers rock/pop/alt/punk)</small></h2>
+      <input id="ref-filter" type="text" placeholder="search: artist, album, year, genre…">
+      <select id="ref-select" size="7"></select>
+      <div id="ref-info" class="muted">pick a reference cover — Generate will imitate its layout, palette & type mood</div>
+      <div class="row">
+        <button id="btn-ref-apply" class="primary">✓ Apply reference</button>
+        <button id="btn-ref-random">🎲 random ref</button>
+        <button id="btn-ref-clear">✕ clear</button>
+      </div>
+      <div id="ref-swatches"></div>
+      <div id="ref-link"></div>
+    </section>
+
+  </aside>
+
+  <div id="stagewrap">
+    <div id="dropcover">DROP PHOTO<br><small>jpg / png / webp — it stays untouched, we only add text</small></div>
+    <canvas id="stage" width="1200" height="1200"></canvas>
+  </div>
+</main>
+
+<footer id="status">loading fonts & references…</footer>
+<script src="app.js"></script>
+</body>
+</html>

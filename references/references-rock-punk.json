@@ -1,0 +1,2961 @@
+[
+  {
+    "id": "velvet-underground-nico",
+    "artist": "The Velvet Underground",
+    "album": "The Velvet Underground & Nico",
+    "year": 1967,
+    "genres": [
+      "proto-punk",
+      "art rock"
+    ],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#1a1a1a",
+      "#f7e017",
+      "#f5f2ea"
+    ],
+    "artistPos": "top-right",
+    "titlePos": "top-right",
+    "notes": "Warhol banana cover: all text is one small black line pinned to the top-right corner over the yellow section, the rest is empty white field. Imitate by keeping the type tiny (under 5% of cover height) and absolutely confined to one corner.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Velvet_Underground_%26_Nico",
+      "mb": "https://musicbrainz.org/search?type=release&query=Velvet+Underground+Nico"
+    }
+  },
+  {
+    "id": "beatles-white-album",
+    "artist": "The Beatles",
+    "album": "The White Album",
+    "year": 1968,
+    "genres": [
+      "art rock",
+      "pop rock"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#3c3c3c",
+      "#f2f2ee",
+      "#8a8a8a"
+    ],
+    "artistPos": "top-right",
+    "titlePos": "none",
+    "notes": "Plain white sleeve; the only front text is 'The Beatles' in small grey uppercase near the top-right edge (embossed on vinyl), no album title at all. Imitate: near-white field, one tiny grey wordmark top-right, use emboss/outline instead of color contrast.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Beatles_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Beatles+White+Album"
+    }
+  },
+  {
+    "id": "rolling-stones-let-it-bleed",
+    "artist": "The Rolling Stones",
+    "album": "Let It Bleed",
+    "year": 1969,
+    "genres": [
+      "classic rock",
+      "blues rock"
+    ],
+    "country": "UK",
+    "pattern": "scatter",
+    "fontClass": "serif-text",
+    "casing": "upper",
+    "palette": [
+      "#e8e6df",
+      "#3a3f2f",
+      "#b03a2e"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "middle-right",
+    "notes": "Robert Brownjohn's 3D record-player sculpture: the band name is printed on the record label (upper left) and the title across the tape reel (right half) - text is diegetic, printed on the objects instead of a type layer.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Let_It_Bleed",
+      "mb": "https://musicbrainz.org/search?type=release&query=Rolling+Stones+Let+It+Bleed"
+    }
+  },
+  {
+    "id": "led-zeppelin-i",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin",
+    "year": 1969,
+    "genres": [
+      "hard rock",
+      "blues rock"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#f5f2ea",
+      "#20303c",
+      "#c2b280"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "none",
+    "notes": "Self-titled, so the only text is a small white 'LED ZEPPELIN' tucked into the top-left corner over the Hindenburg disaster photo. Imitate: one tiny light wordmark in a dark corner of a dramatic photo, nothing else.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Led_Zeppelin_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Led+Zeppelin+Led+Zeppelin"
+    }
+  },
+  {
+    "id": "led-zeppelin-iv",
+    "artist": "Led Zeppelin",
+    "album": "Led Zeppelin IV",
+    "year": 1971,
+    "genres": [
+      "hard rock",
+      "folk rock"
+    ],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": [
+      "#8f8368",
+      "#3b332a",
+      "#d8d3c3"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "none",
+    "notes": "Untitled cover: the only text is 'Led Zeppelin' painted on a torn, curling wall poster in the upper-left third of the rustic scene, like a found object. Imitate by inserting a small rectangular name-plate into the photo, no title anywhere.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Led_Zeppelin_IV",
+      "mb": "https://musicbrainz.org/search?type=release&query=Led+Zeppelin+IV"
+    }
+  },
+  {
+    "id": "stooges-fun-house",
+    "artist": "The Stooges",
+    "album": "Fun House",
+    "year": 1970,
+    "genres": [
+      "proto-punk",
+      "garage rock"
+    ],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#b02a1e",
+      "#e8a33d",
+      "#1c1310"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Live photo bathed in swirling red/black: band name stacked across the top in bold light grotesque with the title directly beneath, both overlaid on the hottest part of the image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Fun_House_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Stooges+Fun+House"
+    }
+  },
+  {
+    "id": "mc5-kick-out-the-jams",
+    "artist": "MC5",
+    "album": "Kick Out the Jams",
+    "year": 1969,
+    "genres": [
+      "proto-punk",
+      "garage rock"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#d43a26",
+      "#f2ede4",
+      "#1c1310"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-center",
+    "notes": "Red-tinted photo of a dancer with raised fists: 'MC5' small in white at top-left, the title in red block caps along the bottom (the censored 1969 pressing swaps in white banner lettering). Aggressive live-shot poster logic.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Kick_Out_the_Jams",
+      "mb": "https://musicbrainz.org/search?type=release&query=MC5+Kick+Out+the+Jams"
+    }
+  },
+  {
+    "id": "captain-beefheart-trout-mask-replica",
+    "artist": "Captain Beefheart",
+    "album": "Trout Mask Replica",
+    "year": 1969,
+    "genres": [
+      "experimental rock",
+      "blues rock"
+    ],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "upper",
+    "palette": [
+      "#b5432e",
+      "#efe6d8",
+      "#2a1e16"
+    ],
+    "artistPos": "top-right",
+    "titlePos": "top-right",
+    "notes": "Cal Schenkel design: compact text block top-right on the red wall - 'CAPTAIN BEEFHEART' with 'TROUT MASK REPLICA' beneath, set in Basilea, a bookish serif that deadpans against the absurd top-hat-and-carp photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Trout_Mask_Replica",
+      "mb": "https://musicbrainz.org/search?type=release&query=Captain+Beefheart+Trout+Mask+Replica"
+    }
+  },
+  {
+    "id": "zappa-were-only-in-it-for-the-money",
+    "artist": "Frank Zappa",
+    "album": "We're Only in It for the Money",
+    "year": 1968,
+    "genres": [
+      "experimental rock",
+      "avant-garde"
+    ],
+    "country": "US",
+    "pattern": "scatter",
+    "fontClass": "psychedelic",
+    "casing": "title",
+    "palette": [
+      "#8fae63",
+      "#d8b04a",
+      "#3a3226"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Sgt Pepper parody collage: band name runs vertically along the left edge in reversed flowery lettering, title in small type among the collage portraits - all text is an art object, not a label. Imitate by warping and integrating type into the picture.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/We%27re_Only_in_It_for_the_Money",
+      "mb": "https://musicbrainz.org/search?type=release&query=Zappa+We%27re+Only+in+It+for+the+Money"
+    }
+  },
+  {
+    "id": "black-sabbath-paranoid",
+    "artist": "Black Sabbath",
+    "album": "Paranoid",
+    "year": 1970,
+    "genres": [
+      "heavy metal",
+      "hard rock"
+    ],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#d9c9b8",
+      "#7a1f1f",
+      "#141414"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Blurred swordsman-and-shield painting: 'BLACK SABBATH' in pale period caps top-left, 'PARANOID' top-right - two quiet corner words over a moody image (standard CD-era layout; earliest UK pressings shipped textless).",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Paranoid_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Black+Sabbath+Paranoid"
+    }
+  },
+  {
+    "id": "deep-purple-machine-head",
+    "artist": "Deep Purple",
+    "album": "Machine Head",
+    "year": 1972,
+    "genres": [
+      "hard rock",
+      "classic rock"
+    ],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#c9c4b8",
+      "#5a5f66",
+      "#23262b"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Band reflected in a polished metal sheet: 'DEEP PURPLE' and 'MACHINE HEAD' die-stamped into the metal across the top edge, embossed and silvery - text as a manufactured object physically above the mirrored band.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Machine_Head_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Deep+Purple+Machine+Head"
+    }
+  },
+  {
+    "id": "king-crimson-court-of-the-crimson-king",
+    "artist": "King Crimson",
+    "album": "In the Court of the Crimson King",
+    "year": 1969,
+    "genres": [
+      "prog rock",
+      "art rock"
+    ],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": [
+      "#b3211c",
+      "#e9dcc3",
+      "#2c1a17"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Barry Godber's screaming face fills the cover: 'King Crimson' and the long title in dark-red stylized serif tucked into the upper-left beside the face, tiny relative to the art.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/In_the_Court_of_the_Crimson_King",
+      "mb": "https://musicbrainz.org/search?type=release&query=King+Crimson+Court+Crimson+King"
+    }
+  },
+  {
+    "id": "yes-close-to-the-edge",
+    "artist": "Yes",
+    "album": "Close to the Edge",
+    "year": 1972,
+    "genres": [
+      "prog rock"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "script",
+    "casing": "lower",
+    "palette": [
+      "#e8e2d4",
+      "#5f7f52",
+      "#1f2a1c"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "none",
+    "notes": "Vast blurry green mountain artwork (Roger Dean): only text is the small white 'yes' bubble logo near the top edge, no album title on the front. Imitate: one flowing lowercase logo-style wordmark and nothing else.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Close_to_the_Edge",
+      "mb": "https://musicbrainz.org/search?type=release&query=Yes+Close+to+the+Edge"
+    }
+  },
+  {
+    "id": "genesis-selling-england-by-the-pound",
+    "artist": "Genesis",
+    "album": "Selling England by the Pound",
+    "year": 1973,
+    "genres": [
+      "prog rock"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": [
+      "#e5dfca",
+      "#7f9c8f",
+      "#33393a"
+    ],
+    "artistPos": "bottom-right",
+    "titlePos": "bottom-right",
+    "notes": "English garden painting dominates; small pale 'Genesis' and the title sit quietly together at the lower-right, easy to miss - prog covers let the illustration carry everything.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Selling_England_by_the_Pound",
+      "mb": "https://musicbrainz.org/search?type=release&query=Genesis+Selling+England+by+the+Pound"
+    }
+  },
+  {
+    "id": "elp-brain-salad-surgery",
+    "artist": "Emerson, Lake & Palmer",
+    "album": "Brain Salad Surgery",
+    "year": 1973,
+    "genres": [
+      "prog rock",
+      "art rock"
+    ],
+    "country": "UK",
+    "pattern": "logo-lockup",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#1c1c22",
+      "#b8b2a4",
+      "#8a1f1f"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Giger's circular machine-skull emblem fills the sleeve: 'EMERSON, LAKE & PALMER' curves around the ring and the title is worked into the device itself - both texts are part of the logo object, no plain type anywhere.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Brain_Salad_Surgery",
+      "mb": "https://musicbrainz.org/search?type=release&query=Emerson+Lake+Palmer+Brain+Salad+Surgery"
+    }
+  },
+  {
+    "id": "jethro-tull-thick-as-a-brick",
+    "artist": "Jethro Tull",
+    "album": "Thick as a Brick",
+    "year": 1972,
+    "genres": [
+      "prog rock"
+    ],
+    "country": "UK",
+    "pattern": "frame",
+    "fontClass": "typewriter",
+    "casing": "title",
+    "palette": [
+      "#e7e2d3",
+      "#262626",
+      "#8a1a12"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "The whole cover is a fictional newspaper ('St Cleve Chronicle'): 'Thick as a Brick' is the masthead headline and 'Jethro Tull' lives in the byline column - newspaper serif/typewriter type, columns, rules and planted typos filling the entire frame.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Thick_as_a_Brick",
+      "mb": "https://musicbrainz.org/search?type=release&query=Jethro+Tull+Thick+as+a+Brick"
+    }
+  },
+  {
+    "id": "rush-2112",
+    "artist": "Rush",
+    "album": "2112",
+    "year": 1976,
+    "genres": [
+      "prog rock",
+      "hard rock"
+    ],
+    "country": "CA",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#d33a2c",
+      "#e8e2d4",
+      "#1a1a1a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "top-left",
+    "notes": "Hugh Syme's starman-and-red-star painting: '2112' in red digits at the top-left, 'RUSH' in red bold caps at the bottom-left - inverted split zones on an otherwise textless painting, tiny type vs huge art.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/2112_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Rush+2112"
+    }
+  },
+  {
+    "id": "queen-night-at-the-opera",
+    "artist": "Queen",
+    "album": "A Night at the Opera",
+    "year": 1975,
+    "genres": [
+      "classic rock",
+      "art rock"
+    ],
+    "country": "UK",
+    "pattern": "logo-lockup",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#1b1b23",
+      "#c9c2b0",
+      "#8a7d5a"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "none",
+    "notes": "No typography as such: 'QUEEN' is the crest itself - zodiac signs of the four members, flames and organs arranged into a heraldic emblem on the dark blue field. Imitate by drawing the artist name inside a custom emblem instead of a type line.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/A_Night_at_the_Opera_(Queen_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Queen+Night+at+the+Opera"
+    }
+  },
+  {
+    "id": "aerosmith-toys-in-the-attic",
+    "artist": "Aerosmith",
+    "album": "Toys in the Attic",
+    "year": 1975,
+    "genres": [
+      "hard rock",
+      "blues rock"
+    ],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": [
+      "#d8cbb2",
+      "#7a4a2a",
+      "#33383f"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Broken-attic toy illustration dominates: artist and title sit on a small printed label strip in the upper-left like a catalogue tag, tiny against the whimsical Pacific Eye & Ear artwork.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Toys_in_the_Attic_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Aerosmith+Toys+in+the+Attic"
+    }
+  },
+  {
+    "id": "van-halen-1984",
+    "artist": "Van Halen",
+    "album": "1984",
+    "year": 1984,
+    "genres": [
+      "hard rock",
+      "glam metal"
+    ],
+    "country": "US",
+    "pattern": "strip-top-bottom",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": [
+      "#c62828",
+      "#e8e4da",
+      "#2c3f8f"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Cherub-and-cigarettes painting on white: 'VAN HALEN' in bold red striped letters across the top, the year '1984' in metallic type below the art - text pinned to top and bottom edges only, big empty middle.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/1984_(Van_Halen_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Van+Halen+1984"
+    }
+  },
+  {
+    "id": "acdc-highway-to-hell",
+    "artist": "AC/DC",
+    "album": "Highway to Hell",
+    "year": 1979,
+    "genres": [
+      "hard rock",
+      "classic rock"
+    ],
+    "country": "AU",
+    "pattern": "centered-stack",
+    "fontClass": "blackletter",
+    "casing": "upper",
+    "palette": [
+      "#e03c28",
+      "#f0c53a",
+      "#2a1210"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Band shot amid flames: AC/DC's Huerta blackletter logo top-center with the title directly beneath - one compact centered stack over the fire, leaving the band photo intact below.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Highway_to_Hell",
+      "mb": "https://musicbrainz.org/search?type=release&query=AC%2FDC+Highway+to+Hell"
+    }
+  },
+  {
+    "id": "acdc-back-in-black",
+    "artist": "AC/DC",
+    "album": "Back in Black",
+    "year": 1980,
+    "genres": [
+      "hard rock",
+      "classic rock"
+    ],
+    "country": "AU",
+    "pattern": "centered-stack",
+    "fontClass": "blackletter",
+    "casing": "upper",
+    "palette": [
+      "#0a0a0a",
+      "#6f6f6f",
+      "#3a3a3a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Mourning cover: solid black field, embossed blackletter AC/DC logo top-center with 'BACK IN BLACK' beneath in ITC Augustea - everything black-on-black, the logo barely separated by a thin grey keyline Atlantic insisted on.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Back_in_Black",
+      "mb": "https://musicbrainz.org/search?type=release&query=AC%2FDC+Back+in+Black"
+    }
+  },
+  {
+    "id": "dio-holy-diver",
+    "artist": "Dio",
+    "album": "Holy Diver",
+    "year": 1983,
+    "genres": [
+      "heavy metal"
+    ],
+    "country": "US",
+    "pattern": "logo-lockup",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": [
+      "#101014",
+      "#d8b03a",
+      "#8a1a12"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Devil-with-chain painting: 'DIO' chain-linked metal logo top-center, 'HOLY DIVER' in yellow caps bottom-center - the clean top/bottom metal convention with the logo as the dominant element.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Holy_Diver",
+      "mb": "https://musicbrainz.org/search?type=release&query=Dio+Holy+Diver"
+    }
+  },
+  {
+    "id": "motorhead-ace-of-spades",
+    "artist": "Motörhead",
+    "album": "Ace of Spades",
+    "year": 1980,
+    "genres": [
+      "heavy metal",
+      "speed metal"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "wide-display",
+    "casing": "mixed",
+    "palette": [
+      "#c9d24a",
+      "#20261e",
+      "#0f1210"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Grinning leather-clad band photo in green murk: warped Motörhead logo top-left, 'ACE OF SPADES' in tall pale caps bottom-left - both texts kept small inside the photo, no banner.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Ace_of_Spades_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Mot%C3%B6rhead+Ace+of+Spades"
+    }
+  },
+  {
+    "id": "iron-maiden-number-of-the-beast",
+    "artist": "Iron Maiden",
+    "album": "The Number of the Beast",
+    "year": 1982,
+    "genres": [
+      "heavy metal",
+      "NWOBHM"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#1a1c26",
+      "#d8a12a",
+      "#3a2a52"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Derek Riggs demon painting: angular Iron Maiden logo top-left, 'THE NUMBER OF THE BEAST' in jagged red-yellow caps bottom-left - the standard Maiden corner layout that thousands of metal covers copied.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Number_of_the_Beast_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Iron+Maiden+Number+of+the+Beast"
+    }
+  },
+  {
+    "id": "sex-pistols-never-mind-the-bollocks",
+    "artist": "Sex Pistols",
+    "album": "Never Mind the Bollocks, Here's the Sex Pistols",
+    "year": 1977,
+    "genres": [
+      "punk rock"
+    ],
+    "country": "UK",
+    "pattern": "strip-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#e8c812",
+      "#e0447a",
+      "#2aa198",
+      "#111111"
+    ],
+    "artistPos": "bottom-center",
+    "titlePos": "top-left",
+    "notes": "Flat yellow field with coloured bars: 'NEVER MIND THE BOLLOCKS' in pink block caps top-left, 'HERE'S THE SEX PISTOLS' on a bar along the bottom - Jamie Reid's ransom-note graphic language minus the cut-out letters, pure bold caps on flat color.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Never_Mind_the_Bollocks",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sex+Pistols+Never+Mind+the+Bollocks"
+    }
+  },
+  {
+    "id": "clash-london-calling",
+    "artist": "The Clash",
+    "album": "London Calling",
+    "year": 1979,
+    "genres": [
+      "punk rock"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": [
+      "#f2b8c6",
+      "#5a9e6f",
+      "#1c1c1c"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Shattered Elvis-parody photo of Simonon smashing his bass: 'The Clash' huge at top-left and 'London Calling' huge at bottom-left, both pink with a green drop shadow, mimicking the 1956 Elvis debut lettering - diagonal-fanned stacked words.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/London_Calling",
+      "mb": "https://musicbrainz.org/search?type=release&query=Clash+London+Calling"
+    }
+  },
+  {
+    "id": "television-marquee-moon",
+    "artist": "Television",
+    "album": "Marquee Moon",
+    "year": 1977,
+    "genres": [
+      "proto-punk",
+      "art punk"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#f2f0ea",
+      "#2a2a28",
+      "#8a2a1e"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Posterized Mapplethorpe band photo (put through a colour copier by Verlaine): 'television' and 'marquee moon' in one small lowercase line in the top-left corner - deliberately quiet text against a weird image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Marquee_Moon",
+      "mb": "https://musicbrainz.org/search?type=release&query=Television+Marquee+Moon"
+    }
+  },
+  {
+    "id": "blondie-parallel-lines",
+    "artist": "Blondie",
+    "album": "Parallel Lines",
+    "year": 1978,
+    "genres": [
+      "new wave",
+      "punk rock"
+    ],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "geometric-sans",
+    "casing": "lower",
+    "palette": [
+      "#f2f0ea",
+      "#1a1a1a",
+      "#c9b03a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Band photographed in a line down a corridor: 'blondie' in white lowercase at top-left, 'parallel lines' in matching lowercase at top-right - matched corner wordmarks, everything else is photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Parallel_Lines",
+      "mb": "https://musicbrainz.org/search?type=release&query=Blondie+Parallel+Lines"
+    }
+  },
+  {
+    "id": "talking-heads-more-songs-about-buildings-and-food",
+    "artist": "Talking Heads",
+    "album": "More Songs About Buildings and Food",
+    "year": 1978,
+    "genres": [
+      "new wave",
+      "art rock"
+    ],
+    "country": "US",
+    "pattern": "bottom-bar",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#3a3a38",
+      "#e8e4da",
+      "#c96a2a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Byrne's Polaroid-mosaic portrait on white: one small lowercase caption line at the bottom-left - 'talking heads' above 'more songs about buildings and food' - dry, catalog-style typography.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/More_Songs_About_Buildings_and_Food",
+      "mb": "https://musicbrainz.org/search?type=release&query=Talking+Heads+More+Songs+About+Buildings+and+Food"
+    }
+  },
+  {
+    "id": "devo-are-we-not-men",
+    "artist": "Devo",
+    "album": "Q: Are We Not Men? A: We Are Devo!",
+    "year": 1978,
+    "genres": [
+      "new wave",
+      "post-punk"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "geometric-sans",
+    "casing": "lower",
+    "palette": [
+      "#c62828",
+      "#c9c2b8",
+      "#2a2a2a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "none",
+    "notes": "Snarling ape-man photo: only the flat red 'devo' wordmark sits small at the top-left, like a corporate logo stamped on a weird image; the full question-answer title is kept off the front.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Q:_Are_We_Not_Men%3F_A:_We_Are_Devo!",
+      "mb": "https://musicbrainz.org/search?type=release&query=Devo+Are+We+Not+Men"
+    }
+  },
+  {
+    "id": "wire-pink-flag",
+    "artist": "Wire",
+    "album": "Pink Flag",
+    "year": 1977,
+    "genres": [
+      "post-punk",
+      "art punk"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#e8b8c4",
+      "#f2efe8",
+      "#3a3a3a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Pale pink field with one minimal flag graphic: tiny lowercase 'wire / pink flag' tucked into the bottom-left corner - text nearly invisible, mirroring the band's austerity.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Pink_Flag",
+      "mb": "https://musicbrainz.org/search?type=release&query=Wire+Pink+Flag"
+    }
+  },
+  {
+    "id": "gang-of-four-entertainment",
+    "artist": "Gang of Four",
+    "album": "Entertainment!",
+    "year": 1979,
+    "genres": [
+      "post-punk",
+      "punk funk"
+    ],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#a8321e",
+      "#e8d9b8",
+      "#1a1a1a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Cheap red-print magician photo: 'GANG OF FOUR' in bold dark caps top-left, 'ENTERTAINMENT!' bottom-left - newspaper-style block headings over an agitprop red image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Entertainment!_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Gang+of+Four+Entertainment"
+    }
+  },
+  {
+    "id": "joy-division-unknown-pleasures",
+    "artist": "Joy Division",
+    "album": "Unknown Pleasures",
+    "year": 1979,
+    "genres": [
+      "post-punk"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#f2f2f0",
+      "#0a0a0a",
+      "#6a6a6a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Black sleeve, white pulsar waves centred: 'JOY DIVISION' small white caps top-left and 'UNKNOWN PLEASURES' top-right on the same top line - the template for minimal white-on-black post-punk type.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Unknown_Pleasures",
+      "mb": "https://musicbrainz.org/search?type=release&query=Joy+Division+Unknown+Pleasures"
+    }
+  },
+  {
+    "id": "joy-division-closer",
+    "artist": "Joy Division",
+    "album": "Closer",
+    "year": 1980,
+    "genres": [
+      "post-punk"
+    ],
+    "country": "UK",
+    "pattern": "strip-top-bottom",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#e5e2d8",
+      "#4a4640",
+      "#111111"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Saville's Staglieno tomb photograph: pale serif caps 'JOY DIVISION' along the top edge and 'CLOSER' along the bottom - text as a quiet frame around the funerary image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Closer_(Joy_Division_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Joy+Division+Closer"
+    }
+  },
+  {
+    "id": "new-order-power-corruption-lies",
+    "artist": "New Order",
+    "album": "Power, Corruption & Lies",
+    "year": 1983,
+    "genres": [
+      "post-punk",
+      "new wave"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "geometric-sans",
+    "casing": "title",
+    "palette": [
+      "#c9c4ba",
+      "#e07a2a",
+      "#2a5a8a"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "No literal type: Saville replaced the wordmark with a colour-coded grid table at the top-right that encodes 'NEW ORDER / POWER CORRUPTION AND LIES'. Imitate by swapping text for a small index plate of colour swatches plus the painted-roses art.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Power,_Corruption_%26_Lies",
+      "mb": "https://musicbrainz.org/search?type=release&query=New+Order+Power+Corruption+Lies"
+    }
+  },
+  {
+    "id": "cure-disintegration",
+    "artist": "The Cure",
+    "album": "Disintegration",
+    "year": 1989,
+    "genres": [
+      "post-punk",
+      "gothic rock"
+    ],
+    "country": "UK",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#d8d2c4",
+      "#4a3a2a",
+      "#141210"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Dark dream-landscape artwork: small white lowercase 'the cure' above 'disintegration' pinned to the bottom-left corner - the only bright element on the cover.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Disintegration_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Cure+Disintegration"
+    }
+  },
+  {
+    "id": "killing-joke-first-album",
+    "artist": "Killing Joke",
+    "album": "Killing Joke",
+    "year": 1980,
+    "genres": [
+      "post-punk"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#b32a1a",
+      "#1a1a1a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "none",
+    "notes": "Red-tinted ritual-dance photograph in a dark frame: single small white 'Killing Joke' at the bottom-left, no title text (self-titled).",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Killing_Joke_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Killing+Joke+Killing+Joke"
+    }
+  },
+  {
+    "id": "smiths-queen-is-dead",
+    "artist": "The Smiths",
+    "album": "The Queen Is Dead",
+    "year": 1986,
+    "genres": [
+      "indie rock",
+      "post-punk"
+    ],
+    "country": "UK",
+    "pattern": "bottom-bar",
+    "fontClass": "script",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#2a2a2a",
+      "#8a7a5a"
+    ],
+    "artistPos": "bottom-center",
+    "titlePos": "bottom-center",
+    "notes": "Alain Delon film still fills the cover: 'THE SMITHS' and 'The Queen Is Dead' in one small white script line along the bottom edge - Morrissey's signature film-still plus humble script template.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Queen_Is_Dead",
+      "mb": "https://musicbrainz.org/search?type=release&query=Smiths+Queen+Is+Dead"
+    }
+  },
+  {
+    "id": "sonic-youth-daydream-nation",
+    "artist": "Sonic Youth",
+    "album": "Daydream Nation",
+    "year": 1988,
+    "genres": [
+      "noise rock",
+      "alternative rock"
+    ],
+    "country": "US",
+    "pattern": "bottom-bar",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#f2f0ea",
+      "#3a2e1e",
+      "#0f0d0a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Gerhard Richter's candle painting: tiny white lowercase 'sonic youth / daydream nation' stacked at the bottom-left over the dark table edge - museum-label typography on a borrowed high-art painting.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Daydream_Nation",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sonic+Youth+Daydream+Nation"
+    }
+  },
+  {
+    "id": "pixies-doolittle",
+    "artist": "Pixies",
+    "album": "Doolittle",
+    "year": 1989,
+    "genres": [
+      "alternative rock",
+      "indie rock"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "serif-text",
+    "casing": "upper",
+    "palette": [
+      "#f2f0ea",
+      "#1a1a14",
+      "#c9a12a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-right",
+    "notes": "Surreal cut-out artwork: tiny pale serif 'PIXIES' bottom-left and 'DOOLITTLE' bottom-right - the quiet 4AD corner convention, text barely present.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Doolittle_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pixies+Doolittle"
+    }
+  },
+  {
+    "id": "black-flag-damaged",
+    "artist": "Black Flag",
+    "album": "Damaged",
+    "year": 1981,
+    "genres": [
+      "hardcore punk"
+    ],
+    "country": "US",
+    "pattern": "logo-lockup",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#111111",
+      "#f2f0ea",
+      "#c9c2b8"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-right",
+    "notes": "Pettibon drawing of a man wrecking a TV: the four-bar BLACK FLAG logo top-left and 'damaged' in tiny lowercase at bottom-right - maximal distance between the two texts with a huge empty centre.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Damaged_(Black_Flag_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Black+Flag+Damaged"
+    }
+  },
+  {
+    "id": "minor-threat-first-ep",
+    "artist": "Minor Threat",
+    "album": "Minor Threat",
+    "year": 1981,
+    "genres": [
+      "hardcore punk"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#1a1a1a",
+      "#e8e2d4",
+      "#c9a12a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "none",
+    "notes": "Drawing of a dishevelled boy fills the cover: 'minor threat' in small lowercase lettering bottom-left, no title text (self-titled EP) - DIY straight-edge minimalism.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Minor_Threat_(EP)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Minor+Threat+EP"
+    }
+  },
+  {
+    "id": "dead-kennedys-fresh-fruit",
+    "artist": "Dead Kennedys",
+    "album": "Fresh Fruit for Rotting Vegetables",
+    "year": 1980,
+    "genres": [
+      "punk rock",
+      "hardcore punk"
+    ],
+    "country": "US",
+    "pattern": "stamp-badge",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#f2d012",
+      "#111111",
+      "#e8e2d4"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "middle-center",
+    "notes": "Black sleeve with Winston Smith's riot-police collage: 'Dead Kennedys' in white top-left while the long title sits inside a yellow price-sticker plate slapped over the middle - text as a supermarket tag.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Fresh_Fruit_for_Rotting_Vegetables",
+      "mb": "https://musicbrainz.org/search?type=release&query=Dead+Kennedys+Fresh+Fruit"
+    }
+  },
+  {
+    "id": "misfits-walk-among-us",
+    "artist": "Misfits",
+    "album": "Walk Among Us",
+    "year": 1982,
+    "genres": [
+      "horror punk",
+      "punk rock"
+    ],
+    "country": "US",
+    "pattern": "logo-lockup",
+    "fontClass": "graffiti",
+    "casing": "title",
+    "palette": [
+      "#1a2a4a",
+      "#c9d24a",
+      "#7a1a1a"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Ghoulish flying-saucer artwork: the Misfits skull-and-name horror lettering dominates the top half with 'Walk Among Us' in small dripping type beneath - logo-dominant B-movie poster logic.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Walk_Among_Us",
+      "mb": "https://musicbrainz.org/search?type=release&query=Misfits+Walk+Among+Us"
+    }
+  },
+  {
+    "id": "fugazi-repeater",
+    "artist": "Fugazi",
+    "album": "Repeater",
+    "year": 1990,
+    "genres": [
+      "post-hardcore"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#a8321e",
+      "#1a1a1a",
+      "#e8e2d4"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Blurred red-toned live shot: small white lowercase 'fugazi' top-left and 'Repeater' bottom-left, the text nearly lost in the photo grain - anti-image post-hardcore minimalism.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Repeater_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Fugazi+Repeater"
+    }
+  },
+  {
+    "id": "cock-sparrer-shock-troops",
+    "artist": "Cock Sparrer",
+    "album": "Shock Troops",
+    "year": 1983,
+    "genres": [
+      "oi!",
+      "punk rock"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "stencil",
+    "casing": "upper",
+    "palette": [
+      "#1a1a1a",
+      "#e8e2d4",
+      "#c62828"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Black-and-white band photo in the Oi! tradition: 'COCK SPARRER' in stencil caps across the top, 'SHOCK TROOPS' in the same lettering along the bottom - bootboy banner layout, banner-like hard blocks of type.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Shock_Troops",
+      "mb": "https://musicbrainz.org/search?type=release&query=Cock+Sparrer+Shock+Troops"
+    }
+  },
+  {
+    "id": "rancid-and-out-come-the-wolves",
+    "artist": "Rancid",
+    "album": "...And Out Come the Wolves",
+    "year": 1995,
+    "genres": [
+      "punk rock",
+      "ska punk"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "graffiti",
+    "casing": "upper",
+    "palette": [
+      "#1a1a1a",
+      "#e8e2d4",
+      "#c96a2a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Grainy black-and-white photo: scrawled RANCID logo top-center, title in small pale caps bottom-center - the classic 90s Epitaph split with hand-drawn scratchy lettering.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/...And_Out_Come_the_Wolves",
+      "mb": "https://musicbrainz.org/search?type=release&query=Rancid+And+Out+Come+the+Wolves"
+    }
+  },
+  {
+    "id": "refused-shape-of-punk-to-come",
+    "artist": "Refused",
+    "album": "The Shape of Punk to Come",
+    "year": 1998,
+    "genres": [
+      "hardcore punk",
+      "post-hardcore"
+    ],
+    "country": "SE",
+    "pattern": "split-top-bottom",
+    "fontClass": "stencil",
+    "casing": "upper",
+    "palette": [
+      "#e07a2a",
+      "#f2ede0",
+      "#1a1a1a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Pale orange design with star-stencil motifs: 'REFUSED' in blocky stencil caps top-left, 'The Shape of Punk to Come' smaller at the bottom-left - manifesto-style typographic layout, no photo.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Shape_of_Punk_to_Come",
+      "mb": "https://musicbrainz.org/search?type=release&query=Refused+Shape+of+Punk+to+Come"
+    }
+  },
+  {
+    "id": "nirvana-nevermind",
+    "artist": "Nirvana",
+    "album": "Nevermind",
+    "year": 1991,
+    "genres": [
+      "grunge",
+      "alternative rock"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#f2f2f0",
+      "#4a9cc9",
+      "#1a3a5a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-right",
+    "notes": "Underwater baby chasing the dollar bill: small white 'NIRVANA' top-left corner and 'NEVERMIND' bottom-right (editions vary slightly, some print both bottom-left). Keep both texts tiny so the photo stays clean.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Nevermind",
+      "mb": "https://musicbrainz.org/search?type=release&query=Nirvana+Nevermind"
+    }
+  },
+  {
+    "id": "pearl-jam-ten",
+    "artist": "Pearl Jam",
+    "album": "Ten",
+    "year": 1991,
+    "genres": [
+      "grunge"
+    ],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#6a4a7a",
+      "#2a1a3a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Purple-magenta duotone group photo by Lance Mercer: 'Pearl Jam' in small white type top-left, 'TEN' top-right - matched corner labels, no other decoration.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Ten_(Pearl_Jam_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pearl+Jam+Ten"
+    }
+  },
+  {
+    "id": "alice-in-chains-dirt",
+    "artist": "Alice in Chains",
+    "album": "Dirt",
+    "year": 1992,
+    "genres": [
+      "grunge",
+      "alternative metal"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": [
+      "#d8c9a8",
+      "#8a6a3a",
+      "#3a2a1a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-right",
+    "notes": "Sun-bleached photo in a cracked dirt frame: 'ALICE IN CHAINS' in pale condensed caps top-left, 'DIRT' small at bottom-right - washed-out type matching the bleached tones.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Dirt_(Alice_in_Chains_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Alice+in+Chains+Dirt"
+    }
+  },
+  {
+    "id": "soundgarden-superunknown",
+    "artist": "Soundgarden",
+    "album": "Superunknown",
+    "year": 1994,
+    "genres": [
+      "grunge"
+    ],
+    "country": "US",
+    "pattern": "strip-top-bottom",
+    "fontClass": "stencil",
+    "casing": "upper",
+    "palette": [
+      "#b32a1a",
+      "#2a2a2a",
+      "#e8c9a8"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Red-toned band collage: 'SOUNDGARDEN' in angular caps across the top edge and 'SUPERUNKNOWN' along the bottom - top/bottom bands framing the collage.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Superunknown",
+      "mb": "https://musicbrainz.org/search?type=release&query=Soundgarden+Superunknown"
+    }
+  },
+  {
+    "id": "tool-aenima",
+    "artist": "Tool",
+    "album": "Ænima",
+    "year": 1996,
+    "genres": [
+      "progressive metal",
+      "alternative metal"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "techno",
+    "casing": "lower",
+    "palette": [
+      "#2a2438",
+      "#c9a12a",
+      "#6a4a8a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Cam de Leon's painted figure with detached limbs: the small 'tool' logotype with 'Ænima' tucked into the upper-left corner, art dominating (original was a lenticular 3D case). Type stays tiny.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/%C3%86nima",
+      "mb": "https://musicbrainz.org/search?type=release&query=Tool+%C3%86nima"
+    }
+  },
+  {
+    "id": "system-of-a-down-toxicity",
+    "artist": "System of a Down",
+    "album": "Toxicity",
+    "year": 2001,
+    "genres": [
+      "alternative metal",
+      "nu metal"
+    ],
+    "country": "US",
+    "pattern": "overlay-center",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#d8d2c4",
+      "#c62828",
+      "#3a5a3a"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Hillside-sign artwork: 'SYSTEM OF A DOWN' replaces the HOLLYWOOD letters mid-cover, with 'TOXICITY' in small red caps beneath the sign - typography becomes part of the landmark.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Toxicity_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=System+of+a+Down+Toxicity"
+    }
+  },
+  {
+    "id": "deftones-white-pony",
+    "artist": "Deftones",
+    "album": "White Pony",
+    "year": 2000,
+    "genres": [
+      "alternative metal",
+      "nu metal"
+    ],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#1a1a1a",
+      "#f2f2f0",
+      "#c9c2b8"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "White-on-white horse artwork: 'DEFTONES' in thin techno caps top-left and 'WHITE PONY' top-right - spare dark type on a nearly white field.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/White_Pony",
+      "mb": "https://musicbrainz.org/search?type=release&query=Deftones+White+Pony"
+    }
+  },
+  {
+    "id": "slipknot-iowa",
+    "artist": "Slipknot",
+    "album": "Iowa",
+    "year": 2001,
+    "genres": [
+      "nu metal"
+    ],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#8a1a1a",
+      "#1a1410",
+      "#3a2a1a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Screaming goat artwork in brown-black murk: Slipknot's jagged logo top-left, 'IOWA' top-right in heavy rough caps - bleak corners, empty centre.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Iowa_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Slipknot+Iowa"
+    }
+  },
+  {
+    "id": "pavement-slanted-and-enchanted",
+    "artist": "Pavement",
+    "album": "Slanted and Enchanted",
+    "year": 1992,
+    "genres": [
+      "indie rock",
+      "lo-fi"
+    ],
+    "country": "US",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#f2f0ea",
+      "#2a2a28",
+      "#c9c2b8"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Murky green-black collage with spectral figures: 'pavement / slanted and enchanted' in small white letters stacked at the top-left - lo-fi and unstyled, like a photocopier caption.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Slanted_and_Enchanted",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pavement+Slanted+and+Enchanted"
+    }
+  },
+  {
+    "id": "metallica-master-of-puppets",
+    "artist": "Metallica",
+    "album": "Master of Puppets",
+    "year": 1986,
+    "genres": [
+      "thrash metal"
+    ],
+    "country": "US",
+    "pattern": "logo-lockup",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#1a1a2a",
+      "#b32a1a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Cemetery-with-puppet-strings painting: huge Metallica logo top-center, small 'MASTER OF PUPPETS' bottom-center - the archetypal metal logo-over-art hierarchy.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Master_of_Puppets",
+      "mb": "https://musicbrainz.org/search?type=release&query=Metallica+Master+of+Puppets"
+    }
+  },
+  {
+    "id": "slayer-reign-in-blood",
+    "artist": "Slayer",
+    "album": "Reign in Blood",
+    "year": 1986,
+    "genres": [
+      "thrash metal"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#8a1a12",
+      "#0f0d0a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Red demon artwork on black: Slayer's eagle logo top-center, 'REIGN IN BLOOD' in big white caps bottom-center - maximum-saturation thrash template.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Reign_in_Blood",
+      "mb": "https://musicbrainz.org/search?type=release&query=Slayer+Reign+in+Blood"
+    }
+  },
+  {
+    "id": "megadeth-peace-sells",
+    "artist": "Megadeth",
+    "album": "Peace Sells... but Who's Buying?",
+    "year": 1986,
+    "genres": [
+      "thrash metal"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#c9d24a",
+      "#1a2a3a",
+      "#0f0d0a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Vic Rattlehead leaning on the UN sign at dusk: Megadeth's cracked-metal logo top-center, 'PEACE SELLS... BUT WHO'S BUYING?' in yellow caps bottom-center.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Peace_Sells..._but_Who%27s_Buying%3F",
+      "mb": "https://musicbrainz.org/search?type=release&query=Megadeth+Peace+Sells"
+    }
+  },
+  {
+    "id": "anthrax-among-the-living",
+    "artist": "Anthrax",
+    "album": "Among the Living",
+    "year": 1987,
+    "genres": [
+      "thrash metal"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "graffiti",
+    "casing": "upper",
+    "palette": [
+      "#c9d24a",
+      "#3a1a4a",
+      "#0f0d0a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Crypt-painting artwork: spiky Anthrax logo top-center, 'AMONG THE LIVING' bottom-center in white caps - 80s thrash corner convention.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Among_the_Living",
+      "mb": "https://musicbrainz.org/search?type=release&query=Anthrax+Among+the+Living"
+    }
+  },
+  {
+    "id": "pantera-vulgar-display-of-power",
+    "artist": "Pantera",
+    "album": "Vulgar Display of Power",
+    "year": 1992,
+    "genres": [
+      "groove metal"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": [
+      "#f2f0ea",
+      "#3a3a3a",
+      "#e07a2a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Grey fist-punch photo: 'PANTERA' in bold white metal caps at top, 'VULGAR DISPLAY OF POWER' in orange at the bottom - distressed sans bookending the punch (title in orange is the accent).",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Vulgar_Display_of_Power",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pantera+Vulgar+Display+of+Power"
+    }
+  },
+  {
+    "id": "sepultura-roots",
+    "artist": "Sepultura",
+    "album": "Roots",
+    "year": 1996,
+    "genres": [
+      "groove metal",
+      "thrash metal"
+    ],
+    "country": "BR",
+    "pattern": "split-top-bottom",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#4a2a1a",
+      "#0f0d0a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Brazilian tribal artwork: Sepultura's tribal-gear logo top-center, 'ROOTS' in heavy white caps bottom-center.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Roots_(Sepultura_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sepultura+Roots"
+    }
+  },
+  {
+    "id": "cannibal-corpse-butchered-at-birth",
+    "artist": "Cannibal Corpse",
+    "album": "Butchered at Birth",
+    "year": 1991,
+    "genres": [
+      "death metal"
+    ],
+    "country": "US",
+    "pattern": "logo-lockup",
+    "fontClass": "graffiti",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#8a1a12",
+      "#2a0f0a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Vince Locke gore painting: dripping Cannibal Corpse logo top-center, 'BUTCHERED AT BIRTH' in blood-red drippy caps bottom-center - the gore-metal cliché engine.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Butchered_at_Birth",
+      "mb": "https://musicbrainz.org/search?type=release&query=Cannibal+Corpse+Butchered+at+Birth"
+    }
+  },
+  {
+    "id": "carcass-heartwork",
+    "artist": "Carcass",
+    "album": "Heartwork",
+    "year": 1993,
+    "genres": [
+      "death metal"
+    ],
+    "country": "UK",
+    "pattern": "logo-lockup",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#c9c2b8",
+      "#2a2a3a",
+      "#8a1a1a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "H.R. Giger 'Heartwork' sculpture on a clean background: Carcass logo top-center, title bottom-center in polished chrome-style caps - art-led death metal with clean metal type.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Heartwork",
+      "mb": "https://musicbrainz.org/search?type=release&query=Carcass+Heartwork"
+    }
+  },
+  {
+    "id": "opeth-blackwater-park",
+    "artist": "Opeth",
+    "album": "Blackwater Park",
+    "year": 2001,
+    "genres": [
+      "progressive metal",
+      "death metal"
+    ],
+    "country": "SE",
+    "pattern": "split-top-bottom",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#c9c2b8",
+      "#2a3a3a",
+      "#0f1a1a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Dark lake-and-face artwork: ornate OPETH wordmark top-center, 'Blackwater Park' in elegant caps bottom-center - progressive-metal refinement over the usual aggression.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Blackwater_Park",
+      "mb": "https://musicbrainz.org/search?type=release&query=Opeth+Blackwater+Park"
+    }
+  },
+  {
+    "id": "electric-wizard-dopethrone",
+    "artist": "Electric Wizard",
+    "album": "Dopethrone",
+    "year": 2000,
+    "genres": [
+      "doom metal",
+      "stoner metal"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "psychedelic",
+    "casing": "upper",
+    "palette": [
+      "#c9d24a",
+      "#1a3a2a",
+      "#4a1a0f"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Green satyr-and-throne artwork: drippy psychedelic ELECTRIC WIZARD logo top-center, 'DOPETHRONE' in blocky drips bottom-center - stoner-doom nastiness, psych-lettering over trippy art.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Dopethrone",
+      "mb": "https://musicbrainz.org/search?type=release&query=Electric+Wizard+Dopethrone"
+    }
+  },
+  {
+    "id": "darkthrone-a-blaze-in-the-northern-sky",
+    "artist": "Darkthrone",
+    "album": "A Blaze in the Northern Sky",
+    "year": 1992,
+    "genres": [
+      "black metal"
+    ],
+    "country": "NO",
+    "pattern": "split-top-bottom",
+    "fontClass": "graffiti",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#141414",
+      "#3a3a3a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Blurred black-and-white band photo on black: 'DARKTHRONE' in rough white caps top-center, 'A BLAZE IN THE NORTHERN SKY' bottom-center - raw black-metal monochrome template.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/A_Blaze_in_the_Northern_Sky",
+      "mb": "https://musicbrainz.org/search?type=release&query=Darkthrone+Blaze+Northern+Sky"
+    }
+  },
+  {
+    "id": "mayhem-de-mysteriis-dom-sathanas",
+    "artist": "Mayhem",
+    "album": "De Mysteriis Dom Sathanas",
+    "year": 1994,
+    "genres": [
+      "black metal"
+    ],
+    "country": "NO",
+    "pattern": "split-top-bottom",
+    "fontClass": "blackletter",
+    "casing": "upper",
+    "palette": [
+      "#c9c2b8",
+      "#2a2438",
+      "#0f0d14"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Dark church painting: gothic MAYHEM logo top-center, 'DE MYSTERIIS DOM SATHANAS' in pale gothic caps bottom-center - Latin blackletter framing a nocturnal scene.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/De_Mysteriis_Dom_Sathanas",
+      "mb": "https://musicbrainz.org/search?type=release&query=Mayhem+De+Mysteriis+Dom+Sathanas"
+    }
+  },
+  {
+    "id": "burzum-filosofem",
+    "artist": "Burzum",
+    "album": "Filosofem",
+    "year": 1996,
+    "genres": [
+      "black metal"
+    ],
+    "country": "NO",
+    "pattern": "centered-stack",
+    "fontClass": "blackletter",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#3a3a3a",
+      "#8a8a8a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Theodor Kittelsen's monochrome folklore drawing: 'Burzum' and 'Filosofem' stacked in ornate pale blackletter across the upper area - antique lettering over Scandinavian art, nothing modern anywhere.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Filosofem",
+      "mb": "https://musicbrainz.org/search?type=release&query=Burzum+Filosofem"
+    }
+  },
+  {
+    "id": "emperor-nightside-eclipse",
+    "artist": "Emperor",
+    "album": "In the Nightside Eclipse",
+    "year": 1994,
+    "genres": [
+      "black metal",
+      "symphonic black metal"
+    ],
+    "country": "NO",
+    "pattern": "split-top-bottom",
+    "fontClass": "blackletter",
+    "casing": "upper",
+    "palette": [
+      "#c9d24a",
+      "#1a2a5a",
+      "#0f0d2a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Blue winter-castle artwork: gothic EMPEROR logo top-center, 'IN THE NIGHTSIDE ECLIPSE' bottom-center - symphonic black-metal standard, pale type over cold blue art.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/In_the_Nightside_Eclipse",
+      "mb": "https://musicbrainz.org/search?type=release&query=Emperor+Nightside+Eclipse"
+    }
+  },
+  {
+    "id": "deafheaven-sunbather",
+    "artist": "Deafheaven",
+    "album": "Sunbather",
+    "year": 2013,
+    "genres": [
+      "black metal",
+      "shoegaze"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#1a1a1a",
+      "#e88a9a",
+      "#f2b8c4"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Blinding pink-orange gradient color field: 'DEAFHEAVEN' in small dark serif top-center, 'SUNBATHER' bottom-center - type as a thin frame on a pure color-field cover.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Sunbather",
+      "mb": "https://musicbrainz.org/search?type=release&query=Deafheaven+Sunbather"
+    }
+  },
+  {
+    "id": "converge-jane-doe",
+    "artist": "Converge",
+    "album": "Jane Doe",
+    "year": 2001,
+    "genres": [
+      "metalcore",
+      "hardcore punk"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "graffiti",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#c62828",
+      "#141414"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Jacob Bannon's face-with-flames artwork: scratchy CONVERGE logo top-center, 'JANE DOE' bottom-center in heavy white caps - visceral hand-drawn art with equally aggressive lettering.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Jane_Doe_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Converge+Jane+Doe"
+    }
+  },
+  {
+    "id": "ghost-meliora",
+    "artist": "Ghost",
+    "album": "Meliora",
+    "year": 2015,
+    "genres": [
+      "doom metal",
+      "hard rock"
+    ],
+    "country": "SE",
+    "pattern": "centered-stack",
+    "fontClass": "blackletter",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#141414",
+      "#c9a12a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Bielak's Art Deco Metropolis cityscape: gothic GHOST logo top-center with 'MELIORA' beneath in the band's Grucifix-style lettering - a small reverent stack over a big theatrical illustration.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Meliora",
+      "mb": "https://musicbrainz.org/search?type=release&query=Ghost+Meliora"
+    }
+  },
+  {
+    "id": "bmth-sempiternal",
+    "artist": "Bring Me the Horizon",
+    "album": "Sempiternal",
+    "year": 2013,
+    "genres": [
+      "metalcore",
+      "electronicore"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#f2f2f0",
+      "#1a1a1a",
+      "#4a6a8a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-center",
+    "notes": "White light-streak fractal on black: thin white sans 'BRING ME THE HORIZON' top-left, 'SEMPITERNAL' lower - discreet techno type around the abstract glow, no imagery of the band.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Sempiternal",
+      "mb": "https://musicbrainz.org/search?type=release&query=Bring+Me+the+Horizon+Sempiternal"
+    }
+  },
+  {
+    "id": "stone-roses-first-album",
+    "artist": "The Stone Roses",
+    "album": "The Stone Roses",
+    "year": 1989,
+    "genres": [
+      "madchester",
+      "indie rock"
+    ],
+    "country": "UK",
+    "pattern": "overlay-center",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": [
+      "#3a3a3a",
+      "#d8d2c4",
+      "#c9d24a"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Squire's Pollock-style drip painting: 'The Stone Roses' painted across the centre with a lemon slice forming the 'O' in 'Roses' - text is part of the painting itself, no separate type layer (self-titled).",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Stone_Roses_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Stone+Roses+Stone+Roses"
+    }
+  },
+  {
+    "id": "radiohead-ok-computer",
+    "artist": "Radiohead",
+    "album": "OK Computer",
+    "year": 1997,
+    "genres": [
+      "art rock",
+      "alternative rock"
+    ],
+    "country": "UK",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#f2f0ea",
+      "#8a9aa8",
+      "#3a4a5a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Blurry motorway collage (Stanley Donwood): tiny white lowercase 'radiohead / OK COMPUTER' stacked in the top-left corner, nearly lost in the pale image - anti-design typography.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/OK_Computer",
+      "mb": "https://musicbrainz.org/search?type=release&query=Radiohead+OK+Computer"
+    }
+  },
+  {
+    "id": "oasis-definitely-maybe",
+    "artist": "Oasis",
+    "album": "Definitely Maybe",
+    "year": 1994,
+    "genres": [
+      "britpop",
+      "indie rock"
+    ],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": [
+      "#c62828",
+      "#e8e2d4",
+      "#3a3a3a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Band's living-room shot with silver guitars: 'OASIS' in red caps top-left, 'Definitely Maybe' in red top-right - loud corner headers over a domestic photo, classic britpop energy.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Definitely_Maybe",
+      "mb": "https://musicbrainz.org/search?type=release&query=Oasis+Definitely+Maybe"
+    }
+  },
+  {
+    "id": "blur-parklife",
+    "artist": "Blur",
+    "album": "Parklife",
+    "year": 1994,
+    "genres": [
+      "britpop",
+      "indie rock"
+    ],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "geometric-sans",
+    "casing": "lower",
+    "palette": [
+      "#c62828",
+      "#e8e2d4",
+      "#3a3a3a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Greyhound-walking photo on a pale border: red lowercase 'blur' top-left and 'parklife' top-right - plain red sans corner headers, very british modernist.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Parklife",
+      "mb": "https://musicbrainz.org/search?type=release&query=Blur+Parklife"
+    }
+  },
+  {
+    "id": "pulp-different-class",
+    "artist": "Pulp",
+    "album": "Different Class",
+    "year": 1995,
+    "genres": [
+      "britpop"
+    ],
+    "country": "UK",
+    "pattern": "top-band",
+    "fontClass": "stencil",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#1a1a1a",
+      "#c9c2b8"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Black-and-white class-photo collage: 'PULP' top-left and 'Different Class' top-right in white stencil-style caps - clean headers over grainy print, social-comment typography.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Different_Class",
+      "mb": "https://musicbrainz.org/search?type=release&query=Pulp+Different+Class"
+    }
+  },
+  {
+    "id": "rem-automatic-for-the-people",
+    "artist": "R.E.M.",
+    "album": "Automatic for the People",
+    "year": 1992,
+    "genres": [
+      "alternative rock"
+    ],
+    "country": "US",
+    "pattern": "bottom-bar",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#8a9aa8",
+      "#2a3a4a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Star-cloud photograph: one small pale line bottom-left reading 'R.E.M. automatic for the people' - quiet museum-caption text on a moody image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Automatic_for_the_People",
+      "mb": "https://musicbrainz.org/search?type=release&query=R.E.M.+Automatic+for+the+People"
+    }
+  },
+  {
+    "id": "u2-joshua-tree",
+    "artist": "U2",
+    "album": "The Joshua Tree",
+    "year": 1987,
+    "genres": [
+      "rock",
+      "post-punk"
+    ],
+    "country": "IE",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#2a2a2a",
+      "#8a7a5a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Anton Corbijn desert photo: 'U2' small white top-left and 'THE JOSHUA TREE' top-right in white caps - spare corners on a deep-sky image.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Joshua_Tree",
+      "mb": "https://musicbrainz.org/search?type=release&query=U2+Joshua+Tree"
+    }
+  },
+  {
+    "id": "arctic-monkeys-whatever-people-say",
+    "artist": "Arctic Monkeys",
+    "album": "Whatever People Say I Am, That's What I'm Not",
+    "year": 2006,
+    "genres": [
+      "indie rock",
+      "post-punk revival"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#2a2a2a",
+      "#6a6a6a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Grainy b/w smoker photo: 'Arctic Monkeys' small white top-left, the full long title bottom-left in the same plain white sans - understated, almost apologetic captions.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Whatever_People_Say_I_Am,_That%27s_What_I%27m_Not",
+      "mb": "https://musicbrainz.org/search?type=release&query=Arctic+Monkeys+Whatever+People+Say"
+    }
+  },
+  {
+    "id": "arctic-monkeys-am",
+    "artist": "Arctic Monkeys",
+    "album": "AM",
+    "year": 2013,
+    "genres": [
+      "indie rock"
+    ],
+    "country": "UK",
+    "pattern": "big-word",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": [
+      "#0f0f0f",
+      "#e8e2d4",
+      "#c9c2b8"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "The 'AM' wordmark with a sine-wave running through it is the entire cover - one huge centred glyph on black, no other text. Imitate by drawing the title inside a single giant mark.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/AM_(Arctic_Monkeys_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Arctic+Monkeys+AM"
+    }
+  },
+  {
+    "id": "strokes-is-this-it",
+    "artist": "The Strokes",
+    "album": "Is This It",
+    "year": 2001,
+    "genres": [
+      "indie rock",
+      "garage rock revival"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "handwritten",
+    "casing": "lower",
+    "palette": [
+      "#3a3a3a",
+      "#e8e2d4",
+      "#8a8a8a"
+    ],
+    "artistPos": "none",
+    "titlePos": "bottom-left",
+    "notes": "Hip-and-hand photo on grey: the only text is the abstract woven-pattern 'is this it' glyph at the lower-left - band name absent from the front entirely.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Is_This_It",
+      "mb": "https://musicbrainz.org/search?type=release&query=Strokes+Is+This+It"
+    }
+  },
+  {
+    "id": "interpol-turn-on-the-bright-lights",
+    "artist": "Interpol",
+    "album": "Turn On the Bright Lights",
+    "year": 2002,
+    "genres": [
+      "post-punk revival",
+      "indie rock"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#f2f0ea",
+      "#1a1a1a",
+      "#6a6a6a"
+    ],
+    "artistPos": "bottom-right",
+    "titlePos": "bottom-right",
+    "notes": "Grainy b/w theatre photo: 'INTERPOL' and 'Turn On the Bright Lights' in small white sans caps stacked in the bottom-right corner.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Turn_On_the_Bright_Lights",
+      "mb": "https://musicbrainz.org/search?type=release&query=Interpol+Turn+On+the+Bright+Lights"
+    }
+  },
+  {
+    "id": "franz-ferdinand-first-album",
+    "artist": "Franz Ferdinand",
+    "album": "Franz Ferdinand",
+    "year": 2004,
+    "genres": [
+      "indie rock",
+      "post-punk revival"
+    ],
+    "country": "UK",
+    "pattern": "side-edge",
+    "fontClass": "geometric-sans",
+    "casing": "upper",
+    "palette": [
+      "#e8ddc0",
+      "#0f0f0f",
+      "#8a1a1a"
+    ],
+    "artistPos": "middle-left",
+    "titlePos": "none",
+    "notes": "Constructivist black cover with geometric shapes: 'FRANZ FERDINAND' in cream caps runs vertically down the left edge (self-titled, so no title text) - Rodchenko-style propaganda poster.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Franz_Ferdinand_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Franz+Ferdinand+Franz+Ferdinand"
+    }
+  },
+  {
+    "id": "white-stripes-elephant",
+    "artist": "The White Stripes",
+    "album": "Elephant",
+    "year": 2003,
+    "genres": [
+      "garage rock revival",
+      "blues rock"
+    ],
+    "country": "US",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#1a1a1a",
+      "#c62828"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Duel-toned photo of the duo by a wall: 'The White Stripes' white top-left, 'ELEPHANT' top-right - red-white-black house style, tiny corner type.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Elephant_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=White+Stripes+Elephant"
+    }
+  },
+  {
+    "id": "qotsa-songs-for-the-deaf",
+    "artist": "Queens of the Stone Age",
+    "album": "Songs for the Deaf",
+    "year": 2002,
+    "genres": [
+      "stoner rock",
+      "alternative rock"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": [
+      "#f2f0ea",
+      "#c62828",
+      "#1a1a1a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Red-toned radio-era artwork: 'QUEENS OF THE STONE AGE' in bold white caps top-center, 'SONGS FOR THE DEAF' bottom-center - clean metal-adjacent split.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Songs_for_the_Deaf",
+      "mb": "https://musicbrainz.org/search?type=release&query=Queens+of+the+Stone+Age+Songs+for+the+Deaf"
+    }
+  },
+  {
+    "id": "idles-joy-as-an-act-of-resistance",
+    "artist": "IDLES",
+    "album": "Joy as an Act of Resistance",
+    "year": 2018,
+    "genres": [
+      "post-punk revival",
+      "punk rock"
+    ],
+    "country": "UK",
+    "pattern": "split-top-bottom",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#2a6a5a",
+      "#e8e2d4",
+      "#1a1a1a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Painted crocodile on a cream field: 'IDLES' in small caps top-left, 'Joy as an Act of Resistance' bottom-left in plain sans - wordy title handled as one quiet line.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Joy_as_an_Act_of_Resistance",
+      "mb": "https://musicbrainz.org/search?type=release&query=IDLES+Joy+as+an+Act+of+Resistance"
+    }
+  },
+  {
+    "id": "fontaines-dc-dogrel",
+    "artist": "Fontaines D.C.",
+    "album": "Dogrel",
+    "year": 2019,
+    "genres": [
+      "post-punk revival"
+    ],
+    "country": "IE",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#2a2a2a",
+      "#6a6a6a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Black-and-white Dublin street photo: 'Fontaines D.C.' white top-left, 'Dogrel' top-right - small matched corner marks in plain type.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Dogrel",
+      "mb": "https://musicbrainz.org/search?type=release&query=Fontaines+D.C.+Dogrel"
+    }
+  },
+  {
+    "id": "turnstile-glow-on",
+    "artist": "Turnstile",
+    "album": "Glow On",
+    "year": 2021,
+    "genres": [
+      "hardcore punk",
+      "alternative rock"
+    ],
+    "country": "US",
+    "pattern": "centered-stack",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#f2f0ea",
+      "#e88a9a",
+      "#8ac9d2"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Soft blurred rainbow color-wash field: 'TURNSTILE' in small spaced caps with 'GLOW ON' beneath, near the top - dreamy type on a color field, far from hardcore clichés.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Glow_On",
+      "mb": "https://musicbrainz.org/search?type=release&query=Turnstile+Glow+On"
+    }
+  },
+  {
+    "id": "mcr-black-parade",
+    "artist": "My Chemical Romance",
+    "album": "The Black Parade",
+    "year": 2006,
+    "genres": [
+      "emo",
+      "pop punk"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "serif-display",
+    "casing": "upper",
+    "palette": [
+      "#f2f0ea",
+      "#1a1a1a",
+      "#8a8a8a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Black-and-white marching-band-in-the-ash photo: 'My Chemical Romance' small white top-left, 'THE BLACK PARADE' larger white serif caps bottom-left - theatrical bookends.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Black_Parade",
+      "mb": "https://musicbrainz.org/search?type=release&query=My+Chemical+Romance+Black+Parade"
+    }
+  },
+  {
+    "id": "sunny-day-real-estate-diary",
+    "artist": "Sunny Day Real Estate",
+    "album": "Diary",
+    "year": 1994,
+    "genres": [
+      "emo",
+      "indie rock"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "lower",
+    "palette": [
+      "#f2f0ea",
+      "#3a5a4a",
+      "#c9a12a"
+    ],
+    "artistPos": "bottom-left",
+    "titlePos": "bottom-left",
+    "notes": "Fantasy frog-warrior painting: tiny white 'sunny day real estate' and 'diary' stacked at the bottom-left - quiet caption on a prog-style illustration, the founding emo visual.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/Diary_(Sunny_Day_Real_Estate_album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sunny+Day+Real+Estate+Diary"
+    }
+  },
+  {
+    "id": "american-football-lp1",
+    "artist": "American Football",
+    "album": "American Football",
+    "year": 1999,
+    "genres": [
+      "emo",
+      "midwest emo"
+    ],
+    "country": "US",
+    "pattern": "minimal-corner",
+    "fontClass": "grotesque-sans",
+    "casing": "upper",
+    "palette": [
+      "#f2f0ea",
+      "#8a8a8a",
+      "#3a3a3a"
+    ],
+    "artistPos": "top-right",
+    "titlePos": "none",
+    "notes": "The famous angled house photo in autumn tones: only text is 'AMERICAN FOOTBALL' in tiny white caps at the top-right corner, no title on front (self-titled LP).",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/American_Football_(album)",
+      "mb": "https://musicbrainz.org/search?type=release&query=American+Football+LP1"
+    }
+  },
+  {
+    "id": "brand-new-devil-and-god",
+    "artist": "Brand New",
+    "album": "The Devil and God Are Raging Inside Me",
+    "year": 2006,
+    "genres": [
+      "emo",
+      "alternative rock"
+    ],
+    "country": "US",
+    "pattern": "split-top-bottom",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": [
+      "#f2f0ea",
+      "#4a4a4a",
+      "#1a1a1a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Ghostly b/w child-ghost artwork: 'Brand New' small white top-left, the long title wrapped along the bottom-left - long title balanced against empty dark space.",
+    "links": {
+      "wiki": "https://en.wikipedia.org/wiki/The_Devil_and_God_Are_Raging_Inside_Me",
+      "mb": "https://musicbrainz.org/search?type=release&query=Brand+New+Devil+and+God"
+    }
+  },
+  {
+    "id": "kino-gruppa-krovi",
+    "artist": "Кино",
+    "album": "Группа крови",
+    "year": 1988,
+    "genres": [
+      "post-punk",
+      "new wave"
+    ],
+    "country": "USSR",
+    "pattern": "corner-block",
+    "fontClass": "geometric-sans",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#c62828",
+      "#0f0f0f"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Suprematist composition inspired by El Lissitzky and Malevich: black field with red geometric wedges; 'КИНО' and 'Группа крови' in small white Cyrillic type pinned into the abstract shapes - constructivist poster logic over the most famous Soviet rock record.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Группа_крови_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Kino+Gruppa+Krovi"
+    }
+  },
+  {
+    "id": "kino-nachalnik-kamchatki",
+    "artist": "Кино",
+    "album": "Начальник Камчатки",
+    "year": 1984,
+    "genres": [
+      "new wave",
+      "post-punk"
+    ],
+    "country": "USSR",
+    "pattern": "scatter",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": [
+      "#c9a12a",
+      "#3a6a8a",
+      "#e8e2d4"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Evgeny Kozlov's hand-painted photo collage of the band in the 1984 'New Artists' style (Tsoi large in the foreground); band name and title painted directly onto the image among drawn outlines - text as part of the painting.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Начальник_Камчатки",
+      "mb": "https://musicbrainz.org/search?type=release&query=Kino+Nachalnik+Kamchatki"
+    }
+  },
+  {
+    "id": "akvarium-radio-afrika",
+    "artist": "Аквариум",
+    "album": "Радио Африка",
+    "year": 1983,
+    "genres": [
+      "art rock",
+      "new wave"
+    ],
+    "country": "USSR",
+    "pattern": "stamp-badge",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": [
+      "#1a3a2a",
+      "#c9d24a",
+      "#e8e2d4"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Dark composition with a black silhouette; reflecting the band's fascination with the East, the title is rendered as Chinese-style hieroglyphs and the band name as a small seal-like mark - text as graphic art rather than a type line.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Радио_Африка",
+      "mb": "https://musicbrainz.org/search?type=release&query=Akvarium+Radio+Afrika"
+    }
+  },
+  {
+    "id": "grazhdanskaya-oborona-vse-idet-po-planu",
+    "artist": "Гражданская Оборона",
+    "album": "Всё идёт по плану",
+    "year": 1988,
+    "genres": [
+      "punk rock",
+      "Soviet underground"
+    ],
+    "country": "USSR",
+    "pattern": "corner-block",
+    "fontClass": "typewriter",
+    "casing": "upper",
+    "palette": [
+      "#1a1a1a",
+      "#e8e2d4",
+      "#b32a1a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Samizdat-style sleeve of the Omsk underground: rough typewriter-like Cyrillic caps for artist and title at opposite corners over a stark black-and-white collage - DIY photocopy aesthetic, January-1988 session.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Всё_идёт_по_плану_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Grazhdanskaya+Oborona+Vse+Idet+Po+Planu"
+    }
+  },
+  {
+    "id": "egor-i-opizdenevshie-pryg-skok",
+    "artist": "Гражданская Оборона",
+    "album": "Прыг-скок (под именем «Егор и Опизденевшие»)",
+    "year": 1990,
+    "genres": [
+      "art punk",
+      "psychedelic"
+    ],
+    "country": "USSR",
+    "pattern": "scatter",
+    "fontClass": "handwritten",
+    "casing": "title",
+    "palette": [
+      "#c96a2a",
+      "#e8d9b8",
+      "#3a6a5a"
+    ],
+    "artistPos": "integrated",
+    "titlePos": "integrated",
+    "notes": "Psychedelic children's-drawing collage released in Germany under the alias 'Егор и Опизденевшие' with subtitle 'Прыг-скок. Детские песенки'; text is lettered into the collage like a scrapbook page rather than set as a title line.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Прыг-скок_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Egor+i+Opizdenevshie+Pryg+Skok"
+    }
+  },
+  {
+    "id": "nautilus-pompilius-razluka",
+    "artist": "Наутилус Помпилиус",
+    "album": "Разлука",
+    "year": 1986,
+    "genres": [
+      "new wave",
+      "rock"
+    ],
+    "country": "USSR",
+    "pattern": "corner-block",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#8a8a72",
+      "#4a4a3a",
+      "#e8e2d4"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "bottom-left",
+    "notes": "Ildar Ziganshin's grey-khaki photomontage of the band (surreal collage with veiled faces); 'Наутилус Помпилиус' and 'Разлука' as small white Cyrillic captions placed quietly on the collage (later reissues redesigned it completely).",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Разлука_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Nautilus+Pompilius+Razluka"
+    }
+  },
+  {
+    "id": "ddt-plastun",
+    "artist": "ДДТ",
+    "album": "Пластун",
+    "year": 1991,
+    "genres": [
+      "rock",
+      "Soviet rock"
+    ],
+    "country": "RU",
+    "pattern": "top-band",
+    "fontClass": "slab",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#3a2a1a",
+      "#8a8a8a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Sepia band portrait (guitarist Vasiliev stares out of the frame): blocky 'ДДТ' logo top-left and 'Пластун' top-right in matching Cyrillic caps - heavy quiet headers (recorded Dec 1991, widely released 1995).",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Пластун_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=DDT+Plastun"
+    }
+  },
+  {
+    "id": "agata-kristi-opium",
+    "artist": "Агата Кристи",
+    "album": "Опиум",
+    "year": 1995,
+    "genres": [
+      "alternative rock",
+      "gothic rock"
+    ],
+    "country": "RU",
+    "pattern": "centered-stack",
+    "fontClass": "serif-display",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#8a1a1a",
+      "#c9a12a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Minimal concept by Alisova/Zhurin: an Yves Saint Laurent 'Opium' perfume flacon photographed dark on a red field; 'Агата Кристи' and 'Опиум' in restrained white serif caps around the bottle - luxury-ad typography for a rock record, no band portraits.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Опиум_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Agata+Kristi+Opium"
+    }
+  },
+  {
+    "id": "piknik-ieroglif",
+    "artist": "Пикник",
+    "album": "Иероглиф",
+    "year": 1986,
+    "genres": [
+      "art rock",
+      "new wave"
+    ],
+    "country": "USSR",
+    "pattern": "big-word",
+    "fontClass": "psychedelic",
+    "casing": "title",
+    "palette": [
+      "#c9d24a",
+      "#2a2438",
+      "#8a8a8a"
+    ],
+    "artistPos": "middle-center",
+    "titlePos": "middle-center",
+    "notes": "Sleeve art by frontman Edmund Shklyarsky (he paints all Пикник covers): 'ПИКНИК' and 'Иероглиф' set in elongated pseudo-hieroglyphic Cyrillic lettering over a dark mystic background - the type itself is the artwork; official Мелодия vinyl followed in 1987.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Иероглиф_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Piknik+Ieroglif"
+    }
+  },
+  {
+    "id": "korol-i-shut-kamnem-po-golove",
+    "artist": "Король и Шут",
+    "album": "Камнем по голове",
+    "year": 1996,
+    "genres": [
+      "horror punk",
+      "punk rock"
+    ],
+    "country": "RU",
+    "pattern": "split-top-bottom",
+    "fontClass": "blackletter",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#1a1a1a",
+      "#8a1a1a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Drawing of the five band members among dozens of sketched grotesque faces: gothic 'Король и Шут' logo top-center, 'Камнем по голове' bottom-center - Russian horror-punk's B-movie poster logic.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Камнем_по_голове_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Korol+i+Shut+Kamnem+Po+Golove"
+    }
+  },
+  {
+    "id": "alisa-shabash",
+    "artist": "Алиса",
+    "album": "Шабаш",
+    "year": 1991,
+    "genres": [
+      "hard rock",
+      "punk rock"
+    ],
+    "country": "RU",
+    "pattern": "centered-stack",
+    "fontClass": "wide-display",
+    "casing": "upper",
+    "palette": [
+      "#b32a1a",
+      "#1a1a1a",
+      "#e8e2d4"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Dark occult sleeve: 'АЛИСА' and 'ШАБАШ' in heavy red Cyrillic caps, compact centered stack on black - sabbat aesthetics closing the band's anarchic era (live double album recorded at Luzhniki).",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Шабаш_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Alisa+Shabash"
+    }
+  },
+  {
+    "id": "mumiy-troll-morskaya",
+    "artist": "Мумий Тролль",
+    "album": "Морская",
+    "year": 1997,
+    "genres": [
+      "pop rock",
+      "indie rock"
+    ],
+    "country": "RU",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#2a5a8a",
+      "#1a3a5a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Underwater photo of a blue colander on the sea floor (Lagutenko's choice): 'Мумий Тролль' and 'Морская' in small white Cyrillic across the top corners - clean pop-rock captioning on the deep blue that relaunched the band.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Морская_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Mumiy+Troll+Morskaya"
+    }
+  },
+  {
+    "id": "zemfira-zemfira",
+    "artist": "Земфира",
+    "album": "Земфира",
+    "year": 1999,
+    "genres": [
+      "rock",
+      "alternative rock"
+    ],
+    "country": "RU",
+    "pattern": "minimal-corner",
+    "fontClass": "techno",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#2a2a2a",
+      "#8a8a8a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "none",
+    "notes": "Portrait cover designed by Evgeny 'Sdvig' Zvidenny: the stylized 'Zемфира' wordmark (Latin Z fused into Cyrillic) sits small over the moody photo - the debut that set the canonical Russian-rock photo cover (self-titled).",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Земфира_(альбом)",
+      "mb": "https://musicbrainz.org/search?type=release&query=Zemfira+Zemfira"
+    }
+  },
+  {
+    "id": "splin-granatovy-album",
+    "artist": "Сплин",
+    "album": "Гранатовый альбом",
+    "year": 1998,
+    "genres": [
+      "rock"
+    ],
+    "country": "RU",
+    "pattern": "corner-block",
+    "fontClass": "serif-text",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#6a1a1a",
+      "#2a0f0f"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-left",
+    "notes": "Deep-red pomegranate artwork on dark ground: 'Сплин' and 'Гранатовый альбом' in small white Cyrillic stacked at the top-left - restrained caption over the symbol-heavy image (ОРТ-Рекордс, 1998).",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Гранатовый_альбом",
+      "mb": "https://musicbrainz.org/search?type=release&query=Splin+Granatovy+Album"
+    }
+  },
+  {
+    "id": "bi-2-myau-kiss-mi",
+    "artist": "Би-2",
+    "album": "Мяу кисс ми",
+    "year": 2001,
+    "genres": [
+      "rock",
+      "pop rock"
+    ],
+    "country": "RU",
+    "pattern": "top-band",
+    "fontClass": "grotesque-sans",
+    "casing": "title",
+    "palette": [
+      "#e8e2d4",
+      "#1a1a1a",
+      "#6a6a6a"
+    ],
+    "artistPos": "top-left",
+    "titlePos": "top-right",
+    "notes": "Black-and-white kitten photograph: 'БИ-2' wordmark top-left and the franglais title 'МЯУ КИСС МИ' top-right in white caps - clean headers on the meme-famous cat cover (Sony Music, 250k first pressing).",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Мяу_кисс_ми",
+      "mb": "https://musicbrainz.org/search?type=release&query=Bi-2+Myau+Kiss+Mi"
+    }
+  },
+  {
+    "id": "aria-geroy-asfalta",
+    "artist": "Ария",
+    "album": "Герой асфальта",
+    "year": 1987,
+    "genres": [
+      "heavy metal"
+    ],
+    "country": "USSR",
+    "pattern": "split-top-bottom",
+    "fontClass": "techno",
+    "casing": "upper",
+    "palette": [
+      "#c62828",
+      "#3a3a3a",
+      "#e8e2d4"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Motorcycle-rider artwork: the АРИЯ logo (Russian NWOBHM pastiche of Iron Maiden) top-center, 'ГЕРОЙ АСФАЛЬТА' in red Cyrillic caps bottom-center - the metal corners template localized into Cyrillic.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Герой_асфальта",
+      "mb": "https://musicbrainz.org/search?type=release&query=Aria+Geroy+Asfalta"
+    }
+  },
+  {
+    "id": "sektor-gaza-kolkhozny-punk",
+    "artist": "Сектор Газа",
+    "album": "Колхозный панк",
+    "year": 1991,
+    "genres": [
+      "punk rock"
+    ],
+    "country": "USSR",
+    "pattern": "split-top-bottom",
+    "fontClass": "graffiti",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#4a5a2a",
+      "#2a1a0f"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "bottom-center",
+    "notes": "Rough village-punk artwork in dirty greens and browns: 'СЕКТОР ГАЗА' in battered Cyrillic caps top, 'КОЛХОЗНЫЙ ПАНК' beneath - deliberately crude branding for the 'kolkhoz punk' genre (recorded 1989 as a magnitoalbum, official release 1991).",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Колхозный_панк",
+      "mb": "https://musicbrainz.org/search?type=release&query=Sektor+Gaza+Kolkhozny+Punk"
+    }
+  },
+  {
+    "id": "televizor-otechestvo-illyuziy",
+    "artist": "Телевизор",
+    "album": "Отечество иллюзий",
+    "year": 1987,
+    "genres": [
+      "post-punk",
+      "new wave"
+    ],
+    "country": "USSR",
+    "pattern": "centered-stack",
+    "fontClass": "condensed-sans",
+    "casing": "upper",
+    "palette": [
+      "#e8e2d4",
+      "#141414",
+      "#b32a1a"
+    ],
+    "artistPos": "top-center",
+    "titlePos": "top-center",
+    "notes": "Bleak Soviet post-punk sleeve: 'ТЕЛЕВИЗОР' and 'ОТЕЧЕСТВО ИЛЛЮЗИЙ' in stark white Cyrillic caps stacked in the upper area on a dark field - propaganda-poster spacing for songs like 'Твой папа — фашист'.",
+    "links": {
+      "wiki": "https://ru.wikipedia.org/wiki/Отечество_иллюзий",
+      "mb": "https://musicbrainz.org/search?type=release&query=Televizor+Otechestvo+Illyuziy"
+    }
+  }
+]
