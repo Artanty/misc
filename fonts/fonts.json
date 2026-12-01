@@ -1,0 +1,6934 @@
+{
+ "generated": "2026-11-29T23:31:04.501598+00:00",
+ "source": "Google Fonts (https://fonts.google.com) - SIL OFL / Apache 2.0 / UFL licensed",
+ "counts": {
+  "total": 372,
+  "cyrillic": 323
+ },
+ "fonts": [
+  {
+   "family": "Advent Pro",
+   "file": "advent-pro.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 72
+  },
+  {
+   "family": "Afacad",
+   "file": "afacad.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 66
+  },
+  {
+   "family": "Agbalumo",
+   "file": "agbalumo.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "ethiopic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1594
+  },
+  {
+   "family": "Akt",
+   "file": "akt.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 144
+  },
+  {
+   "family": "Alatsi",
+   "file": "alatsi.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 370
+  },
+  {
+   "family": "Alegreya",
+   "file": "alegreya.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 158
+  },
+  {
+   "family": "Alegreya Sans",
+   "file": "alegreya-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 160
+  },
+  {
+   "family": "Alegreya Sans SC",
+   "file": "alegreya-sans-sc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 216
+  },
+  {
+   "family": "Alegreya SC",
+   "file": "alegreya-sc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 296
+  },
+  {
+   "family": "Alice",
+   "file": "alice.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 124
+  },
+  {
+   "family": "Alumni Sans",
+   "file": "alumni-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 63
+  },
+  {
+   "family": "Alumni Sans Collegiate One",
+   "file": "alumni-sans-collegiate-one.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 108
+  },
+  {
+   "family": "Alumni Sans Pinstripe",
+   "file": "alumni-sans-pinstripe.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 98
+  },
+  {
+   "family": "Alumni Sans SC",
+   "file": "alumni-sans-sc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 73
+  },
+  {
+   "family": "Amatic SC",
+   "file": "amatic-sc.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 138
+  },
+  {
+   "family": "Andika",
+   "file": "andika.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 450
+  },
+  {
+   "family": "Anonymous Pro",
+   "file": "anonymous-pro.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 95
+  },
+  {
+   "family": "Arimo",
+   "file": "arimo.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 309
+  },
+  {
+   "family": "Arsenal",
+   "file": "arsenal.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 111
+  },
+  {
+   "family": "Arsenal SC",
+   "file": "arsenal-sc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 137
+  },
+  {
+   "family": "Asset",
+   "file": "asset.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 180
+  },
+  {
+   "family": "Bad Script",
+   "file": "bad-script.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "script"
+   ],
+   "sizeKB": 176
+  },
+  {
+   "family": "Balsamiq Sans",
+   "file": "balsamiq-sans.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 396
+  },
+  {
+   "family": "Bellota",
+   "file": "bellota.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 123
+  },
+  {
+   "family": "Bellota Text",
+   "file": "bellota-text.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 116
+  },
+  {
+   "family": "Bitter",
+   "file": "bitter.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 146
+  },
+  {
+   "family": "BIZ UDGothic",
+   "file": "biz-udgothic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek-ext",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 4305
+  },
+  {
+   "family": "BIZ UDMincho",
+   "file": "biz-udmincho.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek-ext",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 5656
+  },
+  {
+   "family": "BIZ UDPGothic",
+   "file": "biz-udpgothic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek-ext",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 4295
+  },
+  {
+   "family": "BIZ UDPMincho",
+   "file": "biz-udpmincho.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek-ext",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 5735
+  },
+  {
+   "family": "Black Ops One",
+   "file": "black-ops-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 159
+  },
+  {
+   "family": "Bona Nova",
+   "file": "bona-nova.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 280
+  },
+  {
+   "family": "Bona Nova SC",
+   "file": "bona-nova-sc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 330
+  },
+  {
+   "family": "Brygada 1918",
+   "file": "brygada-1918.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 119
+  },
+  {
+   "family": "Cactus Classical Serif",
+   "file": "cactus-classical-serif.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 27752
+  },
+  {
+   "family": "Carlito",
+   "file": "carlito.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 550
+  },
+  {
+   "family": "Cascadia Code",
+   "file": "cascadia-code.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "arabic",
+    "braille",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 444
+  },
+  {
+   "family": "Cascadia Mono",
+   "file": "cascadia-mono.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "arabic",
+    "braille",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 384
+  },
+  {
+   "family": "Caveat",
+   "file": "caveat.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "script"
+   ],
+   "sizeKB": 245
+  },
+  {
+   "family": "Charis SIL",
+   "file": "charis-sil.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 542
+  },
+  {
+   "family": "Chiron GoRound TC",
+   "file": "chiron-goround-tc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 26706
+  },
+  {
+   "family": "Chiron Hei HK",
+   "file": "chiron-hei-hk.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 17341
+  },
+  {
+   "family": "Chiron Sung HK",
+   "file": "chiron-sung-hk.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "chinese-hongkong",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 28481
+  },
+  {
+   "family": "Chocolate Classical Sans",
+   "file": "chocolate-classical-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 11728
+  },
+  {
+   "family": "Climate Crisis",
+   "file": "climate-crisis.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1068
+  },
+  {
+   "family": "Comfortaa",
+   "file": "comfortaa.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 107
+  },
+  {
+   "family": "Comforter",
+   "file": "comforter.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 215
+  },
+  {
+   "family": "Comforter Brush",
+   "file": "comforter-brush.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 587
+  },
+  {
+   "family": "Comic Relief",
+   "file": "comic-relief.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 76
+  },
+  {
+   "family": "Commissioner",
+   "file": "commissioner.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 155
+  },
+  {
+   "family": "Cormorant",
+   "file": "cormorant.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 173
+  },
+  {
+   "family": "Cormorant Garamond",
+   "file": "cormorant-garamond.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 283
+  },
+  {
+   "family": "Cormorant Infant",
+   "file": "cormorant-infant.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 267
+  },
+  {
+   "family": "Cormorant SC",
+   "file": "cormorant-sc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 284
+  },
+  {
+   "family": "Cormorant Unicase",
+   "file": "cormorant-unicase.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 284
+  },
+  {
+   "family": "Cousine",
+   "file": "cousine.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 281
+  },
+  {
+   "family": "Cuprum",
+   "file": "cuprum.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 54
+  },
+  {
+   "family": "Days One",
+   "file": "days-one.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 61
+  },
+  {
+   "family": "Dela Gothic One",
+   "file": "dela-gothic-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 2419
+  },
+  {
+   "family": "Denk One",
+   "file": "denk-one.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 294
+  },
+  {
+   "family": "Didact Gothic",
+   "file": "didact-gothic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 174
+  },
+  {
+   "family": "DotGothic16",
+   "file": "dotgothic16.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 1859
+  },
+  {
+   "family": "DynaPuff",
+   "file": "dynapuff.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 86
+  },
+  {
+   "family": "EB Garamond",
+   "file": "eb-garamond.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 381
+  },
+  {
+   "family": "El Messiri",
+   "file": "el-messiri.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "arabic",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 82
+  },
+  {
+   "family": "Exo 2",
+   "file": "exo-2.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif",
+    "techno"
+   ],
+   "sizeKB": 140
+  },
+  {
+   "family": "Finlandica Headline",
+   "file": "finlandica-headline.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 134
+  },
+  {
+   "family": "Finlandica Text",
+   "file": "finlandica-text.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 135
+  },
+  {
+   "family": "Fira Code",
+   "file": "fira-code.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "symbols2"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 175
+  },
+  {
+   "family": "Fira Mono",
+   "file": "fira-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "symbols2"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 159
+  },
+  {
+   "family": "Fira Sans",
+   "file": "fira-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 297
+  },
+  {
+   "family": "Fira Sans Condensed",
+   "file": "fira-sans-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 300
+  },
+  {
+   "family": "Fira Sans Extra Condensed",
+   "file": "fira-sans-extra-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 297
+  },
+  {
+   "family": "Fjalla One",
+   "file": "fjalla-one.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 202
+  },
+  {
+   "family": "Flow Block",
+   "file": "flow-block.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 36
+  },
+  {
+   "family": "Flow Circular",
+   "file": "flow-circular.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 43
+  },
+  {
+   "family": "Flow Rounded",
+   "file": "flow-rounded.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 41
+  },
+  {
+   "family": "Forum",
+   "file": "forum.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 235
+  },
+  {
+   "family": "Fragment Mono",
+   "file": "fragment-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 106
+  },
+  {
+   "family": "Fruktur",
+   "file": "fruktur.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 202
+  },
+  {
+   "family": "Gabriela",
+   "file": "gabriela.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 66
+  },
+  {
+   "family": "Geist",
+   "file": "geist.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 71
+  },
+  {
+   "family": "Geist Mono",
+   "file": "geist-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 69
+  },
+  {
+   "family": "Gentium Book Plus",
+   "file": "gentium-book-plus.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 566
+  },
+  {
+   "family": "Gentium Plus",
+   "file": "gentium-plus.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 572
+  },
+  {
+   "family": "Geologica",
+   "file": "geologica.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 127
+  },
+  {
+   "family": "Gidole",
+   "file": "gidole.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 108
+  },
+  {
+   "family": "Gloock",
+   "file": "gloock.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 91
+  },
+  {
+   "family": "Golos Text",
+   "file": "golos-text.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 63
+  },
+  {
+   "family": "Google Sans",
+   "file": "google-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "arabic",
+    "armenian",
+    "bengali",
+    "canadian-aboriginal",
+    "cyrillic",
+    "cyrillic-ext",
+    "devanagari",
+    "ethiopic",
+    "georgian",
+    "greek",
+    "greek-ext",
+    "gujarati",
+    "gurmukhi",
+    "hebrew",
+    "kannada",
+    "khmer",
+    "lao",
+    "latin",
+    "latin-ext",
+    "malayalam",
+    "oriya",
+    "sinhala",
+    "symbols",
+    "tamil",
+    "telugu",
+    "thai",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 1967
+  },
+  {
+   "family": "Gothic A1",
+   "file": "gothic-a1.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 2238
+  },
+  {
+   "family": "Great Vibes",
+   "file": "great-vibes.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "script"
+   ],
+   "sizeKB": 354
+  },
+  {
+   "family": "Hachi Maru Pop",
+   "file": "hachi-maru-pop.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 4272
+  },
+  {
+   "family": "Handjet",
+   "file": "handjet.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "arabic",
+    "armenian",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "handwritten"
+   ],
+   "sizeKB": 179
+  },
+  {
+   "family": "Hanken Grotesk",
+   "file": "hanken-grotesk.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 56
+  },
+  {
+   "family": "Hina Mincho",
+   "file": "hina-mincho.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 6270
+  },
+  {
+   "family": "Huninn",
+   "file": "huninn.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 4554
+  },
+  {
+   "family": "IBM Plex Mono",
+   "file": "ibm-plex-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 126
+  },
+  {
+   "family": "IBM Plex Sans",
+   "file": "ibm-plex-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 200
+  },
+  {
+   "family": "IBM Plex Sans Arabic",
+   "file": "ibm-plex-sans-arabic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "arabic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 214
+  },
+  {
+   "family": "IBM Plex Sans Condensed",
+   "file": "ibm-plex-sans-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 100
+  },
+  {
+   "family": "IBM Plex Sans Devanagari",
+   "file": "ibm-plex-sans-devanagari.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "devanagari",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 337
+  },
+  {
+   "family": "IBM Plex Sans Hebrew",
+   "file": "ibm-plex-sans-hebrew.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 87
+  },
+  {
+   "family": "IBM Plex Sans JP",
+   "file": "ibm-plex-sans-jp.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 2130
+  },
+  {
+   "family": "IBM Plex Sans Thai",
+   "file": "ibm-plex-sans-thai.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 103
+  },
+  {
+   "family": "IBM Plex Sans Thai Looped",
+   "file": "ibm-plex-sans-thai-looped.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "thai"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 111
+  },
+  {
+   "family": "IBM Plex Serif",
+   "file": "ibm-plex-serif.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 150
+  },
+  {
+   "family": "Inter",
+   "file": "inter.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 317
+  },
+  {
+   "family": "Inter Tight",
+   "file": "inter-tight.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 291
+  },
+  {
+   "family": "Iosevka Charon",
+   "file": "iosevka-charon.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "armenian",
+    "braille",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 1021
+  },
+  {
+   "family": "Iosevka Charon Mono",
+   "file": "iosevka-charon-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "armenian",
+    "braille",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 1015
+  },
+  {
+   "family": "Istok Web",
+   "file": "istok-web.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 302
+  },
+  {
+   "family": "JetBrains Mono",
+   "file": "jetbrains-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 110
+  },
+  {
+   "family": "Jost",
+   "file": "jost.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 57
+  },
+  {
+   "family": "Jura",
+   "file": "jura.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "kayah-li",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif",
+    "techno"
+   ],
+   "sizeKB": 148
+  },
+  {
+   "family": "Kablammo",
+   "file": "kablammo.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "emoji",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 570
+  },
+  {
+   "family": "Kaisei Decol",
+   "file": "kaisei-decol.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 4065
+  },
+  {
+   "family": "Kaisei HarunoUmi",
+   "file": "kaisei-harunoumi.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 4110
+  },
+  {
+   "family": "Kaisei Opti",
+   "file": "kaisei-opti.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 4065
+  },
+  {
+   "family": "Kaisei Tokumin",
+   "file": "kaisei-tokumin.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 4116
+  },
+  {
+   "family": "Kelly Slab",
+   "file": "kelly-slab.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "serif"
+   ],
+   "sizeKB": 74
+  },
+  {
+   "family": "Kiwi Maru",
+   "file": "kiwi-maru.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 4599
+  },
+  {
+   "family": "Klee One",
+   "file": "klee-one.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek-ext",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 6497
+  },
+  {
+   "family": "Kosugi",
+   "file": "kosugi.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 2233
+  },
+  {
+   "family": "Kosugi Maru",
+   "file": "kosugi-maru.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 3480
+  },
+  {
+   "family": "Kurale",
+   "file": "kurale.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "devanagari",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 222
+  },
+  {
+   "family": "Ledger",
+   "file": "ledger.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 59
+  },
+  {
+   "family": "Libertinus Sans",
+   "file": "libertinus-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 402
+  },
+  {
+   "family": "Libertinus Serif",
+   "file": "libertinus-serif.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 486
+  },
+  {
+   "family": "Libertinus Serif Display",
+   "file": "libertinus-serif-display.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "serif"
+   ],
+   "sizeKB": 665
+  },
+  {
+   "family": "Libre Franklin",
+   "file": "libre-franklin.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 104
+  },
+  {
+   "family": "Lilex",
+   "file": "lilex.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 122
+  },
+  {
+   "family": "LINE Seed JP",
+   "file": "line-seed-jp.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek-ext",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 3566
+  },
+  {
+   "family": "Liter",
+   "file": "liter.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 72
+  },
+  {
+   "family": "Literata",
+   "file": "literata.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 167
+  },
+  {
+   "family": "Lobster",
+   "file": "lobster.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "script"
+   ],
+   "sizeKB": 383
+  },
+  {
+   "family": "Lora",
+   "file": "lora.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 129
+  },
+  {
+   "family": "Lunasima",
+   "file": "lunasima.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 189
+  },
+  {
+   "family": "LXGW Marker Gothic",
+   "file": "lxgw-marker-gothic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "symbols2",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 3110
+  },
+  {
+   "family": "LXGW WenKai Mono TC",
+   "file": "lxgw-wenkai-mono-tc.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "lisu",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 12767
+  },
+  {
+   "family": "LXGW WenKai TC",
+   "file": "lxgw-wenkai-tc.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "lisu",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 12755
+  },
+  {
+   "family": "M PLUS 1p",
+   "file": "m-plus-1p.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 1674
+  },
+  {
+   "family": "M PLUS Rounded 1c",
+   "file": "m-plus-rounded-1c.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 3301
+  },
+  {
+   "family": "Manrope",
+   "file": "manrope.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 94
+  },
+  {
+   "family": "Marck Script",
+   "file": "marck-script.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "script"
+   ],
+   "sizeKB": 79
+  },
+  {
+   "family": "Marmelad",
+   "file": "marmelad.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 136
+  },
+  {
+   "family": "Martian Mono",
+   "file": "martian-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 45
+  },
+  {
+   "family": "Merriweather",
+   "file": "merriweather.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 572
+  },
+  {
+   "family": "Merriweather Sans",
+   "file": "merriweather-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 89
+  },
+  {
+   "family": "Moderustic",
+   "file": "moderustic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 75
+  },
+  {
+   "family": "Monomakh",
+   "file": "monomakh.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "mono-pixel"
+   ],
+   "sizeKB": 221
+  },
+  {
+   "family": "Montserrat",
+   "file": "montserrat.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 176
+  },
+  {
+   "family": "Montserrat Alternates",
+   "file": "montserrat-alternates.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 149
+  },
+  {
+   "family": "Montserrat Underline",
+   "file": "montserrat-underline.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 187
+  },
+  {
+   "family": "Mulish",
+   "file": "mulish.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 101
+  },
+  {
+   "family": "Murecho",
+   "file": "murecho.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 864
+  },
+  {
+   "family": "Nabla",
+   "file": "nabla.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1408
+  },
+  {
+   "family": "Nata Sans",
+   "file": "nata-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 145
+  },
+  {
+   "family": "Neucha",
+   "file": "neucha.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "script"
+   ],
+   "sizeKB": 104
+  },
+  {
+   "family": "News Cycle",
+   "file": "news-cycle.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 174
+  },
+  {
+   "family": "Nobile",
+   "file": "nobile.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 60
+  },
+  {
+   "family": "Noto Sans",
+   "file": "noto-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "devanagari",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 543
+  },
+  {
+   "family": "Noto Sans Display",
+   "file": "noto-sans-display.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 318
+  },
+  {
+   "family": "Noto Sans Georgian",
+   "file": "noto-sans-georgian.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "georgian",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 60
+  },
+  {
+   "family": "Noto Sans Glagolitic",
+   "file": "noto-sans-glagolitic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "glagolitic",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 80
+  },
+  {
+   "family": "Noto Sans Hebrew",
+   "file": "noto-sans-hebrew.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "greek-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 45
+  },
+  {
+   "family": "Noto Sans HK",
+   "file": "noto-sans-hk.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-hongkong",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 6908
+  },
+  {
+   "family": "Noto Sans JP",
+   "file": "noto-sans-jp.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 5570
+  },
+  {
+   "family": "Noto Sans KR",
+   "file": "noto-sans-kr.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 6026
+  },
+  {
+   "family": "Noto Sans Mono",
+   "file": "noto-sans-mono.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 380
+  },
+  {
+   "family": "Noto Sans Old Permic",
+   "file": "noto-sans-old-permic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "old-permic"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 50
+  },
+  {
+   "family": "Noto Sans SC",
+   "file": "noto-sans-sc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-simplified",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 10294
+  },
+  {
+   "family": "Noto Sans TC",
+   "file": "noto-sans-tc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 6925
+  },
+  {
+   "family": "Noto Serif",
+   "file": "noto-serif.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 434
+  },
+  {
+   "family": "Noto Serif Display",
+   "file": "noto-serif-display.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "serif"
+   ],
+   "sizeKB": 388
+  },
+  {
+   "family": "Noto Serif HK",
+   "file": "noto-serif-hk.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "chinese-hongkong",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 9688
+  },
+  {
+   "family": "Noto Serif JP",
+   "file": "noto-serif-jp.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 7818
+  },
+  {
+   "family": "Noto Serif KR",
+   "file": "noto-serif-kr.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "korean",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 13729
+  },
+  {
+   "family": "Noto Serif SC",
+   "file": "noto-serif-sc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "chinese-simplified",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 14439
+  },
+  {
+   "family": "Noto Serif TC",
+   "file": "noto-serif-tc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 9702
+  },
+  {
+   "family": "Nunito",
+   "file": "nunito.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 123
+  },
+  {
+   "family": "Nunito Sans",
+   "file": "nunito-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 104
+  },
+  {
+   "family": "Oi",
+   "file": "oi.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "arabic",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "tamil",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 512
+  },
+  {
+   "family": "Old Standard TT",
+   "file": "old-standard-tt.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 237
+  },
+  {
+   "family": "Onest",
+   "file": "onest.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 88
+  },
+  {
+   "family": "Open Sans",
+   "file": "open-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 119
+  },
+  {
+   "family": "Oranienbaum",
+   "file": "oranienbaum.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 104
+  },
+  {
+   "family": "Orelega One",
+   "file": "orelega-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 128
+  },
+  {
+   "family": "Oswald",
+   "file": "oswald.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 84
+  },
+  {
+   "family": "Overpass",
+   "file": "overpass.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 160
+  },
+  {
+   "family": "Overpass Mono",
+   "file": "overpass-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 170
+  },
+  {
+   "family": "Pacifico",
+   "file": "pacifico.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "script"
+   ],
+   "sizeKB": 245
+  },
+  {
+   "family": "Pangolin",
+   "file": "pangolin.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten",
+    "script"
+   ],
+   "sizeKB": 575
+  },
+  {
+   "family": "Pattaya",
+   "file": "pattaya.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "thai",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 330
+  },
+  {
+   "family": "Philosopher",
+   "file": "philosopher.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 107
+  },
+  {
+   "family": "Phudu",
+   "file": "phudu.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 63
+  },
+  {
+   "family": "Piazzolla",
+   "file": "piazzolla.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 133
+  },
+  {
+   "family": "Pixelify Sans",
+   "file": "pixelify-sans.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "mono-pixel"
+   ],
+   "sizeKB": 49
+  },
+  {
+   "family": "Play",
+   "file": "play.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 136
+  },
+  {
+   "family": "Playfair",
+   "file": "playfair.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 211
+  },
+  {
+   "family": "Playfair Display",
+   "file": "playfair-display.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "serif"
+   ],
+   "sizeKB": 120
+  },
+  {
+   "family": "Playfair Display SC",
+   "file": "playfair-display-sc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "serif"
+   ],
+   "sizeKB": 125
+  },
+  {
+   "family": "Playpen Sans",
+   "file": "playpen-sans.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "emoji",
+    "greek",
+    "latin",
+    "latin-ext",
+    "math",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 688
+  },
+  {
+   "family": "Pliant",
+   "file": "pliant.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 141
+  },
+  {
+   "family": "Plus Jakarta Sans",
+   "file": "plus-jakarta-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 62
+  },
+  {
+   "family": "Pochaevsk",
+   "file": "pochaevsk.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 175
+  },
+  {
+   "family": "Podkova",
+   "file": "podkova.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 94
+  },
+  {
+   "family": "Poiret One",
+   "file": "poiret-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 44
+  },
+  {
+   "family": "Ponomar",
+   "file": "ponomar.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 327
+  },
+  {
+   "family": "Prata",
+   "file": "prata.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 94
+  },
+  {
+   "family": "Press Start 2P",
+   "file": "press-start-2p.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "mono-pixel"
+   ],
+   "sizeKB": 113
+  },
+  {
+   "family": "Prosto One",
+   "file": "prosto-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 67
+  },
+  {
+   "family": "PT Mono",
+   "file": "pt-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 153
+  },
+  {
+   "family": "PT Sans",
+   "file": "pt-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 259
+  },
+  {
+   "family": "PT Sans Caption",
+   "file": "pt-sans-caption.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 217
+  },
+  {
+   "family": "PT Sans Narrow",
+   "file": "pt-sans-narrow.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 217
+  },
+  {
+   "family": "PT Serif",
+   "file": "pt-serif.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 198
+  },
+  {
+   "family": "PT Serif Caption",
+   "file": "pt-serif-caption.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 239
+  },
+  {
+   "family": "Raleway",
+   "file": "raleway.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 136
+  },
+  {
+   "family": "Rampart One",
+   "file": "rampart-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 3327
+  },
+  {
+   "family": "Recursive",
+   "file": "recursive.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 127
+  },
+  {
+   "family": "Reggae One",
+   "file": "reggae-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1923
+  },
+  {
+   "family": "Roboto",
+   "file": "roboto.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 121
+  },
+  {
+   "family": "Roboto Condensed",
+   "file": "roboto-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 110
+  },
+  {
+   "family": "Roboto Flex",
+   "file": "roboto-flex.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 87
+  },
+  {
+   "family": "Roboto Mono",
+   "file": "roboto-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 77
+  },
+  {
+   "family": "Roboto Serif",
+   "file": "roboto-serif.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 211
+  },
+  {
+   "family": "Roboto Slab",
+   "file": "roboto-slab.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 99
+  },
+  {
+   "family": "Rubik",
+   "file": "rubik.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "arabic",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 171
+  },
+  {
+   "family": "Rubik 80s Fade",
+   "file": "rubik-80s-fade.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 3223
+  },
+  {
+   "family": "Rubik Beastly",
+   "file": "rubik-beastly.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 475
+  },
+  {
+   "family": "Rubik Broken Fax",
+   "file": "rubik-broken-fax.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 460
+  },
+  {
+   "family": "Rubik Bubbles",
+   "file": "rubik-bubbles.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 203
+  },
+  {
+   "family": "Rubik Burned",
+   "file": "rubik-burned.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 561
+  },
+  {
+   "family": "Rubik Dirt",
+   "file": "rubik-dirt.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "grunge"
+   ],
+   "sizeKB": 1396
+  },
+  {
+   "family": "Rubik Distressed",
+   "file": "rubik-distressed.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 832
+  },
+  {
+   "family": "Rubik Doodle Shadow",
+   "file": "rubik-doodle-shadow.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1262
+  },
+  {
+   "family": "Rubik Doodle Triangles",
+   "file": "rubik-doodle-triangles.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1273
+  },
+  {
+   "family": "Rubik Gemstones",
+   "file": "rubik-gemstones.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 244
+  },
+  {
+   "family": "Rubik Glitch",
+   "file": "rubik-glitch.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "grunge"
+   ],
+   "sizeKB": 375
+  },
+  {
+   "family": "Rubik Glitch Pop",
+   "file": "rubik-glitch-pop.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "grunge"
+   ],
+   "sizeKB": 1834
+  },
+  {
+   "family": "Rubik Iso",
+   "file": "rubik-iso.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "grunge"
+   ],
+   "sizeKB": 121
+  },
+  {
+   "family": "Rubik Lines",
+   "file": "rubik-lines.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1230
+  },
+  {
+   "family": "Rubik Maps",
+   "file": "rubik-maps.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 2121
+  },
+  {
+   "family": "Rubik Marker Hatch",
+   "file": "rubik-marker-hatch.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "handwritten"
+   ],
+   "sizeKB": 336
+  },
+  {
+   "family": "Rubik Maze",
+   "file": "rubik-maze.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 427
+  },
+  {
+   "family": "Rubik Microbe",
+   "file": "rubik-microbe.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1347
+  },
+  {
+   "family": "Rubik Mono One",
+   "file": "rubik-mono-one.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "mono-pixel",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 114
+  },
+  {
+   "family": "Rubik Moonrocks",
+   "file": "rubik-moonrocks.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 374
+  },
+  {
+   "family": "Rubik Pixels",
+   "file": "rubik-pixels.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "mono-pixel"
+   ],
+   "sizeKB": 5299
+  },
+  {
+   "family": "Rubik Puddles",
+   "file": "rubik-puddles.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 375
+  },
+  {
+   "family": "Rubik Scribble",
+   "file": "rubik-scribble.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 541
+  },
+  {
+   "family": "Rubik Spray Paint",
+   "file": "rubik-spray-paint.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "grunge"
+   ],
+   "sizeKB": 873
+  },
+  {
+   "family": "Rubik Storm",
+   "file": "rubik-storm.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 741
+  },
+  {
+   "family": "Rubik Vinyl",
+   "file": "rubik-vinyl.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 384
+  },
+  {
+   "family": "Rubik Wet Paint",
+   "file": "rubik-wet-paint.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "hebrew",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 409
+  },
+  {
+   "family": "Ruda",
+   "file": "ruda.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 49
+  },
+  {
+   "family": "Ruslan Display",
+   "file": "ruslan-display.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 53
+  },
+  {
+   "family": "Russo One",
+   "file": "russo-one.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 36
+  },
+  {
+   "family": "Sansation",
+   "file": "sansation.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 35
+  },
+  {
+   "family": "Sawarabi Gothic",
+   "file": "sawarabi-gothic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 1851
+  },
+  {
+   "family": "Scada",
+   "file": "scada.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 79
+  },
+  {
+   "family": "Science Gothic",
+   "file": "science-gothic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 128
+  },
+  {
+   "family": "Seymour One",
+   "file": "seymour-one.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 89
+  },
+  {
+   "family": "Shafarik",
+   "file": "shafarik.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "glagolitic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1024
+  },
+  {
+   "family": "Shantell Sans",
+   "file": "shantell-sans.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 384
+  },
+  {
+   "family": "SN Pro",
+   "file": "sn-pro.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 145
+  },
+  {
+   "family": "Sofia Sans",
+   "file": "sofia-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 108
+  },
+  {
+   "family": "Sofia Sans Condensed",
+   "file": "sofia-sans-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 108
+  },
+  {
+   "family": "Sofia Sans Extra Condensed",
+   "file": "sofia-sans-extra-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 107
+  },
+  {
+   "family": "Sofia Sans Semi Condensed",
+   "file": "sofia-sans-semi-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 108
+  },
+  {
+   "family": "Source Code Pro",
+   "file": "source-code-pro.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 118
+  },
+  {
+   "family": "Source Sans 3",
+   "file": "source-sans-3.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 229
+  },
+  {
+   "family": "Source Serif 4",
+   "file": "source-serif-4.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 190
+  },
+  {
+   "family": "Spectral",
+   "file": "spectral.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 160
+  },
+  {
+   "family": "Spectral SC",
+   "file": "spectral-sc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 226
+  },
+  {
+   "family": "Stalinist One",
+   "file": "stalinist-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 47
+  },
+  {
+   "family": "Stick",
+   "file": "stick.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 1997
+  },
+  {
+   "family": "STIX Two Text",
+   "file": "stix-two-text.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 186
+  },
+  {
+   "family": "Tektur",
+   "file": "tektur.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 66
+  },
+  {
+   "family": "Tenor Sans",
+   "file": "tenor-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 124
+  },
+  {
+   "family": "TikTok Sans",
+   "file": "tiktok-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 170
+  },
+  {
+   "family": "Tinos",
+   "file": "tinos.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "hebrew",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 495
+  },
+  {
+   "family": "Tiny5",
+   "file": "tiny5.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "armenian",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 230
+  },
+  {
+   "family": "Tiny5 Duo",
+   "file": "tiny5-duo.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "armenian",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 318
+  },
+  {
+   "family": "Train One",
+   "file": "train-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 1901
+  },
+  {
+   "family": "Triodion",
+   "file": "triodion.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 168
+  },
+  {
+   "family": "Tuffy",
+   "file": "tuffy.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext",
+    "phoenician"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 209
+  },
+  {
+   "family": "Ubuntu",
+   "file": "ubuntu.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 274
+  },
+  {
+   "family": "Ubuntu Condensed",
+   "file": "ubuntu-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "condensed",
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 252
+  },
+  {
+   "family": "Ubuntu Mono",
+   "file": "ubuntu-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 180
+  },
+  {
+   "family": "Ubuntu Sans",
+   "file": "ubuntu-sans.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 226
+  },
+  {
+   "family": "Ubuntu Sans Mono",
+   "file": "ubuntu-sans-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "greek-ext",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 109
+  },
+  {
+   "family": "Unbounded",
+   "file": "unbounded.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 336
+  },
+  {
+   "family": "Underdog",
+   "file": "underdog.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 73
+  },
+  {
+   "family": "UoqMunThenKhung",
+   "file": "uoqmunthenkhung.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "latin",
+    "symbols2"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 4496
+  },
+  {
+   "family": "Viaoda Libre",
+   "file": "viaoda-libre.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 168
+  },
+  {
+   "family": "Victor Mono",
+   "file": "victor-mono.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "mono-pixel"
+   ],
+   "sizeKB": 129
+  },
+  {
+   "family": "Vollkorn",
+   "file": "vollkorn.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 223
+  },
+  {
+   "family": "Vollkorn SC",
+   "file": "vollkorn-sc.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 174
+  },
+  {
+   "family": "WDXL Lubrifont JP N",
+   "file": "wdxl-lubrifont-jp-n.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "symbols2"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 10021
+  },
+  {
+   "family": "WDXL Lubrifont SC",
+   "file": "wdxl-lubrifont-sc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-simplified",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "symbols2"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 9997
+  },
+  {
+   "family": "WDXL Lubrifont TC",
+   "file": "wdxl-lubrifont-tc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "chinese-traditional",
+    "cyrillic",
+    "latin",
+    "latin-ext",
+    "symbols2"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 9997
+  },
+  {
+   "family": "Wix Madefor Display",
+   "file": "wix-madefor-display.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 82
+  },
+  {
+   "family": "Wix Madefor Text",
+   "file": "wix-madefor-text.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 98
+  },
+  {
+   "family": "Xmind",
+   "file": "xmind.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 69
+  },
+  {
+   "family": "Yanone Kaffeesatz",
+   "file": "yanone-kaffeesatz.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 74
+  },
+  {
+   "family": "Yeseva One",
+   "file": "yeseva-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "display"
+   ],
+   "sizeKB": 101
+  },
+  {
+   "family": "Yomogi",
+   "file": "yomogi.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "handwritten"
+   ],
+   "sizeKB": 3946
+  },
+  {
+   "family": "Ysabeau",
+   "file": "ysabeau.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 126
+  },
+  {
+   "family": "Ysabeau Infant",
+   "file": "ysabeau-infant.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 120
+  },
+  {
+   "family": "Ysabeau Office",
+   "file": "ysabeau-office.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 121
+  },
+  {
+   "family": "Ysabeau SC",
+   "file": "ysabeau-sc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "cyrillic-ext",
+    "greek",
+    "latin",
+    "latin-ext",
+    "math",
+    "symbols",
+    "vietnamese"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 101
+  },
+  {
+   "family": "Yuji Boku",
+   "file": "yuji-boku.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 7664
+  },
+  {
+   "family": "Yuji Mai",
+   "file": "yuji-mai.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 7647
+  },
+  {
+   "family": "Yuji Syuku",
+   "file": "yuji-syuku.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 7597
+  },
+  {
+   "family": "Zen Antique",
+   "file": "zen-antique.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 5376
+  },
+  {
+   "family": "Zen Antique Soft",
+   "file": "zen-antique-soft.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 6927
+  },
+  {
+   "family": "Zen Kaku Gothic Antique",
+   "file": "zen-kaku-gothic-antique.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 2312
+  },
+  {
+   "family": "Zen Kaku Gothic New",
+   "file": "zen-kaku-gothic-new.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 2303
+  },
+  {
+   "family": "Zen Kurenaido",
+   "file": "zen-kurenaido.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 4200
+  },
+  {
+   "family": "Zen Maru Gothic",
+   "file": "zen-maru-gothic.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 3741
+  },
+  {
+   "family": "Zen Old Mincho",
+   "file": "zen-old-mincho.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "cyrillic",
+    "greek",
+    "japanese",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "cyrillic",
+    "serif"
+   ],
+   "sizeKB": 5312
+  },
+  {
+   "family": "Abril Fatface",
+   "file": "abril-fatface.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 55
+  },
+  {
+   "family": "Alfa Slab One",
+   "file": "alfa-slab-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "display",
+    "latin-only",
+    "serif"
+   ],
+   "sizeKB": 89
+  },
+  {
+   "family": "Allerta Stencil",
+   "file": "allerta-stencil.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin"
+   ],
+   "tags": [
+    "latin-only",
+    "sans",
+    "serif",
+    "stencil"
+   ],
+   "sizeKB": 16
+  },
+  {
+   "family": "Anton SC",
+   "file": "anton-sc.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "latin-only",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 144
+  },
+  {
+   "family": "Archivo Black",
+   "file": "archivo-black.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "condensed",
+    "latin-only",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 86
+  },
+  {
+   "family": "Audiowide",
+   "file": "audiowide.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only",
+    "techno"
+   ],
+   "sizeKB": 46
+  },
+  {
+   "family": "Bangers",
+   "file": "bangers.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 89
+  },
+  {
+   "family": "Barlow Condensed",
+   "file": "barlow-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "latin-only",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 79
+  },
+  {
+   "family": "Bebas Neue",
+   "file": "bebas-neue.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "latin-only",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 55
+  },
+  {
+   "family": "Bruno Ace SC",
+   "file": "bruno-ace-sc.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only",
+    "techno"
+   ],
+   "sizeKB": 53
+  },
+  {
+   "family": "Bungee",
+   "file": "bungee.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 108
+  },
+  {
+   "family": "Bungee Shade",
+   "file": "bungee-shade.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 286
+  },
+  {
+   "family": "Butcherman",
+   "file": "butcherman.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "grunge",
+    "latin-only"
+   ],
+   "sizeKB": 62
+  },
+  {
+   "family": "Cinzel",
+   "file": "cinzel.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "latin-only",
+    "serif"
+   ],
+   "sizeKB": 45
+  },
+  {
+   "family": "Cinzel Decorative",
+   "file": "cinzel-decorative.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only",
+    "serif"
+   ],
+   "sizeKB": 57
+  },
+  {
+   "family": "Creepster",
+   "file": "creepster.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin"
+   ],
+   "tags": [
+    "display",
+    "grunge",
+    "latin-only"
+   ],
+   "sizeKB": 59
+  },
+  {
+   "family": "Eater",
+   "file": "eater.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "grunge",
+    "latin-only"
+   ],
+   "sizeKB": 80
+  },
+  {
+   "family": "Faster One",
+   "file": "faster-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 89
+  },
+  {
+   "family": "Gloria Hallelujah",
+   "file": "gloria-hallelujah.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only"
+   ],
+   "sizeKB": 44
+  },
+  {
+   "family": "Goldman",
+   "file": "goldman.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "display",
+    "latin-only",
+    "techno"
+   ],
+   "sizeKB": 74
+  },
+  {
+   "family": "Indie Flower",
+   "file": "indie-flower.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only"
+   ],
+   "sizeKB": 45
+  },
+  {
+   "family": "Kaushan Script",
+   "file": "kaushan-script.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only",
+    "script"
+   ],
+   "sizeKB": 176
+  },
+  {
+   "family": "Libre Baskerville",
+   "file": "libre-baskerville.ttf",
+   "category": "Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "latin-only",
+    "serif"
+   ],
+   "sizeKB": 104
+  },
+  {
+   "family": "Metal Mania",
+   "file": "metal-mania.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "grunge",
+    "latin-only"
+   ],
+   "sizeKB": 239
+  },
+  {
+   "family": "Michroma",
+   "file": "michroma.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "latin-only",
+    "sans",
+    "serif",
+    "techno"
+   ],
+   "sizeKB": 60
+  },
+  {
+   "family": "Monoton",
+   "file": "monoton.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only",
+    "mono-pixel"
+   ],
+   "sizeKB": 49
+  },
+  {
+   "family": "Mr Dafoe",
+   "file": "mr-dafoe.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only",
+    "script"
+   ],
+   "sizeKB": 45
+  },
+  {
+   "family": "New Rocker",
+   "file": "new-rocker.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 163
+  },
+  {
+   "family": "Nosifer",
+   "file": "nosifer.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "grunge",
+    "latin-only"
+   ],
+   "sizeKB": 40
+  },
+  {
+   "family": "Orbitron",
+   "file": "orbitron.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin"
+   ],
+   "tags": [
+    "latin-only",
+    "sans",
+    "serif",
+    "techno"
+   ],
+   "sizeKB": 17
+  },
+  {
+   "family": "Parisienne",
+   "file": "parisienne.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only",
+    "script"
+   ],
+   "sizeKB": 56
+  },
+  {
+   "family": "Passion One",
+   "file": "passion-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 22
+  },
+  {
+   "family": "Patrick Hand",
+   "file": "patrick-hand.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only"
+   ],
+   "sizeKB": 149
+  },
+  {
+   "family": "Permanent Marker",
+   "file": "permanent-marker.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only"
+   ],
+   "sizeKB": 72
+  },
+  {
+   "family": "Pirata One",
+   "file": "pirata-one.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "blackletter",
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 52
+  },
+  {
+   "family": "Poppins",
+   "file": "poppins.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "devanagari",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "latin-only",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 151
+  },
+  {
+   "family": "Righteous",
+   "file": "righteous.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 39
+  },
+  {
+   "family": "Rock Salt",
+   "file": "rock-salt.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only"
+   ],
+   "sizeKB": 116
+  },
+  {
+   "family": "Rye",
+   "file": "rye.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 174
+  },
+  {
+   "family": "Sacramento",
+   "file": "sacramento.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only",
+    "script"
+   ],
+   "sizeKB": 63
+  },
+  {
+   "family": "Saira Condensed",
+   "file": "saira-condensed.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "condensed",
+    "latin-only",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 76
+  },
+  {
+   "family": "Shadows Into Light",
+   "file": "shadows-into-light.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only"
+   ],
+   "sizeKB": 39
+  },
+  {
+   "family": "Silkscreen",
+   "file": "silkscreen.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only",
+    "mono-pixel"
+   ],
+   "sizeKB": 31
+  },
+  {
+   "family": "Special Elite",
+   "file": "special-elite.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 147
+  },
+  {
+   "family": "Syncopate",
+   "file": "syncopate.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "latin-only",
+    "sans",
+    "serif",
+    "techno"
+   ],
+   "sizeKB": 138
+  },
+  {
+   "family": "Teko",
+   "file": "teko.ttf",
+   "category": "Sans Serif",
+   "subsets": [
+    "menu",
+    "devanagari",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "condensed",
+    "latin-only",
+    "sans",
+    "serif"
+   ],
+   "sizeKB": 150
+  },
+  {
+   "family": "UnifrakturMaguntia",
+   "file": "unifrakturmaguntia.ttf",
+   "category": "Display",
+   "subsets": [
+    "menu",
+    "latin"
+   ],
+   "tags": [
+    "blackletter",
+    "display",
+    "latin-only"
+   ],
+   "sizeKB": 72
+  },
+  {
+   "family": "VT323",
+   "file": "vt323.ttf",
+   "category": "Monospace",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext",
+    "vietnamese"
+   ],
+   "tags": [
+    "latin-only",
+    "mono-pixel"
+   ],
+   "sizeKB": 144
+  },
+  {
+   "family": "Yellowtail",
+   "file": "yellowtail.ttf",
+   "category": "Handwriting",
+   "subsets": [
+    "menu",
+    "latin",
+    "latin-ext"
+   ],
+   "tags": [
+    "handwritten",
+    "latin-only",
+    "script"
+   ],
+   "sizeKB": 59
+  }
+ ]
+}
