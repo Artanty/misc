@@ -156,6 +156,6 @@ vite.config.ts.timestamp-*
 .nx/workspace-data
 .nx/migrate-runs
 
-# CoverLab generated/heavy assets (re-downloadable via scripts/fetch_fonts.py)
-# fonts/
-img/
+# CoverLab generated/heavy assets (re-downloadable via coverlab/scripts/fetch_fonts.py)
+# coverlab/fonts/
+coverlab/img/

@@ -13,11 +13,10 @@ const path = require('path');
 
 const PORT = process.env.PORT || 8177;
 const APP_DIR = __dirname;
-const ROOT = path.resolve(APP_DIR, '..');
 const PUBLIC_DIR = path.join(APP_DIR, 'public');
-const FONTS_DIR = path.join(ROOT, 'fonts');
-const IMG_DIR = path.join(ROOT, 'img');
-const REF_DIR = path.join(ROOT, 'references');
+const FONTS_DIR = path.join(APP_DIR, 'fonts');
+const IMG_DIR = path.join(APP_DIR, 'img');
+const REF_DIR = path.join(APP_DIR, 'references');
 
 const MIME = {
   '.html': 'text/html; charset=utf-8',
