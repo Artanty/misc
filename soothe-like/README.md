@@ -4,7 +4,7 @@ Offline dynamic resonance suppressor inspired by oeksound soothe3. It finds
 narrow peaks that stick out of their spectral neighbourhood and reduces them
 over time, leaving the surrounding material intact.
 
-This is the Phase 1 prototype: an offline Python engine and CLI. A real-time
+This is the Phase 1-2 offline engine and CLI. A real-time
 VST3/CLAP plugin is a later phase (see `PLAN.md`).
 
 ## Install
@@ -41,13 +41,15 @@ Useful options:
 
 | Flag | Default | Meaning |
 |---|---|---|
-| `--depth` | 8 dB | how much reduction is applied |
+| `--depth` | 8 dB | maximum reduction (saturating response) |
 | `--sensitivity` | 0.5 | detection threshold; higher triggers easier |
 | `--width` | 1/6 oct | detection neighbourhood width |
 | `--attack` | 20 ms | how fast reduction increases |
 | `--release` | 150 ms | how fast reduction recovers |
 | `--detect` | 20 ms | detection smoothing (0 disables) |
 | `--max-cut` | 12 dB | hard cap on reduction |
+| `--floor` | 0.5 dB | ignore tiny reductions below this |
+| `--gate` | -90 dBFS | no reduction below this frame level |
 | `--tilt` | 0 dB/oct | frequency weighting of detection around 1 kHz |
 | `--low` / `--high` | 20 / 20000 Hz | processed range |
 | `--mix` | 100 % | dry/wet |
@@ -65,10 +67,16 @@ Useful options:
 3. The detection magnitudes are smoothed over ~20 ms first, so noise and
    transients do not trigger false reductions.
 4. `excess = smoothed magnitude - baseline`; bins above a sensitivity-derived
-   threshold get a proportional reduction, capped by `--max-cut`.
-5. The reduction curve is smoothed across frequency with a Gaussian, then over
-   time with separate attack/release one-poles.
-6. The gain is applied to the complex spectrum (phase preserved) and
+   threshold drive a saturating response, so `--depth` is the maximum reduction
+   and strong peaks approach it quickly.
+5. The reduction curve is smoothed across frequency with a Gaussian. A
+   spectral-asymmetry guard suppresses cuts at steep band edges (for example
+   MP3/low-pass cutoffs) so a cutoff is not mistaken for a resonance. Tiny
+   reductions below `--floor` are discarded, and a per-frame level gate
+   (`--gate`) disables processing for silence/near-silence.
+6. The curve is then smoothed over time with separate attack/release one-poles,
+   starting from zero reduction (so transients are not clamped instantly).
+7. The gain is applied to the complex spectrum (phase preserved) and
    resynthesised by overlap-add. Dry/wet, delta and makeup are applied in the
    time domain.
 
@@ -94,7 +102,21 @@ save_audio("out.wav", result.audio, rate)
 ```
 
 Tests cover STFT round-trip, passthrough at zero depth, silence stability,
-length preservation, resonance detection, linked stereo and delta.
+length preservation, resonance detection, linked stereo and delta, plus the
+Phase 2 synthetic cases: ballistics, moving-resonance tracking, transient
+preservation, gate/floor, band-limited edges, sibilance and dense-harmonic
+preservation.
+
+## Phase 2 measurements
+
+```powershell
+.\.venv\Scripts\python.exe scripts\benchmark.py --out reports\phase2.md
+```
+
+`reports/phase2.md` records default-setting measurements and internal sweeps
+for detection smoothing, reduction floor and detection width. No Soothe3/DyERS/
+PRI reference renders were available here, so these are absolute measurements,
+not a null test against a commercial plugin.
 
 ## Demo signal
 
@@ -109,9 +131,13 @@ length preservation, resonance detection, linked stereo and delta.
 
 - Whole file is held in memory; very long files use a lot of RAM. Chunked
   streaming is a later improvement.
-- The log-frequency baseline is quantised to a 1/48-octave grid and resampled
-  per call; very long files still hold the whole spectrogram in memory.
+- The log-frequency baseline/asymmetry analysis is quantised to a
+  1/48-octave grid and resampled per call; very long files still hold the whole
+  spectrogram in memory.
 - No linear-phase, zero-latency, sidechain or multichannel modes yet.
+- Sparse pure tones or isolated harmonics can look like resonances and may be
+  reduced; dense harmonic material is left alone. This is expected for a
+  spectral detector and is noted in the Phase 2 report.
 - Offline only; not a real-time plugin.
 
 ## Notes

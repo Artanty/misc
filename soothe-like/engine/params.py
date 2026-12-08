@@ -17,6 +17,8 @@ class SuppressorParams:
     release_ms: float = 150.0
     detect_ms: float = 20.0
     max_cut_db: float = 12.0
+    floor_db: float = 0.5
+    gate_db: float = -90.0
     tilt_db_per_oct: float = 0.0
     mix: float = 1.0
     low_hz: float = 20.0
@@ -42,6 +44,12 @@ class SuppressorParams:
             raise ValueError("detect_ms must be >= 0")
         if self.max_cut_db <= 0.0:
             raise ValueError("max_cut_db must be > 0")
+        if self.floor_db < 0.0:
+            raise ValueError("floor_db must be >= 0")
+        if self.floor_db >= self.max_cut_db:
+            raise ValueError("floor_db must be below max_cut_db")
+        if self.gate_db > 0.0:
+            raise ValueError("gate_db must be <= 0 dBFS")
         if self.depth_db < 0.0:
             raise ValueError("depth_db must be >= 0")
         if not 0.0 <= self.mix <= 1.0:

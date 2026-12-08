@@ -1,6 +1,7 @@
 # Soothe-like resonance suppressor — research and build plan
 
-Status: Phase 1 offline engine + CLI implemented and tested (2026-12-05).
+Status: Phases 1-2 offline engine, CLI, synthetic suite and tuning report
+implemented and tested (2026-12-05).
 Selected direction: **Track B — offline Python tool first** (chosen 2026-12-05).
 Date: 2026-12-05
 
@@ -203,6 +204,13 @@ FastAPI + uvicorn (web UI in Phase 3A).
   (silence gate, band-limited material, MP3 cutoff edges).
 - Deliverable: parameter defaults + measured comparison report.
 
+Status: implemented. `engine/signals.py` and `tests/test_phase2.py` cover the
+synthetic set; `scripts/benchmark.py` writes `reports/phase2.md`; the detector
+includes a low/high spectral-asymmetry guard so band-limited/MP3 cutoff edges
+are not reduced as resonances. Reference-plugin renders were not available, so
+the comparison is absolute measurement plus internal sweeps rather than a null
+test.
+
 ### Phase 3A — Web UI (if Track B) (3-5 days)
 
 - FastAPI + browser UI in the style of the existing projects: upload/select
@@ -248,13 +256,11 @@ FastAPI + uvicorn (web UI in Phase 3A).
 
 ## 9. Immediate next step
 
-Phase 1 is done (engine, CLI, demo generator, 10 passing tests). Phase 2 is
-tuning against a reference:
+Phases 1-2 are done (engine, CLI, demo generator, synthetic suite, tuning
+report, 19 passing tests). Remaining work:
 
-- Build the full synthetic set (swept sines, moving resonance, sibilance,
-  plosives, transients, silence) and listen to delta renders.
-- Compare gain-reduction curves with Soothe3 / DyERS / PRI renders on real
-  material and tune defaults (depth, sensitivity, detect, ballistics).
+- Render the synthetic set through Soothe3 / DyERS / PRI on a machine that has
+  them, and compare gain-reduction curves to close the reference gap.
 - Add block/streaming processing so long songs do not hold the whole
   spectrogram in memory.
 - Then Phase 3A (FastAPI UI + `run_server.bat`) if the offline result is good.

@@ -51,6 +51,18 @@ def build_parser() -> argparse.ArgumentParser:
         "--max-cut", type=float, default=12.0, help="maximum reduction in dB"
     )
     p.add_argument(
+        "--floor",
+        type=float,
+        default=0.5,
+        help="ignore reductions below this many dB",
+    )
+    p.add_argument(
+        "--gate",
+        type=float,
+        default=-90.0,
+        help="frame level gate in dBFS (no reduction below this)",
+    )
+    p.add_argument(
         "--tilt",
         type=float,
         default=0.0,
@@ -121,6 +133,8 @@ def main(argv: list[str] | None = None) -> int:
         release_ms=args.release,
         detect_ms=args.detect,
         max_cut_db=args.max_cut,
+        floor_db=args.floor,
+        gate_db=args.gate,
         tilt_db_per_oct=args.tilt,
         mix=max(0.0, min(1.0, args.mix / 100.0)),
         low_hz=args.low,

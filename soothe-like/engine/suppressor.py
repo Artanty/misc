@@ -22,7 +22,7 @@ def apply_ballistics(
     release = ballistic_coeff(release_ms, frame_rate)
 
     out = np.empty_like(cut_db)
-    state = cut_db[..., 0].copy()
+    state = np.zeros_like(cut_db[..., 0])
     out[..., 0] = state
     for i in range(1, cut_db.shape[-1]):
         target = cut_db[..., i]

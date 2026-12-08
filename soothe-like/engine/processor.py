@@ -32,6 +32,28 @@ def _as_2d(audio: np.ndarray) -> np.ndarray:
     return x
 
 
+def _frame_level_db(
+    x: np.ndarray, fft_size: int, hop: int, n_frames: int
+) -> np.ndarray:
+    """Frame RMS level in dBFS, aligned with the STFT frame grid.
+
+    Uses the same zero-boundary framing as ``scipy.signal.stft`` so the gate
+    can be applied per frame instead of per file.
+    """
+    n_samples, channels = x.shape
+    pad_left = fft_size // 2
+    need = (n_frames - 1) * hop + fft_size
+    pad_right = max(0, need - (pad_left + n_samples))
+    padded = np.pad(x, ((pad_left, pad_right), (0, 0)))
+    energy = (padded * padded).cumsum(axis=0)
+    energy = np.concatenate([np.zeros((1, channels)), energy], axis=0)
+    starts = np.arange(n_frames) * hop
+    ends = starts + fft_size
+    mean_sq = (energy[ends] - energy[starts]) / float(fft_size)
+    rms = np.sqrt(np.maximum(mean_sq, 0.0))
+    return (20.0 * np.log10(rms + _EPS)).T
+
+
 def process_with_info(
     audio: np.ndarray,
     rate: int,
@@ -57,6 +79,15 @@ def process_with_info(
 
     cut_db, _baseline, _excess = detect_cut_db(detect_db, freqs, params)
     cut_db = link_channels(cut_db, params.stereo)
+
+    frame_db = _frame_level_db(x, params.fft_size, stft.hop, cut_db.shape[-1])
+    if params.stereo == "linked" and frame_db.shape[0] > 1:
+        active = frame_db.max(axis=0, keepdims=True) >= params.gate_db
+        active = np.repeat(active, frame_db.shape[0], axis=0)
+    else:
+        active = frame_db >= params.gate_db
+    cut_db = cut_db * active[:, None, :]
+
     cut_db = apply_ballistics(
         cut_db, stft.frame_rate, params.attack_ms, params.release_ms
     )
