@@ -1,0 +1,9 @@
+# VocalTune - runtime dependencies.
+# Python 3.10+ (tested on 3.12).
+librosa>=1.0.1
+soundfile>=0.13.0
+numpy>=2.0
+scipy>=1.14
+
+# tests
+pytest>=8.0

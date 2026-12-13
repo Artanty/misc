@@ -12,6 +12,7 @@ folder with its own README, assets and dependencies.
 | **StyleBounce** | [`mastering/`](mastering/) | Multitrack in → elements identified → style picked → one styled master out. Local web app + CLI that bounces a song in the style of famous rock/punk/pop/alternative records. |
 | **DrumAlign** | [`drum-align/`](drum-align/) | Acoustic-drum multitrack aligner: detects every transient per mic, builds a tempo grid and time-warps each track onto the beat while preserving phase. Web app + CLI with audition, per-hit undo and WAV/ZIP builds. |
 | **soothe-like** | [`soothe-like/`](soothe-like/) | Offline dynamic resonance suppressor: log-frequency median detection, attack/release ballistics, linked stereo, delta output and optional plots. Python engine + CLI prototype for a future plugin. |
+| **VocalTune** | [`vocaltune/`](vocaltune/) | Dry lead-vocal aligner and tuner: banded DTW against a guide, key- or guide-based pitch correction, Rubber Band R3 maps with a built-in fallback. CLI + JSON report. |
 
 ## Quick start
 
@@ -32,6 +33,9 @@ drum-align/run_server.bat                # → http://127.0.0.1:8010
 cd soothe-like; python -m venv .venv --system-site-packages
 .venv/Scripts/pip install -r requirements.txt
 .venv/Scripts/python cli.py in.wav out.wav --depth 8 --sensitivity 0.5
+
+# VocalTune — see vocaltune/README.md for setup
+cd vocaltune; python -m app.cli take.wav --guide guide.wav --out out
 ```
 
 ## Structure
@@ -42,4 +46,5 @@ gamma/        Tempo & Key Analyzer
 mastering/    StyleBounce multitrack mastering
 drum-align/   DrumAlign acoustic-drum multitrack alignment
 soothe-like/  Offline resonance suppressor engine + CLI
+vocaltune/    Vocal aligner/tuner (DTW + Rubber Band maps) CLI
 ```

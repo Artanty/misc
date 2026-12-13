@@ -1,0 +1,15 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# runtime data
+out/
+test-audio/
+*.timemap.txt
+*.pitchmap.txt
+
+# bundled Rubber Band executable (download separately)
+tools/rubberband/
+tools/rubberband-*/
