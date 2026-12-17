@@ -1,0 +1,11 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# runtime data
+server.log
+projects/
+tmp_*.wav
+tmp_*.json

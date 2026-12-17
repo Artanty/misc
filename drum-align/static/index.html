@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DrumAlign - grid-align a drum multitrack</title>
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<div class="wrap">
+  <header class="top">
+    <div class="brand"><span class="mark"></span> Drum<em>Align</em></div>
+    <div class="health"><span class="dot" id="healthDot"></span><span id="healthText">checking server...</span></div>
+  </header>
+
+  <section id="uploadView">
+    <div class="hero">
+      <h1>Align the kit. Keep the feel.</h1>
+      <p>Drop the separate microphone tracks of an acoustic drum recording. DrumAlign finds
+        every transient, builds a grid from the tempo, and warps each track so the kit lands
+        together on the beat &mdash; without cutting or destroying the phase between mics.</p>
+    </div>
+
+    <div id="drop" class="drop">
+      <div class="drop-icon">+</div>
+      <div><b>Drop drum WAV files here</b> or click to browse</div>
+      <div class="hint">kick &middot; snare top/bottom &middot; hats &middot; toms &middot; overheads &middot; room
+        &mdash; WAV, FLAC, AIFF, OGG</div>
+      <input id="fileInput" type="file" accept="audio/*,.wav,.flac,.aiff,.aif,.aifc,.ogg" multiple hidden>
+    </div>
+    <div id="uploadStatus" class="status hidden"></div>
+
+    <div id="recentWrap" class="recent hidden">
+      <div class="recent-title">Recent sessions</div>
+      <div id="recentList" class="recent-list"></div>
+    </div>
+
+    <ul class="features">
+      <li><b>Per-track transients.</b> A snare hit is read from the snare track, not from bleed on every mic.</li>
+      <li><b>DAW view.</b> Every track gets its own lane with the grid, the detected hits and the corrected positions.</li>
+      <li><b>Audition &amp; undo.</b> Mute, solo and balance the tracks; click any corrected hit to put it back.</li>
+      <li><b>Drop-in output.</b> Build writes the same WAV files back at their original sample rate and channel count.</li>
+    </ul>
+  </section>
+
+  <section id="studioView" class="hidden">
+    <div class="studio-head">
+      <div>
+        <h1 id="projectName">Session</h1>
+        <div id="projectMeta" class="meta"></div>
+      </div>
+      <button id="newBtn" class="ghost">New session</button>
+    </div>
+
+    <div class="panel settings">
+      <div class="setting">
+        <label for="bpm">BPM</label>
+        <input id="bpm" type="number" step="0.01" min="20" max="400">
+      </div>
+      <div class="setting">
+        <label for="offset">First beat (s)</label>
+        <input id="offset" type="number" step="0.001" min="0">
+      </div>
+      <div class="setting">
+        <label for="beatsPerBar">Beats / bar</label>
+        <input id="beatsPerBar" type="number" min="1" max="16" step="1">
+      </div>
+      <div class="setting">
+        <label for="subdivision">Grid</label>
+        <select id="subdivision">
+          <option value="1">Quarter notes</option>
+          <option value="2" selected>Eighth notes</option>
+          <option value="3">Eighth triplets</option>
+          <option value="4">Sixteenth notes</option>
+          <option value="6">Sixteenth triplets</option>
+          <option value="8">Thirty-second notes</option>
+        </select>
+      </div>
+      <div class="setting wide">
+        <label for="strength">Align strength <span id="strengthVal" class="val">100%</span></label>
+        <input id="strength" type="range" min="0" max="100" value="100">
+      </div>
+      <div class="setting wide">
+        <label for="tolerance">Snap window <span id="toleranceVal" class="val">50%</span></label>
+        <input id="tolerance" type="range" min="5" max="100" value="50">
+      </div>
+      <div class="setting-actions">
+        <button id="detectBtn" class="ghost">Detect tempo</button>
+        <button id="alignBtn" class="primary">Align all</button>
+        <button id="buildBtn" class="ghost" disabled>Build all</button>
+        <button id="resetEditsBtn" class="ghost" disabled>Clear undos</button>
+      </div>
+      <div class="setting-note">Ref = track used to detect the tempo and grid phase. Every track is aligned from its own transients.</div>
+    </div>
+
+    <div class="panel transport">
+      <button id="playBtn" class="play">Play</button>
+      <button id="stopBtn" class="ghost">Stop</button>
+      <button id="abBtn" class="ghost" title="Audition the original or the aligned kit">Aligned</button>
+      <span id="timeLabel" class="time">0:00 / 0:00</span>
+      <label class="master">Master <input id="masterVol" type="range" min="0" max="100" value="85"></label>
+      <a id="downloadLink" class="download hidden" download>Download build</a>
+    </div>
+
+    <div id="summaryBar" class="summary">Analysed. Adjust the grid, then hit Align all.</div>
+    <div class="legend">
+      <span><i class="sw downbeat"></i>downbeat</span>
+      <span><i class="sw beat"></i>beat</span>
+      <span><i class="sw sub"></i>subdivision</span>
+      <span><i class="sw onset"></i>detected transient</span>
+      <span><i class="sw moved"></i>moved to grid</span>
+      <span><i class="sw undone"></i>undone / conflict</span>
+      <span class="legend-hint">click a moved hit to undo it &middot; click empty lane to seek</span>
+    </div>
+
+    <div id="tracks" class="tracks"></div>
+    <div id="studioStatus" class="status hidden"></div>
+  </section>
+</div>
+
+<script src="/static/app.js"></script>
+</body>
+</html>
