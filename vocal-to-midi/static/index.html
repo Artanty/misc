@@ -1,0 +1,104 @@
+﻿<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vocal to MIDI</title>
+  <link rel="stylesheet" href="/static/style.css" />
+</head>
+<body>
+  <div class="app">
+    <header class="topbar">
+      <div>
+        <div class="brand">Vocal <span>to</span> MIDI</div>
+        <div class="sub">Import vocals, review notes, export MIDI.</div>
+      </div>
+      <div class="top-actions">
+        <button id="btnExportAll" class="btn secondary" disabled>Export all MIDI</button>
+        <label class="btn primary file-btn">
+          Choose audio files
+          <input id="fileInput" type="file" accept="audio/*,.wav,.mp3,.flac,.aiff,.aif,.ogg,.m4a" multiple hidden />
+        </label>
+        <label class="btn secondary file-btn">
+          Choose folder
+          <input id="folderInput" type="file" accept="audio/*,.wav,.mp3,.flac,.aiff,.aif,.ogg,.m4a" multiple webkitdirectory directory hidden />
+        </label>
+      </div>
+    </header>
+
+    <section class="workspace">
+      <aside class="sidebar">
+        <div class="panel">
+          <div class="panel-title">Project</div>
+          <div id="projectMeta" class="meta">No project loaded.</div>
+          <div id="status" class="status">Pick audio files or a folder to start.</div>
+        </div>
+        <div class="panel">
+          <div class="panel-title">Selected note</div>
+          <div id="noteMeta" class="meta muted">Click a note to edit it.</div>
+          <div class="row">
+            <label>Pitch
+              <select id="notePitch"></select>
+            </label>
+          </div>
+          <div class="row two">
+            <label>Start (s)
+              <input id="noteStart" type="number" step="0.01" min="0" />
+            </label>
+            <label>End (s)
+              <input id="noteEnd" type="number" step="0.01" min="0" />
+            </label>
+          </div>
+          <div class="row two">
+            <button id="btnDeleteNote" class="btn danger" disabled>Delete note</button>
+            <button id="btnAddNote" class="btn secondary" disabled>Add note</button>
+          </div>
+          <div class="hint">Tip: drag notes to move, drag edges to resize, drag up/down to change pitch. Double-click empty space to add. Press Delete to remove.</div>
+        </div>
+        <div class="panel">
+          <div class="panel-title">View</div>
+          <div class="row">
+            <label>Zoom
+              <input id="zoom" type="range" min="40" max="300" value="120" />
+            </label>
+          </div>
+          <div class="row">
+            <label><input id="snapToggle" type="checkbox" checked /> Snap to 0.05s / semitone</label>
+          </div>
+        </div>
+      </aside>
+
+      <main class="main">
+        <div id="tabs" class="tabs"></div>
+        <div class="editor-panel">
+          <div class="editor-head">
+            <div>
+              <div id="fileTitle" class="file-title">No file selected</div>
+              <div id="fileInfo" class="meta muted">Audio waveform and detected MIDI notes will appear here.</div>
+            </div>
+            <div class="editor-actions">
+              <button id="btnPlay" class="btn secondary" disabled>Play</button>
+              <button id="btnStop" class="btn secondary" disabled>Stop</button>
+              <button id="btnRetranscribe" class="btn secondary" disabled>Re-detect</button>
+              <button id="btnExportOne" class="btn primary" disabled>Export this MIDI</button>
+            </div>
+          </div>
+
+          <div class="lane-label">Audio</div>
+          <div class="wave-wrap">
+            <canvas id="waveCanvas" height="140"></canvas>
+          </div>
+
+          <div class="lane-label">MIDI notes <span class="muted">(editable)</span></div>
+          <div class="roll-wrap" id="rollWrap">
+            <canvas id="rollCanvas" height="420"></canvas>
+          </div>
+          <div class="foot muted">Drag note body = move. Drag left/right edge = resize. Drag vertically = pitch. Double-click = add. Delete/Backspace = remove.</div>
+        </div>
+      </main>
+    </section>
+  </div>
+  <audio id="audio" preload="auto"></audio>
+  <script src="/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,9 @@
+﻿.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+projects/
+*.wav
+*.mp3
+*.mid
+*.midi
